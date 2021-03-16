@@ -34,13 +34,14 @@ The following table below lists feature applications built using MPLAB Harmony G
 
 | Applications |  [SAM E54 Curiosity Ultra](https://www.microchip.com/Developmenttools/ProductDetails/DM320210) <br/>`DM320210`| [SAM E70 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME70-XPLD) <br/>`DM320113` | [PIC32MZ EF Curiosity 2.0](https://www.microchip.com/Developmenttools/ProductDetails/DM320209)<br/>`DM320209` |[PIC32MZ DA Curiosity ](https://www.microchip.com/developmenttools/ProductDetails/PartNO/EV87D54A)<br/>`EV87D54A`| [SAM A5D2 Xplained Ultra](https://www.microchip.com/developmenttools/ProductDetails/atsama5d2c-xult)<br/>`ATSAMA5D2C-XULT`  |[SAM9X60-EK Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/DT100126)<br/>`DT100126`|
 | --- | --- | --- | --- | --- | --- | --- |
-| [legato_adventure](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoAdventure.html)         | x | x |   |   | x | |
-| [legato_benchmark](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoBenchmark.html)| x | x |   |   |   | |
-| [legato_climate_control](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoClimateControl.html) |  |   |   |   |   | x |
-| [legato_cooker](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoCooker.html) | x |   |   |   |   | |
-| [legato_dashboard](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoDashboard.html) | x |   |   |   |   | x |
-| [legato_monitor](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoMonitor.html)| x |   |   |   |   | |
-| [legato_showcase](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoShowcase.html) | x |   |   |   |   | |
+| legato_adventure | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/apps/legato_adventure/) | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_e70_s70_v70_v71/apps/legato_adventure/) | [x](https://microchip-mplab-harmony.github.io/gfx_apps_pic32mz_ef/apps/legato_adventure/) |  |  |  |
+| legato_benchmark | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/apps/legato_benchmark/) | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_e70_s70_v70_v71/apps/legato_benchmark/) |   |   |   | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_9x60/apps/legato_benchmark/) |
+| legato_climate_control |  |  |  | [x](https://microchip-mplab-harmony.github.io/gfx_apps_pic32mz_da/apps/legato_climate_control/) |  |  |
+| legato_video_player |  |  |  | [x](https://microchip-mplab-harmony.github.io/gfx_apps_pic32mz_da/apps/legato_video_player/) |  |  |
+| legato_cooker | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/apps/legato_cooker/) |   |  |  |  |  |
+| legato_dashboard |  |  |  | [x](https://microchip-mplab-harmony.github.io/gfx_apps_pic32mz_da/apps/legato_dashboard/) | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_a5d2/apps/legato_dashboard/) | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_9x60/apps/legato_dashboard/) |
+| legato_monitor | [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/apps/legato_monitor/) |   |   |   |   | |
+| legato_showcase| [x](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/apps/legato_showcase/) |   |   |   |   | |
 
 
 ***
