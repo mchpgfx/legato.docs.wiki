@@ -26,4 +26,4 @@
    *   [FAQ](Troubleshooting-FAQ)
 * Release
    *   [Relase Notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html)
-   *   [Post-Release Errata](Issues-and-Errata)
+   *   [Post-Release Errata](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Issues-and-Errata)
