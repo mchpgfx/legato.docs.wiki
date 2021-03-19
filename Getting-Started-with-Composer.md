@@ -16,26 +16,27 @@ The MPLAB Harmony framework can be downloaded directly from the Harmony [GitHub]
 
 #### Windows
 
-The Windows application dependencies are bundled with the executable.
+All Legato Composer dependency libraries are bundled alongside the executable.
 
-Fresh installs of the Windows operation system may be lacking a Microsoft Visual Studio C/C++ runtime library.  The runtime library can be downloaded from [Microsoft's Website](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0).
+Fresh installs of the Windows operation system may be lacking a **Microsoft Visual Studio C/C++ runtime library**.  The runtime library can be downloaded from [Microsoft's Website](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0).
 
 #### Linux
 
-Legato composer is supported for Linux Platforms. Linux GFX v3.7.0 and later distributions may need to install additional libraries before Legato composer will run. At a minimum, Composer requires these Linux items: 
+Legato Composer is has been tested using Ubuntu 18 LTS and Ubuntu 20 LTS.  The following dependencies need to be installed on the system: 
 
 | Name | Dependency |
 | ---- | --- |
-| [qt version 5.14.1](https://www.qt.io/download) | Qt5Core, Qt5Gui, QtSNetwork, Qt5Test, Qt5Widgets, Qt5Xml |
 | [FreeType](https://www.freetype.org/) | libfreetype6-dev|
-| [FreeImage](https://freeimage.sourceforge.io/) |libfreeimage-dev |
+| [FreeImage](https://freeimage.sourceforge.io/) | libfreeimage-dev |
 | [Zlib](http://www.zlib.net/) | libzlib-dev |
+
+These can be installed through the system package management system using the command **'sudo apt-get install libfreetype6-dev libfreeimage-dev libzlib-dev'**.
 
 #### MacOSX
 
-Legato Composer is supported on MacOS and the application bundle can be found in the folder 'gfx/middleware/legato/composer/macos'.
+The Legato Composer MacOS application bundle can be found in the folder 'gfx/middleware/legato/composer/macos'.
 
-There is a known with cloning and downloading MacOS application bundles from the MPLAB Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
+There is a known issue with cloning and downloading MacOS application bundles from the MPLAB Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
 
 ***
 
