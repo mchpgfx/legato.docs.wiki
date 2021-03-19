@@ -13,6 +13,9 @@ A ‘Virtual Display’ software layer for:
 ![Legato Graphics Canvas Architecture](images/canvas_architecture_diagram.png)
 
 
+### Canvas Objects
+
+
 **A Canvas Object contains frame information**
 * Buffer address, resolution, color mode
 * Layer ID, size, position, alpha
@@ -23,3 +26,10 @@ A ‘Virtual Display’ software layer for:
 
 
 ![Legato Graphics Canvas Application Diagram](images/canvas_application_timer_diagram.png)
+
+
+### Canvas Effects
+
+
+GFX Canvas can be used to display a frame in various ways – cropped, translated, alpha blended, etc.
+GFX Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade In/Out
