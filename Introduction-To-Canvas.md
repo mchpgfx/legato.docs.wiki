@@ -25,7 +25,7 @@ A ‘Virtual Display’ software layer for:
 **Application calls Canvas APIs to set Display and Effects settings**
 
 
-![Legato Graphics Canvas Application Diagram](images/canvas_application_timer_diagram.png)
+![Legato Graphics Canvas Object Diagram](images/canvas_object_diagram.png)
 
 
 ### Canvas Effects
@@ -36,4 +36,6 @@ GFX Canvas can be used to display a frame in various ways – cropped, translate
 GFX Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade In/Out
 
 
-![Legato Graphics Canvas Object Diagram](images/canvas_object_diagram.png)
+![Legato Graphics Canvas Application Diagram](images/canvas_application_timer_diagram.png)
+
+
