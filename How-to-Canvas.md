@@ -32,4 +32,8 @@ A ‘Virtual Display’ software layer for:
 
 
 GFX Canvas can be used to display a frame in various ways – cropped, translated, alpha blended, etc.
+
 GFX Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade In/Out
+
+
+![Legato Graphics Canvas Object Diagram](images/canvas_object_diagram.png)
