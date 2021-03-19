@@ -67,3 +67,31 @@ Here are some of the settings in the Graphics Canvas component
 
 </p>
 </details>
+
+
+## How to interface Graphics Canvas with Application Code?
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+In application code, make sure to include the follow header files:
+
+* **gfx_canvas.h** – Core module, private functions, glue code to library and display controller driver
+* **gfx_canvas_api.h** – Public module, interface functions
+
+
+This is an example of how Graphics Canvas should be initialized:
+
+
+![Legato Graphics Canvas App Init](images/canvas_code_app_initialization.png)
+
+
+This is an example of how Graphics Canvas API should be accessed during application runtime operations:
+
+
+![Legato Graphics Canvas App Runtime](images/canvas_code_app_runtime.png)
+
+
+</p>
+</details>
