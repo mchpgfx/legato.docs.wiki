@@ -2,18 +2,17 @@
 
 ## Allocating for the Fixed Pool and Variable Heap
 
-The Legato Graphics Library owns and manages its own memory pool.  The memory pool is split into Fixed Pool and Variable Heap.
+The Legato Graphics Library owns and manages its own memory pool.  The memory pool is split into the Fixed Pools and Variable Heap.
 
-Note that Fixed Pool and Variable Heap are used by the Legato Graphics Library only.  They are in-addition to and are not connected to the general application heap.  Those are managed from within the MHC or in the MPLABX project.
-Fixed Pool is a pool of micro buffers used by the Legato Graphics library for various runtime operations such as widget properties, pixel draw, palette color look-up and RLE decompression.  The micro buffers are allocated and freed as needed.
+Note:  This memory management system is used by the Legato Graphics Library only.  It is not related to the general allocator and all of its memory is statically allocated.  The general heap is still managed from within the MHC or in the MPLABX project.
 
-The total size of the Fixed Pool is shown in the Memory section of the Project Settings window.  The defaults shown were derived based on testing of various Legato demo graphics applications.
+The Fixed Pool heap offers fast, fragment-free dynamic allocation.  One of its drawbacks is that it can sometimes lack efficiency and can consume more memory than is necessary for a given allocation.  The total size of the Fixed Pool is shown in the Memory section of the Project Settings window of Legato Composer.  The defaults shown were derived based on testing of various Legato demo graphics applications.
 
-Variable Heap is single, often larger, memory pool.  The primary use is for operations requiring large dynamic memory operations such as JPEG and PNG decoding. If the design does not utilize JPEGs and/or PNGs, the Variable Heap is likely not used and can be set to zero.
+The Variable Heap is single, often larger, memory pool.  The benefit of the variable heap is that it can allocate chunks of any size.  However, it can become fragmented with use.  
 
-The Best Fit mode is a feature to help with the reduction of memory fragmentation within the Variable Heap.  When Best Fit mode enabled, the Legato memory allocator will iterate over every free block record to try and find the block that will best fit the requested allocation size.  When disabled, the allocator defaults to “First Fit” and will return the first memory block that fits.
+The Variable Heap can be configured to allocate using a **Best Fit** or **First Fit** mode.  The best fit mode may take longer to allocate a new chunk but works to utilize the heap as efficiently as possible, reducing fragmentation.  First fit takes the opposite approach and allocates the first available block it finds, perhaps resulting in a block split.
 
-To reduce memory fragmentation, the Legato Graphics Library will prioritize drawing memory from the Fixed Pool, with the Variable Heap serving as a fallback.
+Legato uses the fixed pool for smaller allocations in order to reduce overall memory fragmentation and reserves the variable heap for larger allocations.
 
 Both can be configured under Project **Settings->Memory**.
 
