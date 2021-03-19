@@ -12,6 +12,7 @@
    *   [Development Process](Driver-Development-Process)
 * User Guides
    *   [Legato Graphics Composer](UserGuide-LegatoComposer)
+   *   [Graphics Canvas](How-to-Canvas)
 * Documentation
    *   [Legato Library APIs](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/index.html)
 * Advanced Topics
