@@ -56,8 +56,13 @@ Graphics Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade
 Graphics Canvas is added as a component between the Legato component and the graphics controller component.
 
 
-![Legato Graphics Canvas Application Diagram](images/canvas_mhc_project_configuration.png)
+![Legato Graphics Canvas MHC Component Diagram](images/canvas_mhc_project_configuration.png)
 
+
+Here are some of the settings in the Graphics Canvas component
+
+
+![Legato Graphics Canvas Component Settings](images/canvas_mhc_configuration_options.png)
 
 
 </p>
