@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Graphics Canvas User Guide
 
-## What is the Graphics Canvas?
+## What is the Graphics Canvas feature?
 
 <details><summary>Click here to expand details</summary>
 <p>
@@ -15,6 +15,8 @@ A ‘Virtual Display’ software layer for:
 
 
 ![Legato Graphics Canvas Architecture](images/canvas_architecture_diagram.png)
+
+
 
 
 ### Canvas Objects
@@ -171,3 +173,50 @@ Here is how to call canvas APIs to execute sprite animations:
 
 </p>
 </details>
+
+## How to use Graphics Canvas to create smooth screen transitions?
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+As seen in [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD), Graphics Canvas can be used to create smooth screen transition.
+
+
+![Smooth Screen Transition Example](images/canvas_screen_transition_example.gif)
+
+
+Here are the steps to do it:
+1. Use 2 canvas objects per layer
+
+> For static screen (normal screen size)
+
+> For sliding screen transition (oversized to 2x width)
+
+2. Start with Screen 0 in Canvas 0
+3. Copy Canvas 0 buffer to Left Side of Canvas 1
+4. Show Left Side of Canvas 1 (Screen 0)
+5. Switch to Screen 1, GFX Library draws on Canvas 0
+6. Copy Canvas 0 (screen 1) to right side of Canvas 1 (**gfxcCopyBuffer**)
+7. Use Canvas Move to slide Canvas 1 from left (Screen 0) to right (Screen 1) (**gfxcStartEffectMove**)
+8. Show Canvas 0 for Screen 1
+
+
+![Smooth Screen Transition Setup Diagram](images/canvas_screen_transition_diagram.png)
+
+
+</p>
+</details>
+
+
+***
+
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
+
+* [Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+***
+
+**Is this page helpful**? Send [feedback](issues).
