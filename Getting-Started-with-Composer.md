@@ -24,7 +24,7 @@ Fresh installs of the Windows operation system may be lacking a **Microsoft Visu
 
 Legato Composer is has been tested using Ubuntu 18 LTS and Ubuntu 20 LTS.  The following dependencies need to be installed on the system: 
 
-| Name | Dependency |
+| Name | Package Name |
 | ---- | --- |
 | [FreeType](https://www.freetype.org/) | libfreetype6-dev|
 | [FreeImage](https://freeimage.sourceforge.io/) | libfreeimage-dev |
