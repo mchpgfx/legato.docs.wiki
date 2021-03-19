@@ -32,7 +32,7 @@ Legato Composer is has been tested using Ubuntu 18 LTS and Ubuntu 20 LTS.  The f
 
 These can be installed through the system package management system using the command **'sudo apt-get install libfreetype6-dev libfreeimage-dev libzlib-dev'**.
 
-#### MacOSX
+#### MacOS
 
 The Legato Composer MacOS application bundle can be found in the folder 'gfx/middleware/legato/composer/macos'.
 
