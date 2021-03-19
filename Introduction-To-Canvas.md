@@ -3,6 +3,8 @@
 ## What is the Graphics Canvas?
 
 <details><summary>Click here to expand details</summary>
+<p>
+
 ### Virtual Display
 
 A ‘Virtual Display’ software layer for:
