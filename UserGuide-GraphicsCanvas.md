@@ -182,7 +182,7 @@ Here is how to call canvas APIs to execute sprite animations:
 As seen in [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD), Graphics Canvas can be used to create smooth screen transition.
 
 
-![Smooth Screen Transition Example](images/canvas_screen_transition_example.gif)
+![Smooth Screen Transition Example](videos/canvas_screen_transition_example.gif)
 
 
 Here are the steps to do it:
