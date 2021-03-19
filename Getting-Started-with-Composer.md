@@ -16,7 +16,9 @@ The MPLAB Harmony framework can be downloaded directly from the Harmony [GitHub]
 
 #### Windows
 
-Windows GFX v3.7.0 and later distributions have all required runtime libraries installed by default.
+The Windows application dependencies are bundled with the executable.
+
+Fresh installs of the Windows operation system may be lacking a Microsoft Visual Studio C/C++ runtime library.  The runtime library can be downloaded from [Microsoft's Website](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0).
 
 #### Linux
 
@@ -31,7 +33,9 @@ Legato composer is supported for Linux Platforms. Linux GFX v3.7.0 and later dis
 
 #### MacOSX
 
-Legato composer is not supported for MacOSX Platforms. In future releases, MacOS X will be available.
+Legato Composer is supported on MacOS and the application bundle can be found in the folder 'gfx/middleware/legato/composer/macos'.
+
+There is a known with cloning and downloading MacOS application bundles from the MPLAB Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
 
 ***
 
