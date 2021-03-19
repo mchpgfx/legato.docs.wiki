@@ -9,7 +9,7 @@
 
 A ‘Virtual Display’ software layer for:
 
-* Storing or pre-rendering frame data using GFX Library
+* Storing or pre-rendering frame data using the Legato Graphics Library
 * Configuring the Display Controller Layers to display the Frames
 * Applying effects like Motion, Sprite Animation, Cropping and Fade In/Out using Display Controller Layers
 
@@ -35,12 +35,22 @@ A ‘Virtual Display’ software layer for:
 ### Canvas Effects
 
 
-GFX Canvas can be used to display a frame in various ways – cropped, translated, alpha blended, etc.
+Graphics Canvas can be used to display a frame in various ways – cropped, translated, alpha blended, etc.
 
-GFX Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade In/Out
+Graphics Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade In/Out
 
 
 ![Legato Graphics Canvas Application Diagram](images/canvas_application_timer_diagram.png)
+
+</p>
+</details>
+
+
+## How to Configure Graphics Canvas in MPLAB® Harmony Configurator?
+
+
+<details><summary>Click here to expand details</summary>
+<p>
 
 </p>
 </details>
