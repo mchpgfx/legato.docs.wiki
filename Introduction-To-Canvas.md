@@ -1,6 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Graphics Canvas User Guide
 
 ## What is the Graphics Canvas?
+
+<details><summary>Click here to expand details</summary>
 ### Virtual Display
 
 A ‘Virtual Display’ software layer for:
@@ -38,4 +40,5 @@ GFX Canvas has ready-to-use APIs to apply ‘Effects’ like Motion or Fade In/O
 
 ![Legato Graphics Canvas Application Diagram](images/canvas_application_timer_diagram.png)
 
-
+</p>
+</details>
