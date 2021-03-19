@@ -65,6 +65,8 @@ Here are some of the settings in the Graphics Canvas component
 ![Legato Graphics Canvas Component Settings](images/canvas_mhc_configuration_options.png)
 
 
+
+
 </p>
 </details>
 
@@ -83,6 +85,8 @@ In application code, make sure to include the follow header files:
 
 This is an example of how Graphics Canvas should be initialized:
 
+ (This is an example from [Legato Climate Control](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_CLIMATE_CONTROL))
+
 
 ![Legato Graphics Canvas App Init](images/canvas_code_app_initialization.png)
 
@@ -90,7 +94,47 @@ This is an example of how Graphics Canvas should be initialized:
 This is an example of how Graphics Canvas API should be accessed during application runtime operations:
 
 
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD)
+
+
 ![Legato Graphics Canvas App Runtime](images/canvas_code_app_runtime.png)
+
+
+</p>
+</details>
+
+
+## How to use Graphics Canvas to add Move and Fade effects?
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+This is what needs to be set at application initialization:
+
+
+(This is an example from [Legato Climate Control](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_CLIMATE_CONTROL))
+
+
+![Legato Graphics Effects App Init](images/canvas_code_move_during_initialization.png)
+
+
+Call this API to move a layer from one set of coordinates to another.  Delta is the speed adjustment:
+
+
+(This is an example from [Legato Climate Control](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_CLIMATE_CONTROL))
+
+
+![Legato Graphics Canvas Move Effect Code](images/canvas_code_move_translate_effect.png)
+
+
+Call this API to fade a layer from one alpha value to another in step value:
+
+
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD)
+
+
+![Legato Graphics Canvas Fade Effect Code](images/canvas_code_move_fade_effect.png)
 
 
 </p>
