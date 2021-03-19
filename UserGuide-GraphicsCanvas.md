@@ -139,3 +139,35 @@ Call this API to fade a layer from one alpha value to another in step value:
 
 </p>
 </details>
+
+
+## How to use Graphics Canvas to add Sprite Animation effects?
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+### Sprite Animation
+
+* Graphics Canvas can be used to do sprite animation of multiple RAW images in memory
+* Images must have the same color mode as Canvas Object
+* A graphics controller layer is assigned to the Canvas Object
+* The Pixel Buffer for the Canvas Object is updated to the address of the current image to be shown
+
+
+![Legato Graphics Canvas Sprite Animation Explanation](images/canvas_sprite_animation_diagram.png)
+
+
+### Example Code
+
+Here is how to call canvas APIs to execute sprite animations:
+
+
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD)
+
+
+![Legato Graphics Canvas Sprite Animation Code](images/canvas_code_sprite_runtime.png)
+
+
+</p>
+</details>
