@@ -59,7 +59,7 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 ***
 ## Next Steps
-* Build and decompose our [feature applications](Quickstart-Pre-built-Applications)
+* Build and run our [feature applications](Application-Demonstrations)
 * Understand our [board support facilities](Quickstart-Board-Support-Application)
 * Learn how to [build a new applications](Build-a-New-Application)
 
