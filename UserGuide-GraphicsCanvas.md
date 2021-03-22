@@ -5,7 +5,7 @@
 <details><summary>Click here to expand details</summary>
 <p>
 
-### Virtual Display
+### It is a virtual display
 
 A ‘Virtual Display’ software layer for:
 
