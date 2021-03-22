@@ -5,7 +5,9 @@
 <details><summary>Click here to expand details</summary>
 <p>
 
-### It is a virtual display
+### Virtual display
+
+**Graphics Canvas is a virtual display**
 
 A ‘Virtual Display’ software layer for:
 
