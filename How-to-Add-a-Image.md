@@ -21,7 +21,7 @@ In this guide, you learn that displaying an image or picture is a two part proce
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

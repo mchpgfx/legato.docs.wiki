@@ -4,7 +4,7 @@ With Legato composer, you can develop on Microchip PIC32 and SAM devices – MCU
 
 ## License
 
-Legato Composer uses the  [MPLAB Harmony License](https://github.com/automaate/gfx/blob/master/mplab_harmony_license.md).
+Legato Composer uses the  [MPLAB® Harmony License](https://github.com/automaate/gfx/blob/master/mplab_harmony_license.md).
 
 ## System Requirements 
 
@@ -12,7 +12,7 @@ Your computer should meet the [recommended system requirements](https://microchi
 
 ## Software Requirements
 
-The MPLAB Harmony framework can be downloaded directly from the Harmony [GitHub](https://github.com/Microchip-MPLAB-Harmony) site, or you can use the [framework downloader tool](https://microchipdeveloper.com/harmony3:mhc-overview) from within the [MPLAB® X IDE](https://microchipdeveloper.com/mplabx:start).
+The MPLAB® Harmony framework can be downloaded directly from the Harmony [GitHub](https://github.com/Microchip-MPLAB-Harmony) site, or you can use the [framework downloader tool](https://microchipdeveloper.com/harmony3:mhc-overview) from within the [MPLAB® X IDE](https://microchipdeveloper.com/mplabx:start).
 
 #### Windows
 
@@ -36,11 +36,11 @@ These can be installed through the system package management system using the co
 
 The Legato Composer MacOS application bundle can be found in the folder 'gfx/middleware/legato/composer/macos'.
 
-There is a known issue with cloning and downloading MacOS application bundles from the MPLAB Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
+There is a known issue with cloning and downloading MacOS application bundles from the MPLAB® Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

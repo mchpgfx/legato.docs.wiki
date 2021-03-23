@@ -21,7 +21,7 @@ This guide is intended for developers who are building applications on a custom 
 You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your SAME54 hardware:
 
 1. Create a new project and configure clock for SAME54 .
-    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
+    *  Create MPLAB® Harmony v3 Project using MPLAB® X IDE
     *  Verify Clock Settings
 2. Configure Harmony components for graphics middleware and drivers
 3. Configure pins for external graphics communication
@@ -82,13 +82,13 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 |Software|Description|Install|
 |----|----|----|
-| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB® IDE](https://microchipdeveloper.com/install:mplabx) |
 | [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
 | [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
 
 > **_NOTE:_** This project has been verified to work with the following versions of software tools:
-MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
+MPLAB® X IDE v5.20, MPLAB® XC32 Compiler v2.20, MPLAB® Harmony v3.5.0
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
@@ -97,19 +97,19 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 # QuickStart steps
 
-## Create a new MPLAB Harmony v3 project
+## Create a new MPLAB® Harmony v3 project
 
 1. Select **File > New Project** from the main IDE menu.
 
-2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
+2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB® Harmony 3 Project**, then click **Next**.
 
 ![Microchip Technology](images/project_creation_setup.png)
 
-> **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
+> **_NOTE:_** If **32-Bit MPLAB® Harmony 3 Project** selection is not displayed, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
 3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
-> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
+> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
 ![Microchip Technology](images/project_path_setup.png)
 
@@ -117,7 +117,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: `C:\microchip\harmony\v3`.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter `same54` to create a **same54.X** folder.
-    * **Name**: Enter the project’s logical name as `my_board`. This is the name that will be shown from within the MPLAB X IDE.
+    * **Name**: Enter the project’s logical name as `my_board`. This is the name that will be shown from within the MPLAB® X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
@@ -143,7 +143,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 ![Microchip Technology](images/same54_config_db_setup.png)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
+* **Launching MPLAB® Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_launching_configurator.PNG)
 
@@ -282,7 +282,7 @@ The pin mapping table below is made available for convenience.
 
 ##  Add application UI code to project
 
-MPLAB Harmony Graphics Suite contains a **pre-build UI design** for verification purposes. Use **Graphics Composer** to insert the **Pre-Build UI Design** into your project.
+MPLAB® Harmony Graphics Suite contains a **pre-build UI design** for verification purposes. Use **Graphics Composer** to insert the **Pre-Build UI Design** into your project.
 
 Launch the **Graphics Composer** from the MHC/Tools Menu:
 
@@ -296,7 +296,7 @@ Launch the **Graphics Composer** from the MHC/Tools Menu:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+* In the MPLAB® Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
@@ -344,7 +344,7 @@ The MHGC window will display the following image:
 
 6. Examine the generated code.
 
-MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
+MHC will include all the MPLAB® Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
 
 7. Navigate to the Projects tab to view the project tree structure.
 
@@ -375,13 +375,13 @@ You observed that the application displayed the home screen. You were able to ch
 
 ## Review
 
-You have successfully created an application using MPLAB Harmony v3 on SAME54 with WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
+You have successfully created an application using MPLAB® Harmony v3 on SAME54 with WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
 In this application, you used MPLAB® Harmony Configurator (MHC) to configure SAME54 with WQVGA. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 
 ## Summary
 
-This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with WQVGA using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with WQVGA using MPLAB® Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 
 ***

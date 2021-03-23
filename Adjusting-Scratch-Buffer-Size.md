@@ -24,7 +24,7 @@ A button widget (160x74)
 
 ![Microchip Technology](images/lcug_scratch_buffer_button.png)
 
-And another image widget for the MPLAB Harmony Graphics Suite logo (180x169)
+And another image widget for the MPLAB® Harmony Graphics Suite logo (180x169)
 
 ![Microchip Technology](images/lcug_scratch_buffer_image.png)
 
@@ -42,7 +42,7 @@ The scratch buffer size can be adjusted under Project **Settings -> Renderer**.
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

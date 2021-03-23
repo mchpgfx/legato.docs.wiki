@@ -49,11 +49,11 @@ In the application document the application configuration is detailed. The follo
 ### Building the Application
 The building of an application will start with generating the code which is associated with the components displayed in the project graph window. Once generation is complete, the application can be built.
 
-MPLAB X is the most common build tool for Harmony. A Harmony application for MPU can also be built using  [IAR Embedded Workbench](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)https://www.iar.com/iar-embedded-workbench/. In the application document the appropriate build requirements are detailed. The following table describes the build recipe for aria_showcase which runs on PIC32MZ DA with Internal DDR Starter Kit, MEBII and PDA TM4301b Display:
+MPLAB® X is the most common build tool for Harmony. A Harmony application for MPU can also be built using  [IAR Embedded Workbench](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005)https://www.iar.com/iar-embedded-workbench/. In the application document the appropriate build requirements are detailed. The following table describes the build recipe for aria_showcase which runs on PIC32MZ DA with Internal DDR Starter Kit, MEBII and PDA TM4301b Display:
 
 | Dev Kit | Build Tool | Project Name | Configuration |
 | --- | --- | --- | --- |
-| [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) | MPLAB X | aria_qs_mzda_intddr_sk_meb2_tm4301b.X | glcd_rgba8888_mxt_mzda_intddr_sk |
+| [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) | MPLAB® X | aria_qs_mzda_intddr_sk_meb2_tm4301b.X | glcd_rgba8888_mxt_mzda_intddr_sk |
 
 
 ### Configure Hardware
@@ -64,18 +64,18 @@ The configuring of the hardware ensures that hardware is set to successful allow
 
 ### Next Steps
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials.
+If you are new to MPLAB® Harmony, you should probably start with these tutorials.
 
-* [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
-* [MPLAB Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+* [Getting Started with MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
+* [MPLAB® Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 * [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
 
-If you are new to MPLAB Harmony Graphics Suite, you should probably start with these tutorials.
-* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
+If you are new to MPLAB® Harmony Graphics Suite, you should probably start with these tutorials.
+* [Getting Started with MPLAB® Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
 * [Creating a New Graphics Application in MHC](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
 
 
-If you are familiar with MPLAB Harmony Graphics Suite
+If you are familiar with MPLAB® Harmony Graphics Suite
    *   [Creating Graphics Application on your board](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Deep-Dive)
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Migrate-aria_quickstart-v2.06-to-3.04-pic32mz_ef_sk_meb2)
    *   [Frequently Asked Questions (FAQs)](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Troubleshooting)

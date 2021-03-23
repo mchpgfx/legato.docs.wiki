@@ -86,7 +86,7 @@ In this guide, you learned to set a 90 degree orientaion for a GLCD based design
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

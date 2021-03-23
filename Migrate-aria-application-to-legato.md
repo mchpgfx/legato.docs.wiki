@@ -32,7 +32,7 @@ This application will be flashed on the [SAM E70 Xplained Ultra Evaluation Kit](
 You will build a simple application that displays an image and touch button. It starts with an existing Aria-based application and finishes with a Legato-graphics application equivalent to legato_quickstart. Here are the primary steps to migrate:
 
 1. Create a new project and configure clock for SAME70
-    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
+    *  Create MPLAB® Harmony v3 Project using MPLAB® X IDE
     *  Verify Clock Settings
 2. Configure Harmony components for graphics middleware and drivers
 3. Configure pins for external graphics communication
@@ -79,13 +79,13 @@ SAM E70 Xplained Ultra Evaluation Kit is connected to the display using the disp
 
 |Software|Description|Install|
 |----|----|----|
-| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB® IDE](https://microchipdeveloper.com/install:mplabx) |
 | [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
 | [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
 
 > **_NOTE:_** This project has been verified to work with the following versions of software tools:
-MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
+MPLAB® X IDE v5.20, MPLAB® XC32 Compiler v2.20, MPLAB® Harmony v3.6.0
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
@@ -124,7 +124,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 3. **Run MPLABX**
 
-Launch the MPLAB X IDE. From the File pull-down menu, select **Open Project**.
+Launch the MPLAB® X IDE. From the File pull-down menu, select **Open Project**.
 This will display the **Open Project** dialog window. Navigate to
 to C:\<YourHarmonyRoot3\gfx\apps\aria_quickstart\firmware
 Select **aria_qs_e70_xu_tm4301b.X** and click **Open**.
@@ -228,7 +228,7 @@ If prompted for saving the configuration, click **Save**.
 
 ![Microchip Technology](images/generate_code_step2.png)
 
-MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
+MHC will include all the MPLAB® Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
 
 ## Program Device
 
@@ -244,9 +244,9 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 ## Migration resources
 
-Review the following before you migrate your app from earlier versions of the MPLAB Harmony Graphics Suite 2.06:
+Review the following before you migrate your app from earlier versions of the MPLAB® Harmony Graphics Suite 2.06:
 
-* See **Versions and Dependencies** to understand the MPLAB Harmony version underlying each version of the MPLAB Harmony Graphics and to review guidelines for targeting your apps successfully.
+* See **Versions and Dependencies** to understand the MPLAB® Harmony version underlying each version of the MPLAB® Harmony Graphics and to review guidelines for targeting your apps successfully.
 
 * Review **Application Compatibility** to find out about runtime and retargeting changes that might affect your app and how to handle them.
 

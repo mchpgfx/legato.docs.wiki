@@ -1,7 +1,7 @@
 * Applications
    *   [Fundamentals](Application-Essentials)
    *   [Development Process](Application-Development-Process)
-       * [MPLAB X IDE](Development-Using-MPLABX)
+       * [MPLAB® X IDE](Development-Using-MPLABX)
        * [IAR X IDE](Development-Using-IAR)
    *   [Quickstart](Application-QuickStart)
    *   [Demonstrations](Application-Demonstrations)

@@ -47,7 +47,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ### Creating New Project Tutorial Steps
 
-**Launch the MPLAB X IDE**
+**Launch the MPLAB® X IDE**
 From the File pull-down menu:
 * Select **New Project**. This will display the New Project dialog window
 * Proceed to **Creating New Project Tutorial Steps**
@@ -57,12 +57,12 @@ From the File pull-down menu:
 In Categories window:
 * Click **Microchip Embedded**
 In Projects window
-* Click **32-bit MPLAB Harmony Project**
+* Click **32-bit MPLAB® Harmony Project**
 * Click **Next**
 
 ![Microchip Technology](images/cnga_new_project_dialog.PNG)
 
-![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
+![Important](images/Important%20Star.png) If **32-bit MPLAB® Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 **Framework Selection** 
 
@@ -77,8 +77,8 @@ In Projects window
 **Project Settings**  
 
 * Set **Location:** field to `deep-dive`. This will create a directory for your deep-dive application
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70
-* Set **Name:** field to `app-deep-dive`. This will be the name of your application displayed in MPLAB X
+* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB® X project folder configured for SAM E70
+* Set **Name:** field to `app-deep-dive`. This will be the name of your application displayed in MPLAB® X
 * Click **Next**
 
 ![Microchip Technology](images/deep-dive_namelocation.png)
@@ -215,7 +215,7 @@ When MHGC’s Welcome Dialog is displayed:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+* In the MPLAB® Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 

@@ -51,7 +51,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ## Run MPLABX
 
-* **Launch the MPLAB X IDE**. 
+* **Launch the MPLAB® X IDE**. 
     * From the File pull-down menu, select **New Project**. This will display the New Project dialog window. 
     * Proceed to **Creating New Project Tutorial Steps**
 
@@ -60,12 +60,12 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 1. **Choose Project.**
 
 * In Categories: window, Click **Microchip Embedded**
-* In Projects window, Click **32-bit MPLAB Harmony Project**
+* In Projects window, Click **32-bit MPLAB® Harmony Project**
 * Click **Next**. 
 
 ![Microchip Technology](images/cnga_new_project_dialog.png)
 
-![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
+![Important](images/Important%20Star.png) If **32-bit MPLAB® Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 2. **Framework Selection.** 
 * Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
@@ -78,8 +78,8 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 3. **Project Settings.**  
 * Set **Location:** field to `C:\microchip\harmony\v3`.
-* Set **Folder:** field to `same70`. This will be the name of the MPLAB X project folder configured for SAM E70.
-* Set **Name:** field to `my_board`. This will be the name of your application displayed in MPLAB X.
+* Set **Folder:** field to `same70`. This will be the name of the MPLAB® X project folder configured for SAM E70.
+* Set **Name:** field to `my_board`. This will be the name of your application displayed in MPLAB® X.
 * Click **Next**.
 
 ![Microchip Technology](images/sam70_newprj3.png)
@@ -104,11 +104,11 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/same70_config_db_setup.png)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
+* **Launching MPLAB® Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_launching_configurator.png)
 
-* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
+* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_project_graph1.png)
 
@@ -131,7 +131,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
    * "...automatically make these connections?", select Yes. 
    * "...deactivate these components?", select Yes.
 
-* **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
+* **Project Graph**. The following will be displayed after all components are loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_project_graph3.png)
 
@@ -147,7 +147,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+* In the MPLAB® Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 

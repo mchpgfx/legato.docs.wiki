@@ -25,7 +25,7 @@ This driver will be exercised on the [SAM E70 Xplained Ultra Evaluation Kit](htt
 You will build a simple application and generate a SSD1963 display driver that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart. Here are the primary steps to create a graphics application and SSD1963 display driver for your SAME70 hardware:
 
 1. Create a new project and configure clock for SAME70
-    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
+    *  Create MPLAB® Harmony v3 Project using MPLAB® X IDE
     *  Verify Clock Settings
 2. Configure Harmony components for graphics middleware and drivers
 3. Configure pins for external graphics communication
@@ -74,13 +74,13 @@ SAM E70 Xplained Ultra Evaluation Kit is connected to the display using the disp
 
 |Software|Description|Install|
 |----|----|----|
-| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB® IDE](https://microchipdeveloper.com/install:mplabx) |
 | [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
 | [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
 
 > **_NOTE:_** This project has been verified to work with the following versions of software tools:
-MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
+MPLAB® X IDE v5.20, MPLAB® XC32 Compiler v2.20, MPLAB® Harmony v3.6.0
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
@@ -118,7 +118,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 3. **Run MPLABX**
 
-* **Launch the MPLAB X IDE**.
+* **Launch the MPLAB® X IDE**.
     * From the File pull-down menu, select **New Project**. This will display the New Project dialog window.
     * Proceed to **Creating New Project Tutorial Steps**
 
@@ -126,11 +126,11 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 1. **Choose Project**
 
-In the MPLAB X IDE, select **File > New Project**. Select **Microchip Embedded** and select **32-bit MPLAB Harmony 3 Project** and click **Next**.
+In the MPLAB® X IDE, select **File > New Project**. Select **Microchip Embedded** and select **32-bit MPLAB® Harmony 3 Project** and click **Next**.
 
 ![Microchip Technology](images/quickstart_chooseproject.png)
 
-![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
+![Important](images/Important%20Star.png) If **32-bit MPLAB® Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 2. **Framework Selection**
 
@@ -142,7 +142,7 @@ Enter the framework path pf your Harmony v3 root installation directory. This pa
 
 3. **Project Settings**
 
-Choose a location for the MPLAB X IDE project configuration (or just keep the default name). Select the folder and name for your project and click **Next**.
+Choose a location for the MPLAB® X IDE project configuration (or just keep the default name). Select the folder and name for your project and click **Next**.
 
 ![Microchip Technology](images/same70_name_location.png)
 
@@ -154,7 +154,7 @@ Select the name and target device `ATSAME70Q21B` for your project and click **Fi
 
 ![Microchip Technology](images/same70_config_settings.png)
 
-When **Finish** is clicked, your new project will open in the IDE and the MPLAB Harmony Configurator will automatically start. Keep the default values in the Configuration Database Setup window and click the **Launch** button.
+When **Finish** is clicked, your new project will open in the IDE and the MPLAB® Harmony Configurator will automatically start. Keep the default values in the Configuration Database Setup window and click the **Launch** button.
 
 5. **Project Graph**
 
@@ -253,7 +253,7 @@ If prompted for saving the configuration, click **Save**.
 
 ![Microchip Technology](images/generate_code_step2.png)
 
-MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
+MHC will include all the MPLAB® Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
 
 ## Program Device
 
@@ -268,7 +268,7 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

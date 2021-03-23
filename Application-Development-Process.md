@@ -1,14 +1,14 @@
 # ![Microchip Technology](images/mhgs.png) Application Development Process
 
-A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
+A collection of application development tutorials are provided with MPLAB® Harmony Graphics Suite to help users develop graphics applications using the MPLAB® Harmony Graphics Suite development process.
 
 ![Microchip Technology](images/iterative.png)
 
 The development process is an iterative activity as illustrated above. A basic understanding of this process is helpful when building your own applications or referencing [GFX examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps).
 
-Note: Complete applications are part of each MPLAB Harmony distribution. Visit [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html) and [feature examples](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) for more information. Each application contains a architecture diagram, project graphics, building instructions, and hardware configuration documentation.
+Note: Complete applications are part of each MPLAB® Harmony distribution. Visit [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html) and [feature examples](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) for more information. Each application contains a architecture diagram, project graphics, building instructions, and hardware configuration documentation.
 
-# MPLAB Harmony Graphics Suite Development Process
+# MPLAB® Harmony Graphics Suite Development Process
 
 * Development Tools
 * New Project Creation
@@ -21,12 +21,12 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit [
 
 Harmony3 supports the following development environments:
 
-* [MPLAB X IDE](Development-Using-MPLABX) - Supported for Microchip PIC32 and SAM devices. 
+* [MPLAB® X IDE](Development-Using-MPLABX) - Supported for Microchip PIC32 and SAM devices. 
 * [IAR X IDE](Development-Using-IAR) - Supported only for Microchip SAM MCU and MPU devices.
 
 ## New Project or Configuration
 
-The process of establishing an MPLAB Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB Harmony Project Wizard in MPLAB X or New Configuration in standalone version of [MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki) for both [IAR](https://www.iar.com/iar-embedded-workbench) and XC32 compilers. Both tools provide an easy step by step method for establishing your graphics application for Microchip 32-bit MCU or MPU. 
+The process of establishing an MPLAB® Harmony Graphics Suite application starts with the creation of a new Harmony 3 project using the MPLAB® Harmony Project Wizard in MPLAB® X or New Configuration in standalone version of [MHC](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki) for both [IAR](https://www.iar.com/iar-embedded-workbench) and XC32 compilers. Both tools provide an easy step by step method for establishing your graphics application for Microchip 32-bit MCU or MPU. 
 
 MHC establishes a project file for each application, it is: `harmony.prj`. The harmony.prj is used to store the device name, dependent Harmony package information, as well as C-compliant source code to be used during compilation.
 
@@ -38,7 +38,7 @@ The first iterative step is configuration.
 
 **Component Selecting** 
 
-A MPLAB Harmony application is made of functional software blocks. The MPLAB Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. These blocks are added to the project graph and possibly connected to other blocks to form a working pipeline of functionality. Eventually, each software block is inserted into the application project as C code written for specifically for the device selected for the project. 
+A MPLAB® Harmony application is made of functional software blocks. The MPLAB® Harmony Configurator (MHC) tool provides a convenient GUI for selecting the software blocks. These blocks are added to the project graph and possibly connected to other blocks to form a working pipeline of functionality. Eventually, each software block is inserted into the application project as C code written for specifically for the device selected for the project. 
 
 MHC provides an easy drag-drop or double-click method for establish components for your graphics application. All available components are listed in the Available Component window. See illustration below:
 
@@ -71,11 +71,11 @@ Note: There are two macro based components for Microchip hardware:  Board Suppor
 
 ## Display Managing
 
-A UI application cannot be visual until the display component has its correct properties managed. After the configuration process, development continues with [display manager](Display-Manager). The MPLAB Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
+A UI application cannot be visual until the display component has its correct properties managed. After the configuration process, development continues with [display manager](Display-Manager). The MPLAB® Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
 
 ## Code Generation
 
-Once configured and display is managed, the code can be generated. This step creates compile-able C-compliant code specific to your hardware and application specification. The step will display differences during generation if the recommended code is different than your current code. The code can be compiled in MPLAB X or third-party IDE.
+Once configured and display is managed, the code can be generated. This step creates compile-able C-compliant code specific to your hardware and application specification. The step will display differences during generation if the recommended code is different than your current code. The code can be compiled in MPLAB® X or third-party IDE.
 
 ![Microchip Technology](images/wiki_code_gen.png)
 
@@ -93,7 +93,7 @@ Visual inspection of LED lights, backlight, pixel rendering is performed at this
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

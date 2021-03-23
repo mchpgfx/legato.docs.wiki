@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
 
-This guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB Harmony v2.06 to MPLAB Harmony v3.04. MPLAB Harmony v3 introduces new features and APIs of which aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage. This document gives you an overview of the steps to migrate your apps to MPLAB Harmony v3.
+This guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB® Harmony v2.06 to MPLAB® Harmony v3.04. MPLAB® Harmony v3 introduces new features and APIs of which aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage. This document gives you an overview of the steps to migrate your apps to MPLAB® Harmony v3.
 
 ## Hardware Requirements and Setup
 This section gives a brief description hardware requirements and setup information.
@@ -19,16 +19,16 @@ This section gives a brief description hardware requirements and setup informati
 </h2>
 
 ## Software Requirements and Setup
-* MPLAB X IDE -  Ensure the MPLAB X
+* MPLAB® X IDE -  Ensure the MPLAB® X
 IDE version v5.20 or higher is used
-* MPLAB Harmony Configurator (MHC) plug-in. MPLAB Harmony Configurator (MHC) is a MPLAB X IDE plug-in. This plug-in is menudriven graphical user interface which makes the use of Harmony framework much easier.
-* MPLAB Harmony - MPLAB Harmony is a flexible, abstracted, fully integratedfirmware development platform for PIC32
+* MPLAB® Harmony Configurator (MHC) plug-in. MPLAB® Harmony Configurator (MHC) is a MPLAB® X IDE plug-in. This plug-in is menudriven graphical user interface which makes the use of Harmony framework much easier.
+* MPLAB® Harmony - MPLAB® Harmony is a flexible, abstracted, fully integratedfirmware development platform for PIC32
 
 ## Essential Migration Steps
 
 #### 1. Upgrade your existing project directory
 
-* **Create** a harmony.prj file for the existing configuration `pic32mz_ef_sk_meb2`. The system_config folder will no longer be needed. The harmony.prj is required for the MPLAB Harmony 3.
+* **Create** a harmony.prj file for the existing configuration `pic32mz_ef_sk_meb2`. The system_config folder will no longer be needed. The harmony.prj is required for the MPLAB® Harmony 3.
 
 * **Insert** the following data into the harmony.prj file. We will reuse the previous configuration name: pic32mz_ef_sk_meb2.
 
@@ -81,7 +81,7 @@ IDE version v5.20 or higher is used
 #### 3. Launch MHC and Select Components
 * **Launch** MHC. You will be prompted to reconfigure the Harmony paths
 
-* Using the MPLAB Harmony Launcher, **select** Reconfigure Paths button to point v2.06 aria_quickstart to Harmony v3.4. Then **select** MPLAB Harmony Project Path
+* Using the MPLAB® Harmony Launcher, **select** Reconfigure Paths button to point v2.06 aria_quickstart to Harmony v3.4. Then **select** MPLAB® Harmony Project Path
 * Upon display of the Configuration Database Setup panel, **select** Launch
 * Using the Project Graph and Available Components, **select** PIC32MZ EF Starter Kit BSP
 
@@ -110,9 +110,9 @@ IDE version v5.20 or higher is used
 
 ## Migration resources
 
-Review the following before you migrate your app from earlier versions of the MPLAB Harmony Graphics Suite 2.06:
+Review the following before you migrate your app from earlier versions of the MPLAB® Harmony Graphics Suite 2.06:
 
-* See **Versions and Dependencies** to understand the MPLAB Harmony version underlying each version of the MPLAB Harmony Graphics and to review guidelines for targeting your apps successfully.
+* See **Versions and Dependencies** to understand the MPLAB® Harmony version underlying each version of the MPLAB® Harmony Graphics and to review guidelines for targeting your apps successfully.
 
 * Review **Application Compatibility** to find out about runtime and retargeting changes that might affect your app and how to handle them.
 

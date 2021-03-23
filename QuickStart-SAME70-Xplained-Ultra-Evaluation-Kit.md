@@ -44,12 +44,12 @@ Before you begin this quick start, make sure you have what you will need. The Mi
 
 |Software|Description|Install|
 |----|----|----|
-| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or newer| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or newer| [Install MPLAB® IDE](https://microchipdeveloper.com/install:mplabx) |
 | [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or newer | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
 | [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| gfx v3.5 (and dependencies) or newer | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
 > **_NOTE:_** This project has been verified to work with the following versions of software tools:
-MPLAB X IDE v5.40, MPLAB XC32 Compiler v2.41, [Harmony Graphics v3.7.0](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.7.0/release_notes.md)
+MPLAB® X IDE v5.40, MPLAB® XC32 Compiler v2.41, [Harmony Graphics v3.7.0](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.7.0/release_notes.md)
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
@@ -93,15 +93,15 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 1. Launch the **New Project** wizard. Select **File > New Project** from the main IDE menu.
 
-2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
+2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB® Harmony 3 Project**, then click **Next**.
 
 ![Microchip Technology](images/project_creation_setup.png)
 
-> **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
+> **_NOTE:_** If **32-Bit MPLAB® Harmony 3 Project** selection is not displayed, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
 3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
-> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
+> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
 ![Microchip Technology](images/project_path_setup.png)
 
@@ -109,7 +109,7 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same70**” to create a **same70.X** folder.
-    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
+    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB® X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
@@ -134,7 +134,7 @@ If your WQVGA display cable is connected to a interposer board, following these 
 
 Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
+* **Launching MPLAB® Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_launching_configurator.PNG)
 
@@ -348,7 +348,7 @@ Click on the Generate button in the Generate Project window, keeping the default
 
 5. Examine the generated code.
 
-MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
+MHC will include all the MPLAB® Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
 
 6. Navigate to the Projects tab to view the project tree structure.
 
@@ -373,13 +373,13 @@ The application should build and program successfully.
 
 # Review
 
-You have successfully created an application using MPLAB Harmony v3 on SAM E70. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
+You have successfully created an application using MPLAB® Harmony v3 on SAM E70. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
 Specifically, you used MPLAB® Harmony Configurator (MHC) to configure SAM E70. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 
 # Summary
 
-This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAM E70 Development Board with MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAM E70 Development Board with MPLAB® Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 ***
 **Is this page helpful**? Send [feedback](issues).

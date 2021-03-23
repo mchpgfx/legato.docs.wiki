@@ -3,15 +3,15 @@
 
 A graphics application may need to show text on the screen that changes at run-time. This can be a running clock, an event counter or real-time value from a sensor. 
 This tutorial will demonstrate how to use a label widget and the Legato graphics library APIs to show a counter on the screen that updates every time a button is touched. 
-This tutorial requires basic knowledge of the MPLAB Harmony Configurator and the MPLAB Harmony Graphics Composer.
+This tutorial requires basic knowledge of the MPLAB® Harmony Configurator and the MPLAB® Harmony Graphics Composer.
 
-1.	Create or open an existing MPLAB Harmony Graphics application that will run on your hardware.
+1.	Create or open an existing MPLAB® Harmony Graphics application that will run on your hardware.
 
 For this tutorial, we will use the legato_quickstart_e70_xult_wqvga demo in Harmony/gfx/apps/legato_quickstart/ and open it in MPLABX.
 
 ![Microchip Technology](images/sdl_open_project.png)
 
-2.	Launch the MPLAB Harmony Configurator (MHC)
+2.	Launch the MPLAB® Harmony Configurator (MHC)
 
 ![Microchip Technology](images/sdl_launch_mhc.png)
 
@@ -174,7 +174,7 @@ Go to the next tutorial in this series: [How to Add a Image](./How-to-Add-a-Imag
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

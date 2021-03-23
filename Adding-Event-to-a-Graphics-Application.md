@@ -2,10 +2,10 @@
 This topic provides a step-by-step guide to adding simple event. For this guide we will use the Aria Quickstart demonstration project.
 
 Description
-This Quick Start tutorial shows how to add a simple event to the Aria Quickstart demonstration’s button. For details on how to load, build, program, and run this project, see MPLAB Harmony Graphics Library Help > Graphics Demonstrations > Demonstrations > aria_quickstart.
+This Quick Start tutorial shows how to add a simple event to the Aria Quickstart demonstration’s button. For details on how to load, build, program, and run this project, see MPLAB® Harmony Graphics Library Help > Graphics Demonstrations > Demonstrations > aria_quickstart.
 
 The steps are as follows:
-1. Launch the MPLAB Harmony Configurator:
+1. Launch the MPLAB® Harmony Configurator:
 
 ![Microchip Technology](images/QSG%20ARIA%20Launch%20MHC.png)
 
@@ -16,7 +16,7 @@ The steps are as follows:
 When the Configuration Database Setup dialog appears, just hit Launch.
 
 3. Select the Graphics Composer from the MHC Pull-Down Menu which will open a
-new window for the MPLAB Harmony Graphics Composer:
+new window for the MPLAB® Harmony Graphics Composer:
 
 ![Microchip Technology](images/QSG%20Launch%20Graphics%20Composer.png)
 
@@ -71,7 +71,7 @@ When the **Action Edit** dialog appears. Enter the name **ButtonPressed** and cl
 
 ![Microchip Technology](images/QSG%20Add%20Event%20Step%2015.png)
 
-16. In the MPLAB Harmony Configurator (MHC) window save the new configuration, since it has been modified. Generate code for this new project configuration by selecting the Generate icon (![Microchip Technology](images/QSG%20ARIA%20Generate%20Code%20Icon.png)  ). Select **Overwrite** as the Merging Strategy, since we don't need to review all the changes made to the graphics design. The select the **Generate** button to generate the new code that implements the events that have just been added.
+16. In the MPLAB® Harmony Configurator (MHC) window save the new configuration, since it has been modified. Generate code for this new project configuration by selecting the Generate icon (![Microchip Technology](images/QSG%20ARIA%20Generate%20Code%20Icon.png)  ). Select **Overwrite** as the Merging Strategy, since we don't need to review all the changes made to the graphics design. The select the **Generate** button to generate the new code that implements the events that have just been added.
 
 17. Select the Run Main Project icon ( ![Microchip Technology](images/QSG%20ARIA%20Run%20Main%20Project%20Icon.png) ) to build, load, and run this new configuration.
 

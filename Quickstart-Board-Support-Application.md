@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) **Quickstart Board Support Application**
 
-A MPLAB Harmony Graphics Suite board support application is a application or project that contains software that is configured to run on a specific hardware graphics platform. Every graphics hardware platform has a display. The software established using MPLAB Harmony Configurator.
+A MPLAB® Harmony Graphics Suite board support application is a application or project that contains software that is configured to run on a specific hardware graphics platform. Every graphics hardware platform has a display. The software established using MPLAB® Harmony Configurator.
 
 ## What is board support?
 
@@ -24,28 +24,28 @@ If you are using a non-supported board (your custom board), you will need to cre
 
 Before you begin you must have the following tools:
 
-* [MPLAB X IDE](https://microchipdeveloper.com/mplabx:installation)
+* [MPLAB® X IDE](https://microchipdeveloper.com/mplabx:installation)
 * [XC32 C compiler](https://microchipdeveloper.com/xc32:installation)
 * [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Development board](Supported-Development-Boards)
 
 ## Tutorial 1: Automatically Create a Board Support Application Using Harmony BSP and Graphics Templates
 
-<details><summary>Step 1: Create a new MPLAB Harmony v3 project
+<details><summary>Step 1: Create a new MPLAB® Harmony v3 project
 </summary>
 <p>
 
 1. Select **File > New Project** from the main IDE menu.
 
-2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
+2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB® Harmony 3 Project**, then click **Next**.
 
 ![Microchip Technology](images/project_creation_setup.png)
 
-> **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
+> **_NOTE:_** If **32-Bit MPLAB® Harmony 3 Project** selection is not displayed, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
 3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
-> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
+> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
 ![Microchip Technology](images/project_path_setup.png)
 
@@ -53,7 +53,7 @@ Before you begin you must have the following tools:
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same70**” to create a **same70.X** folder.
-    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
+    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB® X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
@@ -78,7 +78,7 @@ Before you begin you must have the following tools:
 
 Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
+* **Launching MPLAB® Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_launching_configurator.PNG)
 
@@ -185,21 +185,21 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 
 ## Tutorial 2: Manually Create a Board Support Application
 
-<details><summary>Step 1: Create a new MPLAB Harmony v3 project
+<details><summary>Step 1: Create a new MPLAB® Harmony v3 project
 </summary>
 <p>
 
 1. Select **File > New Project** from the main IDE menu.
 
-2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
+2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB® Harmony 3 Project**, then click **Next**.
 
 ![Microchip Technology](images/project_creation_setup.png)
 
-> **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
+> **_NOTE:_** If **32-Bit MPLAB® Harmony 3 Project** selection is not displayed, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
 3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
-> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
+> **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB® Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
 ![Microchip Technology](images/project_path_setup.png)
 
@@ -207,7 +207,7 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 
     * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: C:\microchip\harmony\v3.
     * **Folder**: Indicates the name of the MPLABX .X folder. Enter “**same70**” to create a **same70.X** folder.
-    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB X IDE.
+    * **Name**: Enter the project’s logical name as “**my_board**”. This is the name that will be shown from within the MPLAB® X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_** **Folder** must be a valid directory name for your operating system. The **Path** box is read-only. It will update as you make changes to the other entries.
@@ -232,7 +232,7 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 
 Click **Launch** to launch the MHC Configurator tool with the selected packages.
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
+* **Launching MPLAB® Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_launching_configurator.PNG)
 
@@ -445,7 +445,7 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 * Learn how to [build new applications](Quickstart-Pre-built-Applications)
 
 ***
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

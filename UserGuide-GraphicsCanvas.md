@@ -212,7 +212,7 @@ Here are the steps to do it:
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 Graphics Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)

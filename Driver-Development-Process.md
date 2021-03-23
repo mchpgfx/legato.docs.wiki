@@ -1,9 +1,9 @@
 # ![Microchip Technology](images/mhgs.png) Driver Development Process
 
-A collection of driver development tutorials are provided with MPLAB Harmony Graphics
-Suite to help users develop graphics drivers using the MPLAB Harmony Graphics Suite
+A collection of driver development tutorials are provided with MPLAB® Harmony Graphics
+Suite to help users develop graphics drivers using the MPLAB® Harmony Graphics Suite
 development process. This support includes: display and touch driver development
-support using MPLAB Harmony Configurator (MHC) display and touch configurable components.
+support using MPLAB® Harmony Configurator (MHC) display and touch configurable components.
 
 ## Display Driver Components
 
@@ -33,7 +33,7 @@ other display and touch drivers.
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

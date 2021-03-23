@@ -2,17 +2,17 @@
 
 Create a new Quickstart MPLABX Project. You’ll start by launching MPLABX IDE, create a new Harmony3 project, launch MHC,set MPLABX as the compiler, create project configuration, launch composer, create a UI design, generate, build and program your project.
 
-# Launch MPLAB X
+# Launch MPLAB® X
 
-Launch MPLAB X IDE. From the File pull-down menu, select **New Project**. This will display the New Project dialog window. 
+Launch MPLAB® X IDE. From the File pull-down menu, select **New Project**. This will display the New Project dialog window. 
 
 ## Create a new Project
 
-Under **File** menu, click **New Project...**. In Categories: window, Click **Microchip Embedded**. In Projects window, Click **32-bit MPLAB Harmony Project**. Click **Next**. 
+Under **File** menu, click **New Project...**. In Categories: window, Click **Microchip Embedded**. In Projects window, Click **32-bit MPLAB® Harmony Project**. Click **Next**. 
 
 ![Microchip Technology](images/cnga_new_project_dialog.png)
 
-![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
+![Important](images/Important%20Star.png) If **32-bit MPLAB® Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 ### Framework Selection
 
@@ -24,7 +24,7 @@ Set **Framework Path:** to your Harmony v3 root installation directory. This pat
 
 ### Project Settings
 
-Set **Location:** field to `C:\microchip\harmony\v3`. Set **Folder:** field to `legato_quickstart_e70_xult_wqvga`. This will be the name of the MPLAB X project folder configured for SAM E70. Set **Name:** field to `legato_qs_e70_xu_tm4301b`. This will be the name of your application displayed in MPLAB X. Click **Next**.
+Set **Location:** field to `C:\microchip\harmony\v3`. Set **Folder:** field to `legato_quickstart_e70_xult_wqvga`. This will be the name of the MPLAB® X project folder configured for SAM E70. Set **Name:** field to `legato_qs_e70_xu_tm4301b`. This will be the name of your application displayed in MPLAB® X. Click **Next**.
 
 ![Microchip Technology](images/new_project_namelocation.png)
 
@@ -50,18 +50,18 @@ This will automatically launch MHC. MHC can also be launched in stand-alone mode
 
 ![Microchip Technology](images/same70_config_db_setup.png)
 
-The following message will be displayed while the project is loaded into MPLAB X.
+The following message will be displayed while the project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_launching_configurator.png)
 
-The following will be displayed after project is loaded into MPLAB X.
+The following will be displayed after project is loaded into MPLAB® X.
 
 ![Microchip Technology](images/cnga_project_graph1.png)
 
 
 # Set Compiler Option
 
-MHC can be configured to use one of three compiler options. For this MPLAB X project, we will use XC32. Select **System** component. Under **Configuration Options** window, expand **Device & Project Configuration**, expand **Project Configuration**, expand **Tool Chain Selections**, set **Compiler** to **XC32**.
+MHC can be configured to use one of three compiler options. For this MPLAB® X project, we will use XC32. Select **System** component. Under **Configuration Options** window, expand **Device & Project Configuration**, expand **Project Configuration**, expand **Tool Chain Selections**, set **Compiler** to **XC32**.
 
 ![Microchip Technology](images/xc32_compiler_option.png)
 
@@ -142,7 +142,7 @@ In this guide, you learned to create a new MPLABX Harmony3 project. The steps we
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

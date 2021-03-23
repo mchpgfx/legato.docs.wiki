@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Legato Graphics Composer is a graphical user interface design tool in MPLAB Harmony Graphics Suite that is integrated as part of MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
+Legato Graphics Composer is a graphical user interface design tool in MPLAB® Harmony Graphics Suite that is integrated as part of MPLAB® Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB® Harmony Graphics Suite applications.
 
 <!---
 ## What's New
@@ -23,7 +23,7 @@ For information about the accessibility of this product, see [Accessibility Feat
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Display Driver Support
 
-MPLAB Harmony Graphics Suite contains display driver support for the following
+MPLAB® Harmony Graphics Suite contains display driver support for the following
 display controllers:
 * [Microchip Graphics LCD (GLCD) Controller](http://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf)
 * [Low-Cost Controllerless (LCC)](http://ww1.microchip.com/downloads/en/AppNotes/00001387C.pdf)
@@ -79,7 +79,7 @@ This will generate stub pixel transfer functions definitions that must be comple
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

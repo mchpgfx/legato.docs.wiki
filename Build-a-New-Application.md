@@ -1,8 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Build a New Application
 
-A collection of guides are provided with MPLAB Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](Supported-Development-Boards). Although these guides run on Microchip boards, customers are free to reference any board and application for their custom designs.
+A collection of guides are provided with MPLAB® Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](Supported-Development-Boards). Although these guides run on Microchip boards, customers are free to reference any board and application for their custom designs.
 
-Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
+Note: Complete applications are part of each MPLAB® Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
 ### We Demonstrate
 * Preferred Harmony Practices
@@ -20,7 +20,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

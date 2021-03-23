@@ -51,7 +51,7 @@ Connect the other end of the cable to the EXT1 header on the SAM C21 Xplained Pr
 
 ## Run MPLABX
 
-* **Launch the MPLAB X IDE**.
+* **Launch the MPLAB® X IDE**.
     * From the File pull-down menu, select **New Project**. This will display the New Project dialog window.
     * Proceed to **Creating New Project Tutorial Steps**
 
@@ -60,12 +60,12 @@ Connect the other end of the cable to the EXT1 header on the SAM C21 Xplained Pr
 1. **Choose Project.**
 
 * In Categories: window, Click **Microchip Embedded**
-* In Projects window, Click **32-bit MPLAB Harmony Project**
+* In Projects window, Click **32-bit MPLAB® Harmony Project**
 * Click **Next**.
 
 ![Microchip Technology](images/cnga_new_project_dialog.PNG)
 
-![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
+![Important](images/Important%20Star.png) If **32-bit MPLAB® Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 2. **Framework Selection.**
 * Set **Framework Path:** to you Harmony v3 root installation directory. This path is not set by default.
@@ -78,8 +78,8 @@ Connect the other end of the cable to the EXT1 header on the SAM C21 Xplained Pr
 
 3. **Project Settings.**
 * **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `sam_c21n`. This will be the name of the MPLAB X project folder configured for SAM E70.
-* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X.
+* Set **Folder:** field to `sam_c21n`. This will be the name of the MPLAB® X project folder configured for SAM E70.
+* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB® X.
 * Click **Next**.
 
 ![Microchip Technology](images/cnga_new_project_dialog3.PNG)
@@ -106,7 +106,7 @@ Connect the other end of the cable to the EXT1 header on the SAM C21 Xplained Pr
 
 ![Microchip Technology](images/cnga_config_db_setup.PNG)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
+* **Launching MPLAB® Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
 
 ![Microchip Technology](images/cnga_launching_configurator.PNG)
 
@@ -149,7 +149,7 @@ Connect the other end of the cable to the EXT1 header on the SAM C21 Xplained Pr
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
+* In the MPLAB® Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 

@@ -1,8 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Application Demonstrations
 
-Complete applications are part of each MPLAB Harmony Graphjcis Suite distribution.
+Complete applications are part of each MPLAB® Harmony Graphjcis Suite distribution.
 
-A collection of [featured applications](Feature-Applications) are provided with MPLAB Harmony Graphics Suite to help users understand and create applications quickly. 
+A collection of [featured applications](Feature-Applications) are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly. 
 
 These applications were created using Microchip [supported development boards](Supported-Development-Boards). 
 
@@ -45,7 +45,7 @@ The legato_quickstart Demonstration provides a touch-enabled starting point for 
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

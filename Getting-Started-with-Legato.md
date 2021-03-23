@@ -4,7 +4,7 @@ With Legato Composer, you can develop on Microchip PIC32 and SAM devices – MCU
 
 ## License
 
-[MPLAB Harmony License](https://github.com/automaate/gfx/blob/master/mplab_harmony_license.md)
+[MPLAB® Harmony License](https://github.com/automaate/gfx/blob/master/mplab_harmony_license.md)
 
 ## Supported Platform
 
@@ -35,7 +35,7 @@ Legato Composer is not supported for MacOSX Platforms. In future releases, MacOS
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)

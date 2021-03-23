@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Touch Driver Support
 
-MPLAB Harmony Graphics Suite contains the following touch screen driver support:
+MPLAB® Harmony Graphics Suite contains the following touch screen driver support:
 * Micrchip maXTouch® touch screen controllers
 * Generic touch screen controllers
 * Peripheral touch controller
@@ -78,7 +78,7 @@ The function must extract the touch event and position from the touch data and c
 
 ***
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials:
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
