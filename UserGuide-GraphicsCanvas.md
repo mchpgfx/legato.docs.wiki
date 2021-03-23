@@ -98,7 +98,7 @@ This is an example of how Graphics Canvas should be initialized:
 This is an example of how Graphics Canvas API should be accessed during application runtime operations:
 
 
-(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD)
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD))
 
 
 ![Legato Graphics Canvas App Runtime](images/canvas_code_app_runtime.png)
@@ -135,7 +135,7 @@ Call this API to move a layer from one set of coordinates to another.  Delta is 
 Call this API to fade a layer from one alpha value to another in step value:
 
 
-(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD)
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD))
 
 
 ![Legato Graphics Canvas Fade Effect Code](images/canvas_code_move_fade_effect.png)
@@ -167,7 +167,7 @@ Call this API to fade a layer from one alpha value to another in step value:
 Here is how to call canvas APIs to execute sprite animations:
 
 
-(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD)
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD))
 
 
 ![Legato Graphics Canvas Sprite Animation Code](images/canvas_code_sprite_runtime.png)
