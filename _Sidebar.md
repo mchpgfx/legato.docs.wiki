@@ -1,7 +1,7 @@
 * Applications
    *   [Fundamentals](Application-Essentials)
    *   [Development Process](Application-Development-Process)
-       * [MPLAB® X IDE](Development-Using-MPLABX)
+       * [MPLABÂ® X IDE](Development-Using-MPLABX)
        * [IAR X IDE](Development-Using-IAR)
    *   [Quickstart](Application-QuickStart)
    *   [Demonstrations](Application-Demonstrations)
@@ -12,6 +12,7 @@
    *   [Development Process](Driver-Development-Process)
 * User Guides
    *   [Legato Graphics Composer](UserGuide-LegatoComposer)
+   *   [Multi-layering](UserGuide-MultiLayer)
    *   [Graphics Canvas](UserGuide-GraphicsCanvas)
 * Documentation
    *   [Legato Library APIs](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/index.html)
