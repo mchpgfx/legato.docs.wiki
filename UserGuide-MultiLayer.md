@@ -32,7 +32,7 @@
 * This requires CPU processing power and bus bandwidth, which can become significant for large resolution layers.
 
 
-![Multi-Layer Compositing](images/multi_layer_compositing.png)
+![Software-based Multi-Layer Compositing](images/multi_layer_compositing.png)
 
 
 </p>
@@ -53,7 +53,28 @@
 * **Dynamic content with minimal load on the CPU, and no GPU needed.**
 
 
-![Multi-Layer Compositing](images/multi_layer_compositing_hw.png)
+![Hardware Accelerated Multi-Layer Compositing](images/multi_layer_compositing_hw.png)
+
+
+</p>
+</details>
+
+
+## How to setup Multiple Layers in MPLAB® Harmony Graphics?
+
+
+### From MPLAB® Harmony Graphics Composer
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+**IMPORTANT NOTE: Mulit-Layering in MPLAB® Harmony Graphics relies on Display Controller with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+
+* Hardware Overlays are supported in Legato and Composer using Layers
+
+
+![Multi-Layer in Composer](images/multi_layer_mhgc_howto.png)
 
 
 </p>
