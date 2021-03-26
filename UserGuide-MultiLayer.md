@@ -152,9 +152,9 @@
 
 #### Use the [GLCD](https://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf) or the [LCDC](https://www.microchip.com/wwwproducts/en/SAM9X60) for needle sprite animation
 
-* Pre-rotated needle images are stored in DDR
+* Pre-rotated needle images are stored in DDR/SDRAM
 * Upper layers are used to display the needles
-* To start the animation, the layer start address is set to the location of the images in DDR
+* To start the animation, the layer start address is set to the location of the images in DDR/SDRAM
 * The GLCD/LCDC layer position is also adjusted to show the needles at the correct location on the screen
 
 (This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD))
