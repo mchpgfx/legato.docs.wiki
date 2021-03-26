@@ -60,7 +60,7 @@
 </details>
 
 
-## How to setup Multiple Layers in MPLAB® Harmony Graphics?
+## How to setup multiple layers in MPLAB® Harmony Graphics?
 
 
 ### From MPLAB® Harmony Graphics Composer
@@ -69,12 +69,18 @@
 <details><summary>Click here to expand details</summary>
 <p>
 
-**IMPORTANT NOTE: Mulit-Layering in MPLAB® Harmony Graphics relies on Display Controller with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+**IMPORTANT NOTE: Mulit-Layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
 
-* Hardware Overlays are supported in Legato and Composer using Layers
+* Hardware Overlays are supported in Legato and Composer using Layers.
 
 
 ![Multi-Layer in Composer](images/multi_layer_mhgc_howto.png)
+
+
+* Here is a visualization of what goes on behind the scenes.
+
+
+![Multi-Layer Behind the Scenes](images/multi_layer_behind_the_scenes.png)
 
 
 </p>
