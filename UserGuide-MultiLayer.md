@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Multi-Layer User Guide
 
-## What is the Multi-layering in Graphics?
+## What is the Multi-layering in graphics?
 
 
 ### Multi-layering Composition
@@ -32,7 +32,7 @@
 * This requires CPU processing power and bus bandwidth, which can become significant for large resolution layers.
 
 
-![Software-based Multi-Layer Compositing](images/multi_layer_compositing.png)
+![Software-based Multi-layer Compositing](images/multi_layer_compositing.png)
 
 
 </p>
@@ -69,7 +69,7 @@
 <details><summary>Click here to expand details</summary>
 <p>
 
-**IMPORTANT NOTE: Mulit-Layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+**IMPORTANT NOTE: Multi-Layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
 
 * Hardware Overlays are supported in Legato and Composer using Layers.
 
@@ -81,6 +81,25 @@
 
 
 ![Multi-Layer Behind the Scenes](images/multi_layer_behind_the_scenes.png)
+
+
+</p>
+</details>
+
+
+## What are some Multi-Layering best practices?
+
+
+### Pro Tip: Use Multi-layers to overlay dynamic content
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+**IMPORTANT NOTE: Multi-Layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+
+
+![Multi-Layer in Composer](images/multi_layer_pro_tip_dashboard.png)
 
 
 </p>
