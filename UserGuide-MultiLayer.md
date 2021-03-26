@@ -1,0 +1,74 @@
+# ![Microchip Technology](images/mhgs.png) Multi-Layer User Guide
+
+## What is the Multi-layering in Graphics?
+
+
+### Multi-layering Composition
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+
+* A layer is a virtual construct that can hold graphical elements.
+* Multi-layering is the combining of layers into a single images.
+* It creates the illusion that all those elements are parts of the same scene.
+
+
+![Multi-Layer Compositing](images/multi_layer_compositing_sw.png)
+
+
+</p>
+</details>
+
+
+### Software-based Compositing
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+* In this scheme, the graphics library combines the elements from multiple source layers into a single frame.
+* This requires CPU processing power and bus bandwidth, which can become significant for large resolution layers.
+
+
+![Multi-Layer Compositing](images/multi_layer_compositing.png)
+
+
+</p>
+</details>
+
+
+### Hardware Compositing
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+* Integrated display controllers such as the [GLCD](https://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf) and the [LCDC](https://www.microchip.com/wwwproducts/en/SAM9X60) supports multiple hardware overlays.
+* Each overlay has its own frame buffer.
+* The graphics library renders to each overlay frame buffer depending on the draw requirement.
+* The display controller composites the overlays into a single frame.
+* It becomes a form of hardware graphics acceleration.
+* **Dynamic content with minimal load on the CPU, and no GPU needed.**
+
+
+![Multi-Layer Compositing](images/multi_layer_compositing_hw.png)
+
+
+</p>
+</details>
+
+
+***
+
+If you are new to MPLAB® Harmony, you should probably start with these tutorials:
+
+* [MPLAB® Harmony v3 Graphics Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+***
+
+**Is this page helpful**? Send [feedback](issues).
