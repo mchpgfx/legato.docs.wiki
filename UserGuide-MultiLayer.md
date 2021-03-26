@@ -167,6 +167,26 @@
 </details>
 
 
+### Pro Tip #5: Use layers for sliding menus or panels
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+**IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+
+* Create an oversized Layer in MPLAB® Harmony Graphics Composer
+  * Add all the menu widgets to the layer
+  * Only widgets that will slide should be in this layer
+* Set the display controller x-stride using the display controller PLIB
+* To move the layer to the left, add the x-offset position (in bytes) of the menu to the start address of the frame buffer in the display controller
+* **Fast and smooth motion can be achieved with very little CPU usage and without a GPU**
+
+
+</p>
+</details>
+
+
 ***
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
