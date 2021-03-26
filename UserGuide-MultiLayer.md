@@ -98,8 +98,10 @@
 
 **IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
 
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD))
 
-![Multi-Layer in Composer](images/multi_layer_pro_tip_dashboard.png)
+
+![Multi-Layer for Dynamic Content](images/multi_layer_pro_tip_dashboard.png)
 
 
 </p>
@@ -114,8 +116,51 @@
 
 **IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
 
+(This is an example from [Legato Video Player](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_VIDEO_PLAYER))
 
-![Multi-Layer in Composer](images/multi_layer_pro_tip_video_player.png)
+
+![Multi-Layer Overlay UI Control](images/multi_layer_pro_tip_video_player.png)
+
+
+</p>
+</details>
+
+
+### Pro Tip #3: Use layers for semi-transparent effects
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+**IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+
+
+![Multi-Layer for transparency](images/multi_layer_pro_tip_transparency_effect.png)
+
+
+</p>
+</details>
+
+
+### Pro Tip #4: Layers can be used as sprite animators
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+**IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+
+#### Use the [GLCD](https://ww1.microchip.com/downloads/en/DeviceDoc/54_GLCD_60001379A.pdf) or the [LCDC](https://www.microchip.com/wwwproducts/en/SAM9X60) for needle sprite animation
+
+* Pre-rotated needle images are stored in DDR
+* Upper layers are used to display the needles
+* To start the animation, the layer start address is set to the location of the images in DDR
+* The GLCD/LCDC layer position is also adjusted to show the needles at the correct location on the screen
+
+(This is an example from [Legato Dashboard](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=LEGATO_DASHBOARD))
+
+
+![Multi-Layer for sprite animation](images/multi_layer_pro_tip_sprite_animation.png)
 
 
 </p>
