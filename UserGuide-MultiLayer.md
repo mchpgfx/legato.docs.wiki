@@ -69,7 +69,7 @@
 <details><summary>Click here to expand details</summary>
 <p>
 
-**IMPORTANT NOTE: Multi-Layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+**IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
 
 * Hardware Overlays are supported in Legato and Composer using Layers.
 
@@ -87,19 +87,35 @@
 </details>
 
 
-## What are some Multi-Layering best practices?
+## What are some Multi-layering best practices?
 
 
-### Pro Tip: Use Multi-layers to overlay dynamic content
+### Pro Tip #1: Use Multi-layers to overlay dynamic content
 
 
 <details><summary>Click here to expand details</summary>
 <p>
 
-**IMPORTANT NOTE: Multi-Layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+**IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
 
 
 ![Multi-Layer in Composer](images/multi_layer_pro_tip_dashboard.png)
+
+
+</p>
+</details>
+
+
+### Pro Tip #2: Layers are often ideal for UI Controls
+
+
+<details><summary>Click here to expand details</summary>
+<p>
+
+**IMPORTANT NOTE: Multi-layering in MPLAB® Harmony Graphics relies on display controllers with hardware overlay support.  For software-based multi-layering, the recommendation is to use a single layer in the [Screen Designer](https://github.com/mchpgfx/legato.docs/wiki/Understanding-Composer) window.  The panel widget can be used as the virtual layer construct.**
+
+
+![Multi-Layer in Composer](images/multi_layer_pro_tip_video_player.png)
 
 
 </p>
