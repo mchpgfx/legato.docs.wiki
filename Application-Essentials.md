@@ -170,9 +170,6 @@ Learn more about [Legato Graphics Composer](UserGuide-LegatoComposer).
 
 **Graphics Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
 
-**Third Party Graphics Library** (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The gfx_driver interface, which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
-Touch Driver – Supports capacitive or resistive touch interface on the display.
-
 **Graphics Controller Driver** – This software talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the Display Manager interface. No other software in the stack should have hardware access.
 
 **Graphics Accelerator Driver**- This software interfaces with graphics accelerator hardware, when it is available.
