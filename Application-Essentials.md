@@ -160,7 +160,7 @@ Here is a brief description of how MPLAB® Harmony Graphics Suite works.
 
 ### Description
 
-MPLAB® Harmony Graphics Suite (MHGS) can be broken down into two parts: the development architecture and the application code architecture.
+MPLAB® Harmony Graphics Suite (MHGS) can be broken down into two parts: the GUI development architecture and the application code architecture.
 
 ![Microchip Technology](images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
@@ -168,11 +168,9 @@ During graphics development, Legato Composer is launched from MPLAB® Harmony Co
 
 Learn more about [Legato Graphics Composer](UserGuide-LegatoComposer).
 
-![Microchip Technology](images/GFX_OVR%20App%20Code%20Architecture.png)
-
 **Graphics Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
 
-**Third Party Graphics Library** (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The third-party library has access to the Hardware Abstraction Layer (HAL), which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
+**Third Party Graphics Library** (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The gfx_driver interface, which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
 Touch Driver – Supports capacitive or resistive touch interface on the display.
 
 **Graphics Controller Driver** – This software talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the Display Manager interface. No other software in the stack should have hardware access.
@@ -186,7 +184,8 @@ Touch Driver – Supports capacitive or resistive touch interface on the display
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
-* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Graphics Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
 
