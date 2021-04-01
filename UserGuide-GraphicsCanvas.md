@@ -2,6 +2,10 @@
 
 ## What is the Graphics Canvas feature?
 
+
+Click [here](https://youtu.be/gGD6TBCgQzg) for a visual demonstration of the Graphics Canvas feature.
+
+
 <details><summary>Click here to expand details</summary>
 <p>
 
