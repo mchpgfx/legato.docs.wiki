@@ -272,7 +272,7 @@ In this step, you will need to configure the pins on the SAM E70 to support the 
 | 10| PE3| EBI_D11| EBI_D11|| |
 | 11| PC0| EBI_D0| EBI_D0| | |
 | 15| PC30| GFX_DISP_INTF_PIN_HSYNC| GPIO|Out | High|
-| 19| PC11| GFX_DISP_INTF_PIN_RESET| GPIO|Out | High|
+| 19| PC13| GFX_DISP_INTF_PIN_RESET| GPIO|Out | High|
 | 27| PE4| EBI_D12| EBI_D12| | |
 | 28| PE5| EBI_D13| EBI_D13| | |
 | 38| PC1| EBI_D1| EBI_D1|| |
@@ -287,12 +287,10 @@ In this step, you will need to configure the pins on the SAM E70 to support the 
 | 67| PD19| GFX_DISP_INTF_PIN_VSYNC| GPIO|Out | High|
 | 71| PD28| BSP_MAXTOUCH_CHG| GPIO|In | |
 | 77| PA4| TWIHS0_TWCK0| TWIHS0_TWCK0|||
-| 79| PB6| ICE_TMS/SWDIO| TWIHS0_TWD0| | |
 | 82| PC8| EBI_NWR0/NWE| EBI_NWR0/NWE|||
 | 86| PC9| GFX_DISP_INTF_PIN_BACKLIGHT| GPIO|Out | High|
-| 89| PB7| ICE_TCK/SWDCLK| TWIHS0_TWCK0|||
 | 91| PA3| TWIHS0_TWD0| TWIHS0_TWD0| | |
-| 94| PC30| GFX_DISP_INTF_PIN_DE| GPIO|Out | High|
+| 94| PC11| GFX_DISP_INTF_PIN_DE| GPIO|Out | High|
 ***
 > **_NOTE:_** the drv_maxtouch and drv_gfx_lcc drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
