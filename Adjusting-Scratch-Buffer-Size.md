@@ -1,12 +1,22 @@
 # ![Microchip Technology](images/mhgs.png) Adjusting Scratch Buffer Size
 
+
+## Scratch Buffer Basics
+
+
 To update the display frame buffer, the Legato Graphics Library utilizes a scratch buffer.  Pixels updates are first drawn into the scratch buffer.  The scratch buffer is then copied into the frame buffer memory.
 
 ![Microchip Technology](images/lcug_scratch_buffer_arch.png)
 
+
+## Scratch Buffer Size Impacts Draw Performance
+
+
 On a screen update, the library tries its best to update the screen based on the size of the scratch buffer.  This means if the scratch buffer is smaller than the features in the screen, it may take multiple draw passes to complete.  On the display, it can catch the eye as unpleasant screen tearing.
 
 By balancing the design of the screen and managing the scratch buffer size, draw tearing can be reduced and often eliminated.
+
+## Identifying the Appropriate Scratch Buffer Size
 
 The key to eliminate screen tearing is to identify the largest feature on the screen and allocate enough scratch buffer memory such that the library can update that feature in a single pass.
 
@@ -36,9 +46,24 @@ On the other hand, if there are free memory available in the system, for the bes
 
 Note that a scratch buffer can be as large a single frame buffer.  The design would essentially be a double buffer configuration.
 
-The scratch buffer size can be adjusted under Project **Settings -> Renderer**.
+The scratch buffer size can be adjusted under **Project Settings -> Renderer**.
 
 ![Microchip Technology](images/lcug_scratch_buffer_renderer.png)
+
+## Enabling Scratch Buffer Padding for PIC32MZ DA 2D GPU Support
+
+For proper blit operatons, the PIC32MZ DA 2D GPU requires word-aligned x4 pixel wide buffers.  Failing to do so may need to undesirable visaul artifacts.
+
+If "Use GPU for Blits" is enabled for the LE GLCD component:
+
+![Microchip Technology](images/glcd_use_GPU_for_blits.png)
+
+The scratch buffer padding should be enabled in Legato Graphics Composer under **Project Settings -> Renderer**.
+
+PRO-TIP: Set various widths in the design (widget width and image viewable area etc.) to multiples of four.  This may eliminate the need for Scratch Buffer Padding.
+
+![Microchip Technology](images/pro_tip_enable_scratch_buffer_padding.png)
+
 
 ***
 
