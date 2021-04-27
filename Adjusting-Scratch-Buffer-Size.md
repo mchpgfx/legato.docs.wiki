@@ -52,7 +52,7 @@ The scratch buffer size can be adjusted under **Project Settings -> Renderer**.
 
 ## Enabling Scratch Buffer Padding for PIC32MZ DA 2D GPU Support
 
-For proper blit operatons, the PIC32MZ DA 2D GPU requires word-aligned x4 pixel wide buffers.  Failing to do so may need to undesirable visaul artifacts.
+For proper blit operatons, the PIC32MZ DA 2D GPU requires word-aligned x4 pixel wide buffers.  Failing to do so may cause undesirable visaul artifacts.
 
 If "Use GPU for Blits" is enabled for the LE GLCD component:
 
@@ -60,7 +60,7 @@ If "Use GPU for Blits" is enabled for the LE GLCD component:
 
 The scratch buffer padding should be enabled in Legato Graphics Composer under **Project Settings -> Renderer**.
 
-PRO-TIP: Set various widths in the design (widget width and image viewable area etc.) to multiples of four.  This may eliminate the need for Scratch Buffer Padding.
+**PRO-TIP:** Set various widths in the design (widget width and image viewable area etc.) to multiples of four.  This may eliminate the need for Scratch Buffer Padding.
 
 ![Microchip Technology](images/pro_tip_enable_scratch_buffer_padding.png)
 
