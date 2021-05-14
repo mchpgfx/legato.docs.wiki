@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to add Widget Event
+# ![Microchip Technology](images/mhgs.png) How to add Screen Transition
 
 * [How to Add a Screen Transition](./How-to-Add-Screen-Transition)
 * [How to Add a Screen Notification](./How-to-Add-Screen-Notification)
