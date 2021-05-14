@@ -62,22 +62,23 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/sdl_modify_gen_run.png)
 
-14.	In the Button Properties window, do the following:
+14.	In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
 
-a.	Check the **Pressed** checkbox.
+![Microchip Technology](images/lcug_quickstart_eventexitreleased.png)
 
-![Microchip Technology](images/sdl_button_props.png)
+Upon MHC generate, the following event callback code will be generated:
 
-b.	Click the **…** button to the right of the checkbox to open the Event Editor window.
+**le_gen_screen_Screen1.h**
 
-![Microchip Technology](images/sdl_leftof.png)
+    // event handlers
+    // !!THESE MUST BE IMPLEMENTED IN THE APPLICATION CODE!!
+    void event_Screen1_ExitButton_OnReleased(leButtonWidget* btn);
 
-c.	Set Generate Mode to **Declare Only**. This will declare the button’s event handler function in the generated code, but we will define the function in the application code.
+**le_gen_screen_Screen1.c**
 
-![Microchip Technology](images/adl_set_generate_mode.png)
+    Screen1_ExitButton->fn->setReleasedEventCallback(Screen1_ExitButton, event_Screen1_ExitButton_OnReleased);
 
-
-d.	Click **OK** to close the Event Editor dialog box.
+**app_Screen1.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen1.c file.
 
 15.	Go back to MHC and click the **Generate Code** button to regenerate the project with the Composer changes.
 
