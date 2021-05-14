@@ -63,9 +63,9 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/sdl_modify_gen_run.png)
 
-14.	In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
+14.	In the Object editor under Events section, enable **Pressed**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
 
-![Microchip Technology](images/lcug_quickstart_eventexitreleased.png)
+![Microchip Technology](images/lcug_quickstart_event_button_pressed.png)
 
 15.	Go back to MHC and click the **Generate Code** button to regenerate the project with the Composer changes.
 
