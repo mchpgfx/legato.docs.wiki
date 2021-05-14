@@ -58,6 +58,7 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 ![Microchip Technology](images/sdl_design.png)
 
 12.	Now enable the events callback function that will get called when the button on the screen is pressed.
+
 13.	In Composer, select the SloganButton widget (**Modify. Generate. Run.**) 
 
 ![Microchip Technology](images/sdl_modify_gen_run.png)
@@ -66,25 +67,12 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/lcug_quickstart_eventexitreleased.png)
 
-Upon MHC generate, the following event callback code will be generated:
-
-**le_gen_screen_Screen1.h**
-
-    // event handlers
-    // !!THESE MUST BE IMPLEMENTED IN THE APPLICATION CODE!!
-    void event_Screen1_ExitButton_OnReleased(leButtonWidget* btn);
-
-**le_gen_screen_Screen1.c**
-
-    Screen1_ExitButton->fn->setReleasedEventCallback(Screen1_ExitButton, event_Screen1_ExitButton_OnReleased);
-
-**app_Screen1.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen1.c file.
-
 15.	Go back to MHC and click the **Generate Code** button to regenerate the project with the Composer changes.
 
 ![Microchip Technology](images/sdl_generate.png)
 
 16.	After regeneration, let’s add the Legato graphics library API calls to change the text in CounterLabel widget.
+
 17.	In MPLABX open the file app.c.
 
 ![Microchip Technology](images/sdl_app_c.png)
