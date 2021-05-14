@@ -15,7 +15,7 @@
    *   [Multi-layering](UserGuide-MultiLayer)
    *   [Graphics Canvas](UserGuide-GraphicsCanvas)
 * Documentation
-   *   [Legato Library APIs](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/index.html)
+   *   [Legato Library APIs](https://mchpgfx.github.io/legato.docs/html/index.html)
 * Advanced Topics
    *   [Double Buffering](Double-Buffering)
    *   [Memory Management](How-to-Manage-Memory)
