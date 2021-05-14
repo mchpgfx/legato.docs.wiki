@@ -1,8 +1,5 @@
 # ![Microchip Technology](images/mhgs.png) How to add Screen Transition
 
-* [How to Add a Screen Transition](./How-to-Add-Screen-Transition)
-* [How to Add a Screen Notification](./How-to-Add-Screen-Notification)
-
 It’s time to business logic behavior. You’ll start by working on the user interface created from Add Screen guide.
 
 Events and business logic add behavior to your application. In this tutorial, we will add a event to respond to a release event on the qsButton widget. We will add logic to transition to screen1. On Screen1, we will add an event on the Exit button. We will add logic to transition back to screen0.
