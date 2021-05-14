@@ -9,6 +9,7 @@ As you make your way through the guides, you’ll learn about concepts in Legato
 * [How to create a New Project](./How-to-Use-New-Project-Wizard)
 * [How to add a New Screen](./How-to-Add-a-New-Screen)
     * [How to add a Background](./How-to-Add-a-Background)
+    * [How to add a Screen Transition](./How-to-Add-a-Screen-Transition)
 * [How to add an Image](./How-to-Add-a-Image)
     * [How to add an Image Asset](./How-to-Add-Image-Asset)
     * [How to add an Image Widget](./How-to-Add-Image-Widget)
