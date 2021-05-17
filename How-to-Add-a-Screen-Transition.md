@@ -28,7 +28,7 @@ Upon MHC generate, the following event callback code will be generated:
 
     Screen0_qsButton->fn->setReleasedEventCallback(Screen0_qsButton, event_Screen0_qsButton_OnReleased); |
 
-**app_Screen0.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen0.c file.
+**app_Screen0.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implement the following code in your app_Screen0.c file.
 
     // event handlers
     void event_Screen0_qsButton_OnReleased(leButtonWidget* btn)
