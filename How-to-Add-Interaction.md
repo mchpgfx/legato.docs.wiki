@@ -13,7 +13,7 @@ We will also add an event to respond to a release event on the Exit button. In o
 Lastly, we will add an event to respond to a notification that screen1 has showed itself.
 
 * [How to add a Widget Event](./How-to-Add-a-Widget-Event)
-* [How to add a Screen Event](./How-to-Add-a-Screen-Event)
+* [How to add transition from One Screen to Another](./How-to-Add-a-Screen-Transition)
 
 ***
 
