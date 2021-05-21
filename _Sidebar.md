@@ -17,8 +17,8 @@
        *   [Add an Image](How-to-Add-a-Image)
        *   [Add Text](How-to-Add-Text)
        *   [Manage Colors](How-to-Manage-Colors)
-       *   [Add Interaction](How-to-Add-Interaction)
-       *   [Add Screen Transition](How-to-Add-a-Screen-Event)
+       *   [Add Screen Transition](How-to-Add-a-Screen-Transition)      
+       *   [Add Screen Triggered Event](How-to-Add-a-Screen-Event)
    *   [Multi-layering](UserGuide-MultiLayer)
    *   [Graphics Canvas](UserGuide-GraphicsCanvas)
 * Documentation

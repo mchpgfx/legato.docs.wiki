@@ -1,6 +1,6 @@
-# ![Microchip Technology](images/mhgs.png) How to add a Screen Event
+# ![Microchip Technology](images/mhgs.png) How to Trigger An Event At Screen Show
 
-It’s time to screen event behavior. You’ll start by working on the user interface created from [How to add a Screen Event](./How-to-Add-a-Widget-Event).
+It’s time to screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition).
 
 Events and business logic add behavior to your application. In this guide, we will add a event to respond to a notification that screen1 is displayed. We will add application logic to receive the event.
 
@@ -54,6 +54,7 @@ In this tutorial, you learned to enable an onShow event for screen1. This event 
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
+* [MPLAB® Harmony v3 Graphics Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)

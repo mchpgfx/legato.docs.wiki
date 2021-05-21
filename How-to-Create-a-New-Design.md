@@ -22,8 +22,8 @@ As you make your way through the guides, you’ll learn about concepts in Legato
     * [How to add a Scheme](./How-to-Add-Scheme)
     * [How to apply Scheme](./How-to-Apply-Scheme)
 * [How to add Interaction](./How-to-Add-Interaction)
-    * [How to add a Widget Event](./How-to-Add-a-Widget-Event)
-    * [How to add a Screen Event.](./How-to-Add-a-Screen-Event)
+    * [How to add a Widget Event](./How-to-Add-a-Screen-Transition)
+    * [How to trigger An Event At Screen Show.](./How-to-Add-a-Screen-Event)
 
 
 ***

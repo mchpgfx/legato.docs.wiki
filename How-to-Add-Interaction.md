@@ -12,20 +12,21 @@ We will also add an event to respond to a release event on the Exit button. In o
 
 Lastly, we will add an event to respond to a notification that screen1 has showed itself.
 
-* [How to add a Widget Event](./How-to-Add-a-Widget-Event)
-* [How to add a Screen Event](./How-to-Add-a-Screen-Event)
+* [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition)
+* [How to Trigger An Event At Screen Show](./How-to-Add-a-Screen-Event)
 
 ***
 
 # Next Step
 
-In this guide, you learned events allow you to control your application and add run-time response behavior on user interactions.  At this point, you’re ready to add a widget event. Go to the next tutorial in this series: [How to add a Widget Event](./How-to-Add-a-Widget-Event).
+In this guide, you learned events allow you to control your application and add run-time response behavior on user interactions.  At this point, you’re ready to add a widget event. Go to the next tutorial in this series: [How to add a Widget Event](./How-to-Add-a-Screen-Transition).
 
 
 ***
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
+* [MPLAB® Harmony v3 Graphics Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
 * [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
 * [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
