@@ -14,7 +14,7 @@ In addition to this section, specific platform FAQs are available at [MPLAB® Ha
 <details><summary>Legato Composer does not boot-up in MacOS</summary>
 <p>
 
-Please refer to the Mac OS section of the [Getting Started with Legato Composer](../Getting-Started-with-Composer) guide.
+Please refer to the Mac OS section of the [Getting Started with Legato Composer](Getting-Started-with-Composer) guide.
 
 </p>
 </details>
