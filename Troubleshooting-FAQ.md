@@ -11,14 +11,20 @@ If you can't find a reference to the problem you're having here, it may be cover
 In addition to this section, specific platform FAQs are available at [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:start).
 
 ## Graphics FAQs
+<details><summary>Legato Composer does not boot-up in MacOS</summary>
+<p>
+
+Please refer to the Mac OS section of the [Getting Started with Legato Composer](../Getting-Started-with-Composer) guide.
+
+</p>
+</details>
+
 <details><summary>How to Migrate Resistive Touch to Harmony v2.06? </summary>
 <p>
 
 The following link provides helpful customer dialog concerning Resistive Touch.
 
 https://www.microchip.com/forums/m1069348.aspx
-
-If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox/issues).
 
 </p>
 </details>
@@ -28,8 +34,6 @@ If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox
 
 https://www.microchip.com/forums/m1097504.aspx
 
-If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox/issues).
-
 </p>
 </details>
 
@@ -37,8 +41,6 @@ If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox
 <p>
 
 https://www.microchip.com/forums/m1035459.aspx
-
-If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox/issues).
 
 </p>
 </details>
@@ -84,8 +86,6 @@ There are two ways to solve this:
 1) Use the best practice of using laContext_IsDrawing in DISPLAY_Tasks to safe guard every SetActiveScreen and SetScheme calls.  This way the application is not overwhelming the graphics library.
 
 2) Increase the heap size to mitigate against crash from over usage and memory fragmentation.
-
-If this is not helpful, [Send Feedback](https://github.com/automaate/GFX_sandbox/issues).
 
 </p>
 </details>
