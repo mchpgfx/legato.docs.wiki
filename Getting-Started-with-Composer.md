@@ -36,7 +36,11 @@ These can be installed through the system package management system using the co
 
 The Legato Composer MacOS application bundle can be found in the folder 'gfx/middleware/legato/composer/macos'.
 
-There is a known issue with cloning and downloading MacOS application bundles from the MPLAB® Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
+There is a known issue with cloning and downloading MacOS application bundles from the MPLAB® Harmony graphics repository.  The Git tool does not preserve the executable bit on the actual Legato Composer application executable.  Users will need to update the execute permission on the file 'gfx/middleware/legato/composer/macos/composer.app/Contents/MacOS/composer'.  
+
+[How to Set File Permissions in Mac OS](https://www.macinstruct.com/tutorials/how-to-set-file-permissions-in-mac-os-x/)
+
+Once this is updated the application will properly launch as expected through the MHC tool and MacOS Finder applications.
 
 ***
 
