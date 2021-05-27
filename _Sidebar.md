@@ -12,6 +12,7 @@
    *   [Development Process](Driver-Development-Process)
 * User Guides
    *   [Legato Graphics Composer](UserGuide-LegatoComposer)
+       *   [Getting Started](Getting-Started-with-Composer)
        *   [Create a New Design](How-to-Create-a-New-Design)
        *   [Add a New Screen](How-to-Add-a-New-Screen)
        *   [Add an Image](How-to-Add-a-Image)
