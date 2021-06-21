@@ -77,6 +77,9 @@
 ![Multi-Layer in Composer](images/multi_layer_mhgc_howto.png)
 
 
+NOTE: If you have a hard time viewing this image, right-click and open the image in a new tab to enlarge it.
+
+
 * Here is a visualization of what goes on behind the scenes.
 
 
