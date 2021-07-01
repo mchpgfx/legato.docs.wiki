@@ -5,6 +5,7 @@
        * [IAR X IDE](Development-Using-IAR)
    *   [Quickstart](Application-QuickStart)
    *   [Demonstrations](Application-Demonstrations)
+   *   [Build From Scratch](Build-a-New-Application)
    *   [Migration](Application-Migration)
 * Drivers
    *   [Fundamentals](Driver-Essentials)
