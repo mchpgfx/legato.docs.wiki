@@ -21,6 +21,7 @@
        *   [Manage Colors](How-to-Manage-Colors)
        *   [Add Screen Transition](How-to-Add-a-Screen-Transition)      
        *   [Add Screen Triggered Event](How-to-Add-a-Screen-Event)
+       *   [Add Widget Event Callback](How-to-Add-a-Widget-Event-Callback)
    *   [Multi-layering](UserGuide-MultiLayer)
    *   [Graphics Canvas](UserGuide-GraphicsCanvas)
 * Documentation
