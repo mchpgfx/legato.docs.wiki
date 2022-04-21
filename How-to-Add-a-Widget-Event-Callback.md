@@ -1,53 +1,65 @@
-# ![Microchip Technology](images/mhgs.png) How to Trigger An Event At Screen Show
+# ![Microchip Technology](images/mhgs.png) How to Create A Widget Event Callback
 
-It’s time to screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition).
+Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
-Events and business logic add behavior to your application. In this guide, we will add a event to respond to a notification that screen1 is displayed. We will add application logic to receive the event.
+The previous guide [How to Add a Screen Event](./How-to-Add-a-Screen-Event) introduces event by teaching how to create an event to trigger a screen transition.  This guide teaches event callback and how to add an event callback to a widget.
 
-## Add a On Show Event for screen1
+## Event Callbacks
 
-Enable the On Show event
+Event callbacks can:
 
-1. In the Screen designer select **screen1** to activate its properties in the Object Editor.
+* Call Legato graphics library functions to update the user interface
+* Call a driver or peripheral library (PLIB) function to control hardware
+* Call application funcations for busines logic operations
 
-![Microchip Technology](images/lcug_quickstart_eventqsbutton.png)
+Different widgets have various kinds of events to add callbacks to.
 
-In the Object editor under Events section, enable **On Show**.
+![Screen and Event Callback](images/screen_and_widget_event_callback.png)
 
-![Microchip Technology](images/lcug_screen_event.png)
+## Enabling Event Callbacks with the Event Manager
 
-Upon MHC generate, the following event callback code will be generated:
+The Event Manager is an interface to enable/disable event callbacks for a screen as well as for all the even-capable widgets in that screen.
 
-**le_gen_screen_Screen1.h**
+In the Graphics Composer, press Event Manager under the Project menu item to access the Event Manager interface.
 
-    // Screen Events:
-    void Screen1_OnShow(); // called when this screen is shown);
+![Event Manager](images/using_the_event_manager.png)
 
-**le_gen_screen_Screen1.c**
+## Enabling Event Callbacks via the Object Editor
 
-    Screen1_OnShow(); // raise event |
+You can enable/disable screen and widget event callbacks by using the Object Editor also.
 
-**app_Screen1.c** - We recommend users create a separate application file for each screen. Event handlers defined in le_gen_screen_Screen1.h should be implemented in your app_Screen1.c file. Implement the following code in your app_Screen1.c file.
+The events for the screen will show-up in the Object Editor window when you select the screen in the Screens sub-window.
+![Screen Event Callbacks Object Editor](images/screen_event_object_editor.png)
 
-    // event handlers
-    void Screen1_OnShow()
-    {
-        // Add business logic to respond to the OnShow event
-<!--
-    Screen0_SplashHarmonyLogo->fn->setVisible(Screen0_SplashHarmonyLogo, LE_TRUE);
-    Screen0_SplashHarmonyLogo->fn->setAlphaEnabled(Screen0_SplashHarmonyLogo, LE_FALSE);
--->
-    }
+The events for the widget will show-up in the Object Editor window when you select the widget in the Screen Tree sub-window.
+![Widget Event Callbacks Object Editor](images/widget_event_object_editor.png)
 
-Click **File -> Save** to finalize your new event addition.
 
-![Microchip Technology](images/lcug_quickstart_save.png)
+## Implementing Event Callbacks
+
+Callback functions for enabled events are declared and called by the library.
+
+Event callback functions must be user-defined in application code.
+
+![Event Callback Code Generation](images/eventcallback_code_generation.png)
+
+
+## Event Filters - Custom Event Handling
+
+Event filters can be used to add or 'override' default widget event handling.
+
+The allow events like **Touch Down/Up/Move, Change Language, Widget Paint, Widget Move, Widget Resized, Widget Focus** to be handled in Application Code.
+
+Event filters can also be used to 'mute' specific events from being handled.
+
+![Custom Event Handling With Event Filters](images/custom_eevnt_handling_with_event_filter.png)
+
 
 ***
 
 # Next Step
 
-In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. At this point, you’re ready generate, build and run your application. This tutorial series is complete.
+At this point, you’re ready generate, build and run your application. This tutorial series is complete.
 
 
 ***
