@@ -24,7 +24,9 @@ There are three events available.
     <"Screen Name">_OnShow()
 
 Called right after the screen and children widgets are created
+
 TIP: Use to allocate and initialize run-time screen objects (e.g., strings)
+
 TIP: Use to restore widget states
 
 
@@ -32,14 +34,18 @@ TIP: Use to restore widget states
 
 Called right before the screen and children widgets are updated and redrawn. 
 This is periodically called inside the Legato task.
+
 TIP: Use to manage screen application states
+
 TIP: Use to set widget properties
 
 
     <"Screen Name">_OnHide()
 
 Called right before the screen and children widgets are destroyed/freed*
+
 TIP: Use to delete and free allocations for run-time screen objects
+
 TIP: Use to save widget states
 
 *screens marked ‘**persistent**’ are not destroyed when hidden and all dynamic allocations are preserved in memory.
