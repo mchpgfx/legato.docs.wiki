@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Trigger An Event At Screen Show
 
-It’s time to add a screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition.md).
+It’s time to add a screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition).
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
