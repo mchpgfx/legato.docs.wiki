@@ -102,7 +102,7 @@ Click **File -> Save** to finalize your new event addition.
 
 # Next Step
 
-In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. You can learn about widget event callback in the next guide [How to Add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback.md).
+In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. You can learn about widget event callback in the next guide [How to Add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback).
 
 
 ***
