@@ -60,12 +60,15 @@ a) Add a new C source file by right-clicking on Source Files, then go to New > O
 ![Add a new C source file](images/add_a_new_source_file.png)
 
 b) Set Categories to C
+
 c) Set File Types to ‘C Source File’
+
 d) Click ‘Next’
 
 ![Set file type](images/set_file_type.png)
 
 e) Set File Name to app_Screen0
+
 f) Click Finish to complete
 
 ![File name and click Finish](images/filename_click_finish.png)
@@ -75,6 +78,7 @@ g) Open the file app_Screen0.c
 ![Open Screen File](images/open_screen_file.png)
 
 h) Include the header file definitions.h
+
 i) Add the Widget Callback Definitions (HINT: Copy the function declarations from the screen header file and just add the definition)
 
 ![Add Callback Definitionas](images/add_callback_definitions.png)
