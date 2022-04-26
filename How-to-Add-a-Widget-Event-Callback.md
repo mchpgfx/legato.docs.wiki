@@ -43,6 +43,44 @@ Event callback functions must be user-defined in application code.
 
 ![Event Callback Code Generation](images/eventcallback_code_generation.png)
 
+### Event Callbacks Best Practice
+
+* Define all callback functions for a screen and widgets inside a screen-specific application source file.  This makes for a cleaner project since screen-specific code are in one source file.
+
+![Screen Specific Application Source Files](images/screen_specific_app_source_files.png)
+
+### Example: Adding Event Callbacks to Screen Specific Application Source File
+
+Here is an example of how to add event callbacks for a screen named "Screen0".  The callbacks are for several button widgets to activate some LEDS.
+
+In MPLABX:
+
+a) Add a new C source file by right-clicking on Source Files, then go to New > Other
+
+![Add a new C source file](images/add_a_new_source_file.png)
+
+b) Set Categories to C
+c) Set File Types to ‘C Source File’
+d) Click ‘Next’
+
+![Set file type](images/set_file_type.png)
+
+e) Set File Name to app_Screen0
+f) Click Finish to complete
+
+![File name and click Finish](images/filename_click_finish.png)
+
+g) Open the file app_Screen0.c
+
+![Open Screen File](images/open_screen_file.png)
+
+h) Include the header file definitions.h
+i) Add the Widget Callback Definitions (HINT: Copy the function declarations from the screen header file and just add the definition)
+
+![Add Callback Definitionas](images/add_callback_definitions.png)
+
+**NOTE: LEDx_On/Off macros are pre-defined in the SAM E70 XULT board BSP. If these macros are not available for your board, use MHC Pin Configuration to add these LED macros**
+
 
 ## Event Filters - Custom Event Handling
 
