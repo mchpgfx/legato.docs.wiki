@@ -22,6 +22,7 @@
        *   [Add Screen Transition](How-to-Add-a-Screen-Transition)      
        *   [Add Screen Triggered Event](How-to-Add-a-Screen-Event)
        *   [Add Widget Event Callback](How-to-Add-a-Widget-Event-Callback)
+       *   [Add Widget Event Filter](How-to-Add-a-Widget-Event-Filter)
    *   [Multi-layering](UserGuide-MultiLayer)
    *   [Graphics Canvas](UserGuide-GraphicsCanvas)
 * Documentation
