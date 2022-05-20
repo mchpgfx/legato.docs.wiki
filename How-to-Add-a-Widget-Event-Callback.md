@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Create A Widget Event Callback
+# ![Microchip Technology](images/mhgs.png) How to Add A Widget Event Callback
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
@@ -86,22 +86,11 @@ i) Add the Widget Callback Definitions (HINT: Copy the function declarations fro
 **NOTE: LEDx_On/Off macros are pre-defined in the SAM E70 XULT board BSP. If these macros are not available for your board, use MHC Pin Configuration to add these LED macros**
 
 
-## Event Filters - Custom Event Handling
-
-Event filters can be used to add or 'override' default widget event handling.
-
-The allow events like **Touch Down/Up/Move, Change Language, Widget Paint, Widget Move, Widget Resized, Widget Focus** to be handled in Application Code.
-
-Event filters can also be used to 'mute' specific events from being handled.
-
-![Custom Event Handling With Event Filters](images/custom_eevnt_handling_with_event_filter.png)
-
-
 ***
 
 # Next Step
 
-At this point, you’re ready generate, build and run your application. This tutorial series is complete.
+In this tutorial, you learned to about widget event callback.  You can learn about widget event filter in the next guide [How to Add a Widget Event Filter](./How-to-Add-a-Widget-Event-Filter).
 
 
 ***
