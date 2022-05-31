@@ -189,6 +189,14 @@ NOTE: If you have a hard time viewing this image, right-click and open the image
 </p>
 </details>
 
+### Pro Tip #6: If you are using multiple screens in your design, ensure all the screens have the same number of layers
+
+<details><summary>Click here to expand details</summary>
+<p>
+It is best practice to set all the screens in your design with the maximum number of layers needed for any one screen. For example, if you need three layers in screen 1 and only one layer in screen 2, please enable all three layers in screen 2 as well. You can add a clear panel widget to the layers that are unused.
+
+</p>
+</details>
 
 ***
 
