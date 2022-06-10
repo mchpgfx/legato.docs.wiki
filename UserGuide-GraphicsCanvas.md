@@ -4,6 +4,7 @@
 
 **NOTE:** The Graphics Canvas feature is only supported for devices with internal graphics controller with layer support such as the PIC32MZ DA or the SAM 9x60. 
 
+
 Click [here](https://youtu.be/gGD6TBCgQzg) for a visual demonstration of the Graphics Canvas feature.
 
 <details><summary>Click here to expand details</summary>
