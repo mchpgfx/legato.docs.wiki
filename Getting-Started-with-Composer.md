@@ -26,11 +26,11 @@ Legato Composer is has been tested using Ubuntu 18 LTS and Ubuntu 20 LTS.  The f
 
 | Name | Package Name |
 | ---- | --- |
-| [FreeType](https://www.freetype.org/) | libfreetype6-dev|
-| [FreeImage](https://freeimage.sourceforge.io/) | libfreeimage-dev |
-| [Zlib](http://www.zlib.net/) | libzlib-dev |
+| [FreeType](https://www.freetype.org/) | libfreetype6|
+| [FreeImage](https://freeimage.sourceforge.io/) | libfreeimage |
+| [Zlib](http://www.zlib.net/) | libzlib |
 
-These can be installed through the system package management system using the command **'sudo apt-get install libfreetype6-dev libfreeimage-dev libzlib-dev'**.
+These can be installed through the system package management system using the command **'sudo apt-get install libfreetype6 libfreeimage libzlib'**.
 
 #### MacOS
 
