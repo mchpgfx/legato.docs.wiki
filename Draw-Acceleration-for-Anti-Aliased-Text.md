@@ -18,6 +18,6 @@ This improves draw performance for anti-aliased text.  It works even when alpha-
 
 3. Use this accelerate scheme in the Label widgets and enable Background Fill.
 
-![Scheme Acceleration Configuration Table](images/scheme_acceleration_table.png)
+![Scheme Acceleration Label Widget](images/accelerate_scheme_label_widget.png)
 
 With this feature, alpha-blending is not required in the Renderer settings for anti-aliased text. If you’re using RGB565 RAW images and don’t need alpha blending for your widgets, you can disable alpha blending in Composer to accelerate rendering overall.
