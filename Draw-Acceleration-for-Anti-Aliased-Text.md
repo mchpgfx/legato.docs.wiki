@@ -6,6 +6,8 @@ Scheme Acceleration feature is introduced as of [gfx-v3.11.x](https://github.com
 
 This improves draw performance for anti-aliased text.  It works even when alpha-blending is disabled in the library.
 
+**NOTE:** As of [gfx-v3.11.1](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.11.1), Scheme Acceleration only works for Button and Label widgets.  
+
 ## Setting Up
 
 1. Select a scheme to accelerate in Composer, click the Accelerate Scheme button
