@@ -37,6 +37,7 @@
    *   [Dynamic Strings](How-to-Show-Dynamic-Labels)
    *   [Display Orientation](Changing-UI-Orientation)
    *   [Accelerate Anti-aliased Text Draw](Draw-Acceleration-for-Anti-Aliased-Text)
+   *   [Image Palette](How-to-Add-Image-with-Image-Palette)
 * Troubleshooting
    *   [FAQ](Troubleshooting-FAQ)
 * Release
