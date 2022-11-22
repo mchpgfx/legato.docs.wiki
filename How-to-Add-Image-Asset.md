@@ -34,6 +34,12 @@ Click **File -> Save** to finalize your new Screen addition.
 
 ***
 
+# Using the Image Palette Feature
+
+One of lossless image compression methods support is the palettized image.  Follow this guide to see how to setup and import a image with an image palette [How to Add Image with Image Palette](./How-to-Add-Image-with-Image-Palette).
+
+***
+
 # Next Step
 
 In this guide, you learned how to use the Image Manager to import two images to your existing design. Now the image is available to associate to a widget for display. At this point, you’re ready to add a button widget to which to assign the image..
