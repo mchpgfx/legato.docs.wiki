@@ -12,7 +12,9 @@ Now that we have a font we can create a String. The String manager is used to cr
 
 ![Microchip Technology](images/lcug_quickstart_stringadd.png)
 
-3.  Rename the **String** to **LabelWidgetString**. Select **String**. This will activate the **String** edit field left of the list. Use the Name field to rename String to **LabelWidgetString**. An optional description can be applied. Insert **NewDesign** in the Value field. 
+3.  Make sure to assign a font to the string or the string will not display on the Screen Designer.
+
+4.  Rename the **String** to **LabelWidgetString**. Select **String**. This will activate the **String** edit field left of the list. Use the Name field to rename String to **LabelWidgetString**. An optional description can be applied. Insert **NewDesign** in the Value field. 
 
 
 Click **File -> Save** to save your new Screen create.
