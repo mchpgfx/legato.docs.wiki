@@ -6,7 +6,7 @@ The Image Palette feature reduces the non-volatile memory storage space required
 
 Legato supports image palette in RGB565, RGB888, or RGBA8888.  All 256 entries has to be of the same color gamut.
 
-Legato Composer does not generate the image palette.  The image palette has to come from the image asset and an image palette entry is made at image import.  The image palette is then stored as an entry in the image asset table.  To further reduce non-volatile storage requirements, multiple indexed images can reference the same image palette.
+Legato Composer does not generate the image palette.  The image palette has to come from the image asset and an image palette entry is made at image import.  The image palette is then stored as an entry in the image asset table.  To further reduce non-volatile storage requirements, **multiple indexed images can reference the same image palette.**
 
 Image Palette is a separate feature from Global Palette but the features can be used in conjunction.  When both features are used, the entries of the Image Palette CLUT turns into index reference to the Global Palette CLUT.
 
