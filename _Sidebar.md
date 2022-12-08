@@ -27,6 +27,8 @@
    *   [Graphics Canvas](UserGuide-GraphicsCanvas)
 * Documentation
    *   [Legato Library APIs](https://mchpgfx.github.io/legato.docs/html/index.html)
+* Best Practices
+   *   [Check For Draw Completion](Check-For-Draw-Completion)
 * Advanced Topics
    *   [Double Buffering](Double-Buffering)
    *   [Memory Management](How-to-Manage-Memory)
