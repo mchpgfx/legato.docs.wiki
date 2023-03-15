@@ -12,11 +12,16 @@ These tutorials provide how-to guides and best practices for using Legato Compos
     * [How to add Text](./How-to-Add-Text)
     * [How to Manage Colors](./How-to-Manage-Colors)
     * [How to add Interaction](./How-to-Add-Interaction)
+    *   [How to add a Screen Triggered Event](./How-to-Add-a-Screen-Event)
+    *   [How to add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback)
+    *   [How to add a Widget Event Filter](./How-to-Add-a-Widget-Event-Filter)
 
 ### Advanced Topics
 
-* [How to Manage Memory](./How-to-Manage-Memory)
+* [Multi-layering](./UserGuide-MultiLayer)
+* [Memory Managment](./How-to-Manage-Memory)
 * [How to Show Dynamic Labels](./How-to-Show-Dynamic-Labels)
+
 
 <!--
 ### Quickstart Guides
