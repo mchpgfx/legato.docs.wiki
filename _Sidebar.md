@@ -1,4 +1,3 @@
-* [Introduction](MPLAB-Harmony-Graphics-Introduction)
 * Applications
    *   [Fundamentals](Application-Essentials)
    *   [Development Process](Application-Development-Process)
