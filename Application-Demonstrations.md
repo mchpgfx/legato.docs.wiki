@@ -36,7 +36,7 @@ The table below shows that legato_quickstart can be downloaded from application 
 
 <details><summary>Legato Benchmark</summary>
 <p>
-The legato_benchmark demonstration is an engineer demonstration to compare a standard set of Legato graphics draw features across various platforms and display configurations. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
+The legato_benchmark is an engineer demonstration to compare a standard set of Legato graphics draw features across various platforms and display configurations. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
 
 The table below shows that legato_benchmark can be downloaded from application repositories grouped by Microchip product family.
 | Repository | Product family |
