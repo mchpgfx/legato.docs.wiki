@@ -201,7 +201,7 @@ Follow this [guide](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Reposit
 For information on what is included in an MPLAB® Harmony Graphics Suite [release version](https://microchip-mplab-harmony.github.io/gfx/), please read MPLAB® Harmony Graphics Suite [release notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html).
 
 ## Advanced Graphics Applications
-To sample the features and performance of MPLAB® Harmony Graphics Suite, we recommend browsing for Legato applications at [MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=legato).
+To sample the features and performance of MPLAB® Harmony Graphics Suite, we recommend looking at the [application demonstrations guide](https://github.com/mchpgfx/legato.docs/wiki/Application-Demonstrations) or browsing for Legato applications at [MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=legato).
 
 ## Getting started
 To get started quickly, we recommend learning about our [quickstart pre-built](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato_quickstart) applications.
