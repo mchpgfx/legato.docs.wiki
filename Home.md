@@ -19,13 +19,18 @@ MHGS comes equipped with several features that make it the ideal solution for em
 MPLAB® Harmony Graphics Suite is available for free. Read the MPLAB® Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://microchip-mplab-harmony.github.io/gfx/mplab_harmony_license.html).
 
 ## Download
-[Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB® Harmony v3 Framework. For information on what is included in a MPLAB® Harmony Graphics Suite [release version](https://microchip-mplab-harmony.github.io/gfx/), please read MPLAB® Harmony Graphics Suite [release notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html).
+[Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB® Harmony v3 Framework is a prerequisite. 
+
+Follow this [guide](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Repositories) for instructions to download [MPLAB® Harmony Graphics Suite](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Repositories).
+
+For information on what is included in an MPLAB® Harmony Graphics Suite [release version](https://microchip-mplab-harmony.github.io/gfx/), please read MPLAB® Harmony Graphics Suite [release notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html).
 
 ## Advanced Graphics Applications
 To sample the features and performance of MPLAB® Harmony Graphics Suite, we recommend browsing for Legato applications at [MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=legato).
 
 ## Getting started
-To get started quickly, we recommend learning about our [quickstart pre-built](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato_quickstart) applications.  
+To get started quickly, we recommend learning about our [quickstart pre-built](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato_quickstart) applications.
+
 
 ***
 
