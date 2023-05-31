@@ -13,7 +13,7 @@ The application repositories contain MPLABX graphics demo applications projects.
 |  Repository   |  Description  |
 | ------------- | ------------- |
 | [gfx](https://github.com/Microchip-MPLAB-Harmony/gfx)  | This repository contains the latest Legato Graphics library code and tools. It is updated regularly. It does not contain any applications. It has a [reference page](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) to graphics repositories compatible with Legato graphics. |
-| [gfx_aria](https://github.com/Microchip-MPLAB-Harmony/gfx_aria) | This repository contains the obsoleted Aria Graphics library code and   |
+| [gfx_aria](https://github.com/Microchip-MPLAB-Harmony/gfx_aria) | This repository contains code and tools for the obsoleted Aria Graphics library, as well as Aria graphics demo applications. **This repository should not be co-located with the gfx repo. This is published for archival purposes. It should only be used in place of gfx.**|
 
 # Methods to Download
 
