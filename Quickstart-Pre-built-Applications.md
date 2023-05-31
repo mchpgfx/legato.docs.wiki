@@ -22,31 +22,7 @@ Follow the steps below to run a quickstart application.
 
 3. Under **Projects**, right-click project name, select **Set as Main Project**.
 
-## Step 3: Launch MPLAB® Harmony Configurator (MHC)
-1. After the project opens, start the MPLAB® Harmony Configurator. In the MPLAB® X IDE, select **_`Tools->Embedded->MPLAB® Harmony Configurator`_**.
-2. Select the path to the folder containing the MPLAB® Harmony framework and click **Launch**.
-3. The Configuration Database Setup window opens. Select **[] gfx**, then click Launch.
-4. After MHC is loaded, observe the **Project Graph**.
-
-## Step 4. Generate Source Code
-1. When done, click the **Save** icon before generating the code, as shown below.
-
-![Microchip Technology](images/save_mhc_step1.png)
-
-2. Save the configuration in its default location when prompted.
-
-3. Click on the **Code Generate** button, as shown below, to start generating code.
-
-![Microchip Technology](images/generate_code_step1.png)
-
-4. Click on the **Generate** button in the **Generate Project** window, keeping the default settings as shown below.
-If prompted to save the configuration, click **Save**.
-
-![Microchip Technology](images/generate_code_step2.png)
-
-MHC will include all the MPLAB® Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project.
-
-## Step 5. Program Device
+## Step 3. Program Device
 
 1. Clean and build your application by clicking the **Clean and Build** button below.
 
