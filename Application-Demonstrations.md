@@ -34,6 +34,23 @@ The table below shows that legato_quickstart can be downloaded from application 
 ![Microchip Technology](images/wiki_legato_quickstart.png)
 
 
+<details><summary>Legato Showcase</summary>
+<p>
+The legato_showcase demonstrates various features and widgets of the Legato graphics library in a practical application environment. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
+
+The table below shows that legato_showcase can be downloaded from application repositories grouped by Microchip product family.
+| Repository | Product family |
+| ---------- | -------------- |
+| [gfx_apps_pic32cm_le_ls](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cm_le_ls/tree/master/apps/legato_oled_showcase) | Graphics Application examples for PIC32CM LE/LS Family |
+| [gfx_apps_pic32mz_da (Round Display)](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/tree/master/apps/legato_showcase_round) | Graphics Application examples for: <br> PIC32MZ Graphics (DA) Family <br> PIC32MZ Graphics (DAK/DAL/DAR/DAS) Family |
+| [gfx_apps_pic32mz_da (internal SRAM only)](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/tree/master/apps/legato_climate_control) | Graphics Application examples for: <br> PIC32MZ Graphics (DA) Family <br> PIC32MZ Graphics (DAK/DAL/DAR/DAS) Family |
+| [gfx_apps_sam_d5x_e5x](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/tree/master/apps/legato_showcase_plus) | Graphics Application examples for SAM D5x/E5x family|
+| [gfx_apps_sam_d5x_e5x (SAM E51 IGAT)](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/tree/master/apps/legato_igat_showcase) | Graphics Application examples for SAM D5x/E5x family|
+</p>
+</details>
+
+![Microchip Technology](images/wiki_legato_showcase_round.png)
+
 <details><summary>Legato Benchmark</summary>
 <p>
 The legato_benchmark is an engineer demonstration to compare a standard set of Legato graphics draw features across various platforms and display configurations. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
@@ -68,21 +85,6 @@ The table below shows that legato_dashboard can be downloaded from application r
 </details>
 
 ![Microchip Technology](images/wiki_legato_dashboard.png)
-<details><summary>Legato Climate Control</summary>
-<p>
-The legato_climate_control application emulates an interactive, touch-enabled vehicle climate control GUI.  It demonstrates 24-bit color, multi-layer, WVGA resolution design using Global Color Palette Look-Up Table (CLUT), using the PIC32MZ DA with internal SRAM.
-</p>
-</details>
-
-![Microchip Technology](images/wiki_legato_climate_control.png)
-
-<details><summary>Legato Cooker</summary>
-<p>
-The legato_cooker application demonstrates the ability of the SAM D5x/E5x device family to support a practical applicance UI.
-</p>
-</details>
-
-![Microchip Technology](images/wiki_legato_cooker.png)
 
 ***
 
