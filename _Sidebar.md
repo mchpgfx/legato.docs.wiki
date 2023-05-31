@@ -1,12 +1,12 @@
 * Download
    *   [Repositories](Graphics-Repositories)
    *   [Demonstrations](Application-Demonstrations)
+   *   [Quickstart](Quickstart-Pre-built-Applications)
 * Applications
    *   [Fundamentals](Application-Essentials)
    *   [Development Process](Application-Development-Process)
        * [MPLAB® X IDE](Development-Using-MPLABX)
        * [IAR X IDE](Development-Using-IAR)
-   *   [Quickstart](Application-QuickStart)
    *   [Build From Scratch](Build-a-New-Application)
    *   [Migration](Application-Migration)
 * Drivers
