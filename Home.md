@@ -194,7 +194,7 @@ Learn more about [Legato Graphics Composer](UserGuide-LegatoComposer).
 MPLAB® Harmony Graphics Suite is available for free. Read the MPLAB® Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://microchip-mplab-harmony.github.io/gfx/mplab_harmony_license.html).
 
 ## Download
-[Download](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB® Harmony v3 Framework is a prerequisite. 
+[Downloading](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB® Harmony v3 Framework is a prerequisite. 
 
 Follow this [guide](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Repositories) for instructions to download [MPLAB® Harmony Graphics Suite](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Repositories).
 
