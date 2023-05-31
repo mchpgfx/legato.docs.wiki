@@ -10,9 +10,7 @@ Follow the steps below, to run a quickstart application.
 
 |## Step 1: Get the quickstart app
 
-1. Clone the [Harmony v3 GFX](https://github.com/Microchip-MPLAB-Harmony/gfx.git) repository.
-
-> git clone https://github.com/Microchip-MPLAB-Harmony/gfx.git
+1. Download the applicable [repositories](Graphics-Repositories).
 
 ## Step 2: Import the quickstart app
 
@@ -20,7 +18,8 @@ Follow the steps below, to run a quickstart application.
 
 ![Microchip Technology](images/existingproj1.png)
 
-2. Navigate to the **`apps`/`aria_quickstart/firmware`** and select one of the [MPLAB® X quickstart projects](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps/aria_quickstart/firmware). Then click **Open Project** button.
+2. Navigate to the **`apps`/`legato_quickstart/firmware`** and select one of the [MPLAB® X quickstart projects](Application-Demonstrations). Then click **Open Project** button.
+
 3. Under **Projects**, right-click project name, select **Set as Main Project**.
 
 ## Step 3: Launch MPLAB® Harmony Configurator (MHC)
@@ -59,7 +58,7 @@ MHC will include all the MPLAB® Harmony library files and generate the code bas
 
 ***
 ## Next Steps
-* Build and run our [feature applications](Application-Demonstrations)
+* Build and run our [applications](Application-Demonstrations)
 * Understand our [board support facilities](Quickstart-Board-Support-Application)
 * Learn how to [build a new applications](Build-a-New-Application)
 
