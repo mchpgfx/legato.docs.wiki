@@ -58,7 +58,7 @@ MHC will include all the MPLAB® Harmony library files and generate the code bas
 
 3. Observe in the MPLABX console output window for successful deployment.
 
-4. Review the Quickstart [application documentation](Application-Demonstration) to confirm matching output on display.
+4. Review the Quickstart [application documentation](Application-Demonstrations) to confirm matching output on display.
 
 ***
 ## Next Steps
