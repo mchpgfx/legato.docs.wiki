@@ -8,7 +8,7 @@ To find a detailed description of these applications, see [Examples and Demonstr
 
 Follow the steps below to run a quickstart application.
 
-|## Step 1: Get the Quickstart app
+## Step 1: Get the Quickstart app
 
 1. Download the applicable [repositories](Graphics-Repositories).
 
