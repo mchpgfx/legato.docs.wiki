@@ -2,9 +2,9 @@
 
 A collection of application quickstart tutorials are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly. These guides were created using Microchip [supported development boards](Supported-Development-Boards). 
 
-Although these guides run on Microchip boards, customers are free to reference our solutions to enable their custom designs.
+Although these guides run on Microchip boards, customers can reference our solutions to enable their custom designs.
 
-Note: Complete applications are part of each MPLAB® Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
+Note: Complete applications are part of each MPLAB® Harmony distribution. Visit the [application demonstrations](Application-Demonstrations) page for more information.
 
 <!--
 ### QuickStart Applications Demonstrate
@@ -18,7 +18,6 @@ Note: Complete applications are part of each MPLAB® Harmony distribution. Visit
 
 * Get started quickly running a [pre-built quickstart application](Quickstart-Pre-built-Applications
 )
-* Check out features and signature UIs with a [feature application](Application-Demonstrations)
 * Create your own [board support application](Quickstart-Board-Support-Application)
 * Learn how to [build new applications](Build-a-New-Application) quickly
 
