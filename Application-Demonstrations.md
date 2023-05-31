@@ -2,15 +2,15 @@
 
 Complete applications are part of each MPLAB® Harmony Graphics Suite distribution.
 
-A collection of [featured applications](Feature-Applications) are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly. 
+A collection of [featured applications](Feature-Applications) are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly.
 
 These applications were created using Microchip [supported development boards](Supported-Development-Boards). 
 
-To find a detailed description of these applications, see [Aria Applications](https://microchip-mplab-harmony.github.io/gfx/docs/aria/html/frames.html?frmname=topic&frmfile=00727.html) and [Legato Applications](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/pages.html).
-
-
+Please download the applications from their respective [application repositories](Graphics-Repositories) to access them.
 
 Although these examples run on Microchip development boards, customers can reference our solutions to enable their custom designs.
+
+Click on ► for each application type to see the description and download availability.
 
 <details><summary>Legato Quickstart</summary>
 <p>
