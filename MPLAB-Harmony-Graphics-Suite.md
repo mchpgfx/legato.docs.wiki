@@ -82,11 +82,11 @@ Apps included in a release have no special status other than to run on Microchip
 
 ## Graphic Suite Tutorials
 
-* [Getting started with Application Essentials](Application-Essentials)
-* [Getting started with Configurator](Configurator)
-* [Getting started with Composer](Composer)
-* [Getting started with Graphics Library](Graphics-Library)
-* [Getting started with Display Manager](Display-Manager)
+* [Getting started with Application Essentials](Application-Essentials.md)
+* [Getting started with Configurator](Configurator.md)
+* [Getting started with Composer](Composer.md)
+* [Getting started with Graphics Library](Graphics-Library.md)
+* [Getting started with Display Manager](Display-Manager.md)
 
 ***
 

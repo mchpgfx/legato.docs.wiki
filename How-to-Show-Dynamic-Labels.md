@@ -29,10 +29,6 @@ a.	Set **Size** to *60* and check **Antialias**
 
 ![Microchip Technology](images/sdl_bolditalic.png)
 
-b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Character** to **32** and **Ending Character** to **127**. This adds the glyphs for the basic alphanumeric ASCII characters to the Font Asset.
-
-![Microchip Technology](images/sdl_add_glyph_range.png)
-
 6.	In **Composer**, click **Assets -> Strings** to open the Strings Window and Add a new string.
 
 ![Microchip Technology](images/sdl_strings_window.png)
@@ -100,6 +96,9 @@ b.	Declare the highlighted variables below:
 
     //Legato string object
     static leFixedString counterString;
+
+    //Legato Label object
+    leLabelWidget* CounterLabel;
 
 ![Microchip Technology](images/sdl_app_data.png)
 

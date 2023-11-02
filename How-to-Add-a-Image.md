@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to add an Image
 
-It’s time to add a new image. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background).
+It’s time to add a new image. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background.md).
 
 User interfaces are more engaging with Images. Images are more than just pictures; they have the power to make your design compelling and understandable. In this tutorial we will first add an Image asset and then a Image Widget to display the image assets.
 
@@ -8,15 +8,15 @@ Adding an image is a two part process. First you have to upload the Image asset 
 
 We guide you through this process in the following guides:
 
-* [How to Add Image Asset](./How-to-Add-Image-Asset)
-* [How to Add Image Widget](./How-to-Add-Image-Widget)
-* [How to add a Button Widget](./How-to-Add-Button-Widget).
+* [How to Add Image Asset](./How-to-Add-Image-Asset.md)
+* [How to Add Image Widget](./How-to-Add-Image-Widget.md)
+* [How to add a Button Widget](./How-to-Add-Button-Widget.md).
 
 ***
 
 # Next Step
 
-In this guide, you learn that displaying an image or picture is a two part process - adding an image asset and then display it with a widget. Go to the next guide in this series: [How to Add Image Asset](./How-to-Add-Image-Asset).
+In this guide, you learn that displaying an image or picture is a two part process - adding an image asset and then display it with a widget. Go to the next guide in this series: [How to Add Image Asset](./How-to-Add-Image-Asset.md).
 
 
 ***

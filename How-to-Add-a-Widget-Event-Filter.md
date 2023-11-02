@@ -2,7 +2,7 @@
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
-The previous guide [How to Add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback) teaches how to create an widget event callback to widget.  This guide teaches widget event filter and how to set one up.
+The previous guide [How to Add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback.md) teaches how to create an widget event callback to widget.  This guide teaches widget event filter and how to set one up.
 
 ## Event Filters - Custom Event Handling
 

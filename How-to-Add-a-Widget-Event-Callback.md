@@ -2,7 +2,7 @@
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
-The previous guide [How to Add a Screen Event](./How-to-Add-a-Screen-Event) introduces event by teaching how to create an event to trigger a screen transition.  This guide teaches event callback and how to add an event callback to a widget.
+The previous guide [How to Add a Screen Event](./How-to-Add-a-Screen-Event.md) introduces event by teaching how to create an event to trigger a screen transition.  This guide teaches event callback and how to add an event callback to a widget.
 
 ## Event Callbacks
 
@@ -10,7 +10,7 @@ Event callbacks can:
 
 * Call Legato graphics library functions to update the user interface
 * Call a driver or peripheral library (PLIB) function to control hardware
-* Call application funcations for busines logic operations
+* Call application functions for business logic operations
 
 Different widgets have various kinds of events to add callbacks to.
 
@@ -18,7 +18,7 @@ Different widgets have various kinds of events to add callbacks to.
 
 ## Enabling Event Callbacks with the Event Manager
 
-The Event Manager is an interface to enable/disable event callbacks for a screen as well as for all the even-capable widgets in that screen.
+The Event Manager is an interface to enable/disable event callbacks for a screen as well as for all the event-capable widgets in that screen.
 
 In the Graphics Composer, press Event Manager under the Project menu item to access the Event Manager interface.
 
@@ -90,7 +90,7 @@ i) Add the Widget Callback Definitions (HINT: Copy the function declarations fro
 
 # Next Step
 
-In this tutorial, you learned to about widget event callback.  You can learn about widget event filter in the next guide [How to Add a Widget Event Filter](./How-to-Add-a-Widget-Event-Filter).
+In this tutorial, you learned to about widget event callback.  You can learn about widget event filter in the next guide [How to Add a Widget Event Filter](./How-to-Add-a-Widget-Event-Filter.md).
 
 
 ***

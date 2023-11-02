@@ -6,14 +6,14 @@ Found here, are a collection of MPLAB® Harmony Graphics Suite issues and errata
 
 
 ## GFX v3.6.0 Post Release Errata
-* [Aria graphics application does not generate. Stops at 99%](Errata-v3.6.0-Aria-Generate-Stops)
+* [Aria graphics application does not generate. Stops at 99%](Errata-v3.6.0-Aria-Generate-Stops.md)
 
 ## GFX v3.7.0 Post Release Errata
-* [Aria Infotainment Demo: Regenerate code leads to build error with MHC v3.5.0 or newer](Errata-Aria-Infotainment-MHC-v3.5.0)
+* [Aria Infotainment Demo: Regenerate code leads to build error with MHC v3.5.0 or newer](Errata-Aria-Infotainment-MHC-v3.5.0.md)
 
 ***
 
-In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](Application-Troubleshooting).
+In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](Application-Troubleshooting.md).
 
 ***
 
@@ -25,4 +25,4 @@ If you are new to MPLAB® Harmony, you should probably start with these tutorial
 
 ***
 
-**Is this page helpful**? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

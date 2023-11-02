@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a Button Widget
 
-It’s time to add a new Image widget. You’ll start by working on the user interface created from [How to Add Image Widget](./How-to-Add-Image-Widget).
+It’s time to add a new Button widget. You’ll start by working on the user interface created from [How to Add Image Widget](./How-to-Add-Image-Widget.md).
 
 ## Add a Button
 
@@ -20,7 +20,7 @@ The size of the image is obtained using **Source Width** and **Source Height** i
 
 # Next Step
 
-In this guide, you learned how add a Button widget and set its properties. You also learned that a Button widget can display a icon using a Image asset by setting its Image field. Go to the next guide in this tutorial: [How to add Text](./How-to-Add-Text).
+In this guide, you learned how add a Button widget and set its properties. You also learned that a Button widget can display a icon using a Image asset by setting its Image field. Go to the next guide in this tutorial: [How to add Text](./How-to-Add-Text.md).
 
 ***
 

@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Build a New Application
 
-A collection of guides are provided with MPLAB® Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](Supported-Development-Boards). Although these guides run on Microchip boards, customers are free to reference any board and application for their custom designs.
+A collection of guides are provided with MPLAB® Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](Supported-Development-Boards.md). Although these guides run on Microchip boards, customers are free to reference any board and application for their custom designs.
 
 Note: Complete applications are part of each MPLAB® Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
@@ -14,9 +14,9 @@ Note: Complete applications are part of each MPLAB® Harmony distribution. Visit
 
 ## Legato
 
-* [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
-* [QuickStart on SAM E54 Curiosity Ultra Evaluation Kit + Curiosity Pro Display](QuickStart-on-SAME54-Curiosity-Ultra-Evaluation-Kit-CPRO)
-* [QuickStart on PIC32MZ DA Curiosity Development Kit](QuickStart-PIC32MZ-DA-Curiosity-Development-Kit)
+* [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit.md)
+* [QuickStart on SAM E54 Curiosity Ultra Evaluation Kit + Curiosity Pro Display](QuickStart-on-SAME54-Curiosity-Ultra-Evaluation-Kit-CPRO.md)
+* [QuickStart on PIC32MZ DA Curiosity Development Kit](QuickStart-PIC32MZ-DA-Curiosity-Development-Kit.md)
 
 ***
 
@@ -28,4 +28,4 @@ If you are new to MPLAB® Harmony, you should probably start with these tutorial
 
 ***
 
-**Is this page helpful**? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

@@ -1,13 +1,13 @@
 # ![Microchip Technology](images/mhgs.png) How to Manage Colors
 
-It’s time to add colors. You’ll start by working on the user interface created from [How to add a Label Widget](./How-to-Add-Label-Widget).
+It’s time to add colors. You’ll start by working on the user interface created from [How to add a Label Widget](./How-to-Add-Label-Widget.md).
 
-* [How to Add Scheme](./How-to-Add-Scheme)
-* [How to Apply Scheme](./How-to-Apply-Scheme)
+* [How to Add Scheme](./How-to-Add-Scheme.md)
+* [How to Apply Scheme](./How-to-Apply-Scheme.md)
 
 ***
 In this guide, you learned that color the creation of a scheme and the assignment to a widget. At this point, you’re ready to apply a Scheme.
-Go to the next tutorial in this series: [How to Add Scheme](./How-to-Add-Scheme).
+Go to the next tutorial in this series: [How to Add Scheme](./How-to-Add-Scheme.md).
 
 ***
 

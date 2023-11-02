@@ -81,4 +81,4 @@ If you are familiar with MPLAB® Harmony Graphics Suite
    *   [Frequently Asked Questions (FAQs)](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Troubleshooting)
 
 
-**Is this page helpful**? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

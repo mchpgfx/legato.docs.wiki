@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a Label Widget
 
-It’s time to add a Label widget. You’ll start by working on the user interface created from [How to add a String](./How-to-Add-String).
+It’s time to add a Label widget. You’ll start by working on the user interface created from [How to add a String](./How-to-Add-String.md).
 
 ## Add a Label Widget 
 
@@ -29,7 +29,7 @@ Click **File -> Save** to save your new Screen create.
 # Next Step
 
 In this guide, you learned how to create a String asset. The String can be assigned to Widget. At this point, you’re ready to add colors.
-Go to the next tutorial in this series: [How to Manage Colors](./How-to-Manage-Colors).
+Go to the next tutorial in this series: [How to Manage Colors](./How-to-Manage-Colors.md).
 
 ***
 

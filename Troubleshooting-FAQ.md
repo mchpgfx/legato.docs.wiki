@@ -6,7 +6,7 @@ You may encounter an issue in the course of using MPLAB® Harmony Graphics Suite
 
 The following list has been compiled over the course of years of MPLAB® Harmony Graphics Suite usage. 
 
-If you can't find a reference to the problem you're having here, it may be covered in a [post-release errata](Issues-and-Errata), in a [reported github issue](https://github.com/Microchip-MPLAB-Harmony/gfx/issues) or in the [MPLAB® Harmony Forum](https://www.microchip.com/forums/f291.aspx).
+If you can't find a reference to the problem you're having here, it may be covered in a [post-release errata](Issues-and-Errata.md), in a [reported github issue](https://github.com/Microchip-MPLAB-Harmony/gfx/issues) or in the [MPLAB® Harmony Forum](https://www.microchip.com/forums/f291.aspx).
 
 In addition to this section, specific platform FAQs are available at [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:start).
 

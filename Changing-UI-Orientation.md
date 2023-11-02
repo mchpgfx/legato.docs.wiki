@@ -60,9 +60,9 @@ For specific controller configuration see the How-To guides below.
 
 The guides below demonstrate orientation configuration by leveraging an existing released application to illustrate how to change orientation.
 
-* [LCC Display Driver - 90 degree orientation (Software Method)](Setting-Orientation-LCC-Display-Driver)
-* [GLCD Display Driver - 90 degree orientation (Software Method))](Setting-Orientation-GLCD-Display-Driver)
-* [External Controller (ILI9488) - 270 degree orientation (Hardware Method)](Setting-Orientation-External-Controller)
+* [LCC Display Driver - 90 degree orientation (Software Method)](Setting-Orientation-LCC-Display-Driver.md)
+* [GLCD Display Driver - 90 degree orientation (Software Method))](Setting-Orientation-GLCD-Display-Driver.md)
+* [External Controller (ILI9488) - 270 degree orientation (Hardware Method)](Setting-Orientation-External-Controller.md)
 
 
 ***

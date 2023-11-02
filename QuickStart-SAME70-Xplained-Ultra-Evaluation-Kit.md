@@ -311,7 +311,7 @@ On the **Welcome Dialog**, select **Create a new project using the new project w
 ![Microchip Technology](images/lcug_welcome.png)
 
 
-Create a template design by following the steps in the [How to Create a Simple Design Using the Project Wizard](How-to-Use-New-Project-Wizard) guide.
+Create a template design by following the steps in the [How to Create a Simple Design Using the Project Wizard](How-to-Use-New-Project-Wizard.md) guide.
 Make sure to set display resolution to **Width**: **480** and **Height**: **320**, **Color Mode**: **RGB565**, **Memory Profile**: **M7**.  
 
 Click **Start with a basic quickstart project template** to automatically create a UI design. 
@@ -380,4 +380,4 @@ Specifically, you used MPLAB® Harmony Configurator (MHC) to configure SAM E70. 
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAM E70 Development Board with MPLAB® Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 ***
-**Is this page helpful**? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

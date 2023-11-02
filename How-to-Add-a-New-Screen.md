@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to add a New Screen
 
-It’s time to add a new screen. You’ll start by working on the user interface created from [How to create a New Project](./How-to-Use-New-Project-Wizard).
+It’s time to add a new screen. You’ll start by working on the user interface created from [How to create a New Project](./How-to-Use-New-Project-Wizard.md).
 
 A UI is like a picture book. Complex book has many pages to communicate its message, similarily, a more complex UI may has more than one Screen to provide appropriate communication to the user. Pages in composer are called Screens. 
 
@@ -35,7 +35,7 @@ Click **File > Save** to save your screen addition.
 # Next Step
 
 In this tutorial, you learned how to use the Screens Pane to add a new screen to your existing design. You also learned that screen1 has no background or is transparent.
-Go to the next guide in this series: [How to Add Background](./How-to-Add-a-Background).
+Go to the next guide in this series: [How to Add Background](./How-to-Add-a-Background.md).
 
 ***
 

@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to add a Image Asset
 
-It’s time to add a new image asset. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background).
+It’s time to add a new image asset. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background.md).
 
 ## Add an Image
 
@@ -16,9 +16,9 @@ Follow these steps to import an image:
 
 ![Microchip Technology](images/lcug_quickstart_imagemanager.png)
 
-2. Import the mhcp_large image to the list of images. Select the image icon on the toolbar. Alternatively, you can click
+2. Import the mchp_large image to the list of images. Select the image icon on the toolbar. Alternatively, you can click
 **File->Import RGB Image**. Both selections will launch the **Import RGB Image** file browser. Navigate to:
-*<root>gfx/middleware/legato/composer/assets/image*. Select **mhcp_large.bmp**
+*<root>gfx/middleware/legato/composer/assets/image*. Select **mchp_large.bmp**
 
 ![Microchip Technology](images/lcug_import_mchp.png)
 
@@ -36,14 +36,14 @@ Click **File -> Save** to finalize your new Screen addition.
 
 # Using the Image Palette Feature
 
-One of lossless image compression methods support is the palettized image.  Follow this guide to see how to setup and import a image with an image palette [How to Add Image with Image Palette](./How-to-Add-Image-with-Image-Palette).
+One of lossless image compression methods support is the palettized image.  Follow this guide to see how to setup and import a image with an image palette [How to Add Image with Image Palette](./How-to-Add-Image-with-Image-Palette.md).
 
 ***
 
 # Next Step
 
 In this guide, you learned how to use the Image Manager to import two images to your existing design. Now the image is available to associate to a widget for display. At this point, you’re ready to add a button widget to which to assign the image..
-Go to the next tutorial in this series: [How to add Image Widget](./How-to-Add-Image-Widget)
+Go to the next tutorial in this series: [How to add Image Widget](./How-to-Add-Image-Widget.md)
 
 
 ***

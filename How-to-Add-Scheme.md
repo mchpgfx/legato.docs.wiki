@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a New Scheme
 
-It’s time to add a Scheme. You’ll start by working on the user interface created from [How to add Label Widget](./How-to-Add-Label-Widget).
+It’s time to add a Scheme. You’ll start by working on the user interface created from [How to add Label Widget](./How-to-Add-Label-Widget.md).
 
 By default, a New Project has a default scheme called WhiteScheme. The user is encouraged to define a scheme which adheres to their design goals. A design my have many schemes for each individual widget or it may share scheme across widgets.
 
@@ -14,7 +14,7 @@ The color of the label and text is maintained by a scheme palette which defines 
 
 ![Microchip Technology](images/lcug_quickstart_schemeadd.png)
 
-32.  Use the Scheme Editor to rename the **Scheme** to **LabelWidgetScheme**. Select **Scheme**. This will activate the scheme editor. Use the Scheme Editor's name field to change the name.
+3.  Use the Scheme Editor to rename the **Scheme** to **LabelWidgetScheme**. Select **Scheme**. This will activate the scheme editor. Use the Scheme Editor's name field to change the name.
 
 ![Microchip Technology](images/lcug_quickstart_schemerename.png)
 
@@ -35,7 +35,7 @@ Click **File > Save** to save your new Screen create.
 # Next Step
 
 In this guide, you learned that a one scheme is available for any new project. We also learned that scheme can be created and used in more than one widget. At this point, you’re ready to apply the scheme to a widget.
-Go to the next tutorial in this series: [How to Apply Scheme](./How-to-Apply-Scheme).
+Go to the next tutorial in this series: [How to Apply Scheme](./How-to-Apply-Scheme.md).
 
 ***
 

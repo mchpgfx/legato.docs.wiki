@@ -25,10 +25,10 @@ The MPLAB® Harmony Configurator (MHC) is a time-saving hardware configuration u
 
 ## Flash an existing Quickstart IAR project
 
-* [Flash Existing Project](./Flash-Existing-Quickstart-IAR-Project)
+* [Flash Existing Project](./Flash-Existing-Quickstart-IAR-Project.md)
 
 ## Create a new Quickstart IAR project
 
-* [Create New IAR Project](./Create-New-Quickstart-IAR-Project)
+* [Create New IAR Project](./Create-New-Quickstart-IAR-Project.md)
 
 

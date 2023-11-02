@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a String
 
-It’s time to add a String. You’ll start by working on the user interface created from [How to add Font](./How-to-Add-Font).
+It’s time to add a String. You’ll start by working on the user interface created from [How to add Font](./How-to-Add-Font.md).
 
 Now that we have a font we can create a String. The String manager is used to create new strings. Multiple strings can be created; they can all share the same font if desired.
 
@@ -26,7 +26,7 @@ Click **File -> Save** to save your new Screen create.
 # Next Step
 
 In this guide, you learned how to create a String asset. The String can be assigned to Widget. At this point, you’re ready to add a Label widget.
-Go to the next tutorial in this series: [How to Add Label Widget](./How-to-Add-Label-Widget)
+Go to the next tutorial in this series: [How to Add Label Widget](./How-to-Add-Label-Widget.md)
 
 ***
 

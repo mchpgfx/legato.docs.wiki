@@ -41,10 +41,10 @@ When adding graphics to modern designs, a full-color display with touch capabili
 
 Modern graphics libraries use parameterized data structures called widgets to manage the three essential graphic elements. Widgets may also be used to create interactive touch elements such as buttons, slider bars or list wheels. Widgets are grouped into screens. Whether widgets are drawn in front or behind (the z-order) within the screen must be managed as well. One goal of any well-designed and organized GUI is to minimize pixel redraws that can occur when objects overlap.
 
-To build screens using widgets, a What-You-See-Is-What-You-Get (WYSIWIG) design tool is essential. The GUI design tool should provide a pixel-exact representation of screen objects and provide quick iterations of object edits. There are many components that a good GUI design should have.
+To build screens using widgets, a What-You-See-Is-What-You-Get (WYSIWYG) design tool is essential. The GUI design tool should provide a pixel-exact representation of screen objects and provide quick iterations of object edits. There are many components that a good GUI design should have.
 
 * **Language** – The GUI should support the user’s preferred language.
-* **Graphics** – The GUI should be simple, comprehensive and easy-to-understand with a a modern, fresh look.
+* **Graphics** – The GUI should be simple, comprehensive and easy-to-understand with a modern, fresh look.
 * **Motion** – Motion should be used to provide additional information, in addition to entertainment, to the user. 
 * **information** to the user?
 * **Information Design** – Information that the GUI is communicating should be easy to understand and use.
@@ -218,4 +218,4 @@ If you are new to MPLAB® Harmony, you should probably start with these tutorial
 
 ***
 
-**Is this page helpful**? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

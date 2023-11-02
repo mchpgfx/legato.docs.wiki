@@ -18,7 +18,7 @@ A board support is needed after creating a new or modifying an existing hardware
 
 If you are using a non-supported board (your custom board), you will need to create your board support manually using your schematic. Schematics are the key to designing, building, and troubleshooting your graphics board support application. Understanding how to read and follow schematics is required when creating your board support.
 
-> **_NOTE:_** Please reference a hardware platform in [Build New Application](Build-a-New-Application) to understand how Microchip applications establishes a board support without using a BSP or graphics template.
+> **_NOTE:_** Please reference a hardware platform in [Build New Application](Build-a-New-Application.md) to understand how Microchip applications establishes a board support without using a BSP or graphics template.
  
 ## Requirements
 
@@ -442,7 +442,7 @@ The MHC will include all the MPLAB® Harmony library files and generate the code
 
 ***
 ## Next Steps
-* Learn how to [build new applications](Quickstart-Pre-built-Applications)
+* Learn how to [build new applications](Quickstart-Pre-built-Applications.md)
 
 ***
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
@@ -453,4 +453,4 @@ If you are new to MPLAB® Harmony, you should probably start with these tutorial
 
 ***
 
-**Is this page helpful**? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

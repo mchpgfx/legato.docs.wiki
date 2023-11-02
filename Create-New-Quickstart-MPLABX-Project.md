@@ -101,7 +101,7 @@ When **Confirm Attachment Auto-Connect?** dialog is displayed for  LCC TMR, sele
 
 ![Microchip Technology](images/launch_composer.png)
 
- Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard).  Besure to select **start with basic template**.
+ Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard.md).  Besure to select **start with basic template**.
 
 ## Generate Harmony3 code and project files
 

@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Trigger An Event At Screen Show
 
-It’s time to add a screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition).
+It’s time to add a screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition.md).
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
@@ -8,7 +8,7 @@ Event callbacks can:
 
 * Call Legato graphics library functions to update the user interface
 * Call a driver or peripheral library (PLIB) function to control hardware
-* Call application funcations for busines logic operations
+* Call application functions for business logic operations
 
 ![Screen and Event Callback](images/screen_and_widget_event_callback.png)
 
@@ -102,7 +102,7 @@ Click **File -> Save** to finalize your new event addition.
 
 # Next Step
 
-In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. You can learn about widget event callback in the next guide [How to Add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback).
+In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. You can learn about widget event callback in the next guide [How to Add a Widget Event Callback](./How-to-Add-a-Widget-Event-Callback.md).
 
 
 ***

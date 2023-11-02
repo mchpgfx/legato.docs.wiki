@@ -2,7 +2,7 @@
 
 Quickstart prebuilt applications let you start with MPLAB® Harmony Graphics Suite in about 30 seconds. These applications should give you a ready-made starting point for writing your graphics apps with MPLAB® Harmony Graphics Suite.
 
-These applications were created using Microchip [supported development boards](Supported-Development-Boards). 
+These applications were created using Microchip [supported development boards](Supported-Development-Boards.md). 
 
 To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html).
 
@@ -10,7 +10,7 @@ Follow the steps below to run a quickstart application.
 
 ## Step 1: Get the Quickstart app
 
-1. Download the applicable [repositories](Graphics-Repositories).
+1. Download the applicable [repositories](Graphics-Repositories.md).
 
 ## Step 2: Import the Quickstart app
 
@@ -18,7 +18,7 @@ Follow the steps below to run a quickstart application.
 
 ![Microchip Technology](images/existingproj1.png)
 
-2. Navigate to the **`apps`/`legato_quickstart/firmware`** and select one of the [MPLAB® X quickstart projects](Application-Demonstrations). Then click the **Open Project** button.
+2. Navigate to the **`apps`/`legato_quickstart/firmware`** and select one of the [MPLAB® X quickstart projects](Application-Demonstrations.md). Then click the **Open Project** button.
 
 3. Under **Projects**, right-click project name, select **Set as Main Project**.
 
@@ -34,13 +34,13 @@ Follow the steps below to run a quickstart application.
 
 3. Observe in the MPLABX console output window for successful deployment.
 
-4. Review the Quickstart [application documentation](Application-Demonstrations) to confirm matching output on display.
+4. Review the Quickstart [application documentation](Application-Demonstrations.md) to confirm matching output on display.
 
 ***
 ## Next Steps
-* Build and run our [applications](Application-Demonstrations)
-* Understand our [board support facilities](Quickstart-Board-Support-Application)
-* Learn how to [build new applications](Build-a-New-Application)
+* Build and run our [applications](Application-Demonstrations.md)
+* Understand our [board support facilities](Quickstart-Board-Support-Application.md)
+* Learn how to [build new applications](Build-a-New-Application.md)
 
 ***
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
@@ -51,4 +51,4 @@ If you are new to MPLAB® Harmony, you should probably start with these tutorial
 
 ***
 
-** Do you think this page is helpful**? Send [feedback](issues).
+** Do you think this page is helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

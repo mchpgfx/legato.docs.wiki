@@ -34,7 +34,7 @@ In this guide, you learned program to an existing quickstart MPLABX project. The
 
 # Next Step
 
-Go to the next guide in this series to create a new MPLABX project: [Create New Quickstart MPLBAX Project](./Create-New-Quickstart-MPLABX-Project)
+Go to the next guide in this series to create a new MPLABX project: [Create New Quickstart MPLBAX Project](./Create-New-Quickstart-MPLABX-Project.md)
 
 ***
 
