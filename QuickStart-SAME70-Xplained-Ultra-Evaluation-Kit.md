@@ -311,7 +311,7 @@ On the **Welcome Dialog**, select **Create a new project using the new project w
 ![Microchip Technology](images/lcug_welcome.png)
 
 
-Create a template design by following the steps in the [How to Create a Simple Design Using the Project Wizard](How-to-Use-New-Project-Wizard.md) guide.
+Create a template design by following the steps in the [How to Create a Simple Design Using the Project Wizard](How-to-Use-New-Project-Wizard) guide.
 Make sure to set display resolution to **Width**: **480** and **Height**: **320**, **Color Mode**: **RGB565**, **Memory Profile**: **M7**.  
 
 Click **Start with a basic quickstart project template** to automatically create a UI design. 

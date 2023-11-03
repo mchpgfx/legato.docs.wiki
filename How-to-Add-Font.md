@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a Font
 
-It’s time to add a Font. You’ll start by working on the user interface created from [How to add Text](./How-to-Add-Text.md).
+It’s time to add a Font. You’ll start by working on the user interface created from [How to add Text](./How-to-Add-Text).
 
 # Add a Font
 
@@ -30,7 +30,7 @@ Click **File -> Save** to save your new Screen create.
 # Next Step
 
 In this guide, you learned how to create a Font asset. You used the font to create a String. At this point, you’re ready to add a new String.
-Go to the next tutorial in this series: [How to Add String](./How-to-Add-String.md).
+Go to the next tutorial in this series: [How to Add String](./How-to-Add-String).
 
 ***
 

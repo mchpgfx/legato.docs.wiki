@@ -6,14 +6,14 @@ Found here, are a collection of MPLAB® Harmony Graphics Suite issues and errata
 
 
 ## GFX v3.6.0 Post Release Errata
-* [Aria graphics application does not generate. Stops at 99%](Errata-v3.6.0-Aria-Generate-Stops.md)
+* [Aria graphics application does not generate. Stops at 99%](Errata-v3.6.0-Aria-Generate-Stops)
 
 ## GFX v3.7.0 Post Release Errata
-* [Aria Infotainment Demo: Regenerate code leads to build error with MHC v3.5.0 or newer](Errata-Aria-Infotainment-MHC-v3.5.0.md)
+* [Aria Infotainment Demo: Regenerate code leads to build error with MHC v3.5.0 or newer](Errata-Aria-Infotainment-MHC-v3.5.0)
 
 ***
 
-In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](Application-Troubleshooting.md).
+In addition to this page, specific troubleshooting FAQs are available at [Troubleshooting](Application-Troubleshooting).
 
 ***
 

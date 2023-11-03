@@ -2,11 +2,11 @@
 
 Complete applications are part of each MPLAB® Harmony Graphics Suite distribution.
 
-A collection of [featured applications](Feature-Applications.md) are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly.
+A collection of [featured applications](Feature-Applications) are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly.
 
-These applications were created using Microchip [supported development boards](Supported-Development-Boards.md). 
+These applications were created using Microchip [supported development boards](Supported-Development-Boards). 
 
-Please download the applications from their respective [application repositories](Graphics-Repositories.md) to access them.
+Please download the applications from their respective [application repositories](Graphics-Repositories) to access them.
 
 Although these examples run on Microchip development boards, customers can reference our solutions to enable their custom designs.
 

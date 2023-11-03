@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to Add Interactions
 
-It’s time to add interactions. You’ll start by working on the user interface created from [How to add a Scheme](./How-to-Add-Scheme.md).
+It’s time to add interactions. You’ll start by working on the user interface created from [How to add a Scheme](./How-to-Add-Scheme).
 
 It’s time to business logic behavior. You’ll start by working on the user interface created from Add Screen guide.
 
@@ -12,14 +12,14 @@ We will also add an event to respond to a release event on the Exit button. In o
 
 Lastly, we will add an event to respond to a notification that screen1 has showed itself.
 
-* [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition.md)
-* [How to Trigger An Event At Screen Show](./How-to-Add-a-Screen-Event.md)
+* [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition)
+* [How to Trigger An Event At Screen Show](./How-to-Add-a-Screen-Event)
 
 ***
 
 # Next Step
 
-In this guide, you learned events allow you to control your application and add run-time response behavior on user interactions.  At this point, you’re ready to add a widget event. Go to the next tutorial in this series: [How to add a Widget Event](./How-to-Add-a-Screen-Transition.md).
+In this guide, you learned events allow you to control your application and add run-time response behavior on user interactions.  At this point, you’re ready to add a widget event. Go to the next tutorial in this series: [How to add a Widget Event](./How-to-Add-a-Screen-Transition).
 
 
 ***

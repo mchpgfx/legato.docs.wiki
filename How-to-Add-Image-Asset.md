@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to add a Image Asset
 
-It’s time to add a new image asset. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background.md).
+It’s time to add a new image asset. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background).
 
 ## Add an Image
 
@@ -36,14 +36,14 @@ Click **File -> Save** to finalize your new Screen addition.
 
 # Using the Image Palette Feature
 
-One of lossless image compression methods support is the palettized image.  Follow this guide to see how to setup and import a image with an image palette [How to Add Image with Image Palette](./How-to-Add-Image-with-Image-Palette.md).
+One of lossless image compression methods support is the palettized image.  Follow this guide to see how to setup and import a image with an image palette [How to Add Image with Image Palette](./How-to-Add-Image-with-Image-Palette).
 
 ***
 
 # Next Step
 
 In this guide, you learned how to use the Image Manager to import two images to your existing design. Now the image is available to associate to a widget for display. At this point, you’re ready to add a button widget to which to assign the image..
-Go to the next tutorial in this series: [How to add Image Widget](./How-to-Add-Image-Widget.md)
+Go to the next tutorial in this series: [How to add Image Widget](./How-to-Add-Image-Widget)
 
 
 ***

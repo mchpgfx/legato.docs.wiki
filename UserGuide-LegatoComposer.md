@@ -14,11 +14,11 @@ For information about the accessibility of this product, see [Accessibility Feat
 
 ## Topics
 
-* [Getting Started](./Getting-Started-with-Composer.md)
-* [Understanding Composer](./Understanding-Composer.md)
-* [How-To Guides and Advanced Topics](./Legato-Composer-Tutorials.md)
+* [Getting Started](./Getting-Started-with-Composer)
+* [Understanding Composer](./Understanding-Composer)
+* [How-To Guides and Advanced Topics](./Legato-Composer-Tutorials)
 <!---
-* [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer.md)
+* [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer)
 -->
 
 ***

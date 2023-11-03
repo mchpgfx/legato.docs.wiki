@@ -42,7 +42,7 @@ The wizard supports a **Color Mode** setting. For this tutorial we will use colo
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. For more information see: [How to Manage Memory](./How-to-Manage-Memory.md).
+The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. For more information see: [How to Manage Memory](./How-to-Manage-Memory).
 
 The table below lists the memory settings for each profile.
 
@@ -102,7 +102,7 @@ See table for recommendations:
 
 # Next Step
 
-In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding a new Screen. Go to the next guide in this tutorial: [How to Add a New Screen](./How-to-Add-a-New-Screen.md).
+In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding a new Screen. Go to the next guide in this tutorial: [How to Add a New Screen](./How-to-Add-a-New-Screen).
 
 ***
 

@@ -28,8 +28,8 @@ other display and touch drivers.
 
 # Basic Driver Development Support
 
-* [Display Driver Support](Display-Driver-Support.md)
-* [Touch Driver Support](Touch-Driver-Support.md)
+* [Display Driver Support](Display-Driver-Support)
+* [Touch Driver Support](Touch-Driver-Support)
 
 ***
 
@@ -45,4 +45,4 @@ If you are new to MPLAB® Harmony, you should probably start with these tutorial
 
 ### Next Steps
 
-* Learn about our graphics [quickstart guides](Application-QuickStart.md)
+* Learn about our graphics [quickstart guides](Application-QuickStart)

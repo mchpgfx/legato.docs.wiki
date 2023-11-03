@@ -2,7 +2,7 @@
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
-The previous guide [How to Add a Screen Event](./How-to-Add-a-Screen-Event.md) introduces event by teaching how to create an event to trigger a screen transition.  This guide teaches event callback and how to add an event callback to a widget.
+The previous guide [How to Add a Screen Event](./How-to-Add-a-Screen-Event) introduces event by teaching how to create an event to trigger a screen transition.  This guide teaches event callback and how to add an event callback to a widget.
 
 ## Event Callbacks
 
@@ -90,7 +90,7 @@ i) Add the Widget Callback Definitions (HINT: Copy the function declarations fro
 
 # Next Step
 
-In this tutorial, you learned to about widget event callback.  You can learn about widget event filter in the next guide [How to Add a Widget Event Filter](./How-to-Add-a-Widget-Event-Filter.md).
+In this tutorial, you learned to about widget event callback.  You can learn about widget event filter in the next guide [How to Add a Widget Event Filter](./How-to-Add-a-Widget-Event-Filter).
 
 
 ***

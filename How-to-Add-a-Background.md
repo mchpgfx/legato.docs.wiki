@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to add a Background
 
-It’s time to add a background. You’ll start by working on the user interface created from [How to Add a New Screen](./How-to-Add-a-New-Screen.md).
+It’s time to add a background. You’ll start by working on the user interface created from [How to Add a New Screen](./How-to-Add-a-New-Screen).
 
 By default, a new screen is added to the project with a transparent background. A transparent background has no color. It is best practice to use a Panel widget to add color. The Panel widget is sized fill the extent of the screen.
 
@@ -27,7 +27,7 @@ There are no other property settings need at this time.
 
 # Next Step
 
-In this guide, you learned how to use the Screens Pane to add a new interface to your existing design. You learn to add Label Widget to set a background color. At this point, you’re ready to add additional UI widgets. Go to the next tutorial in this series: [How to Add a Image](./How-to-Add-a-Image.md).
+In this guide, you learned how to use the Screens Pane to add a new interface to your existing design. You learn to add Label Widget to set a background color. At this point, you’re ready to add additional UI widgets. Go to the next tutorial in this series: [How to Add a Image](./How-to-Add-a-Image).
 
 ***
 

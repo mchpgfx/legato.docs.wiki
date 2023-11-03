@@ -2,7 +2,7 @@
 
 Feature applications lets you get started with MPLAB® Harmony Graphics Suite features in about 30 seconds. These applications should give you a ready-made starting point for writing your own UI application with MPLAB® Harmony Graphics Suite.
 
-These applications were created using Microchip [supported development boards](Supported-Development-Boards.md). 
+These applications were created using Microchip [supported development boards](Supported-Development-Boards). 
 
 To find a detailed description of these applications, see [Aria Applications](https://microchip-mplab-harmony.github.io/gfx/docs/aria/html/frames.html?frmname=topic&frmfile=00727.html) and [Legato Applications](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/pages.html).
 
@@ -61,8 +61,8 @@ MHC will include all the MPLAB® Harmony library files and generate the code bas
 
 ***
 ## Next Steps
-* Understand our [board support facilities](Quickstart-Board-Support-Application.md)
-* Learn how to [build new applications](Quickstart-Pre-built-Applications.md)
+* Understand our [board support facilities](Quickstart-Board-Support-Application)
+* Learn how to [build new applications](Quickstart-Pre-built-Applications)
 
 ***
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:

@@ -352,7 +352,7 @@ In this application, you used MPLAB® Harmony Configurator (MHC) to configure Cu
 This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a Curiosity PIC32MZ EF 2.0 Development Board with MPLAB® Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 Next Steps
-* Learn how to add events to the project: [Adding Event to a Graphics Application ](Adding-Event-to-a-Graphics-Application.md)
+* Learn how to add events to the project: [Adding Event to a Graphics Application ](Adding-Event-to-a-Graphics-Application)
 
 
 ***

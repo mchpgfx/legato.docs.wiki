@@ -47,7 +47,7 @@ In this guide, you learned to program an existing quickstart IAR project. The st
 
 # Next Step
 
-Go to the next guide in this series to create a new IAR project: [Create New IAR Project](./Create-New-Quickstart-IAR-Project.md)
+Go to the next guide in this series to create a new IAR project: [Create New IAR Project](./Create-New-Quickstart-IAR-Project)
 
 ***
 

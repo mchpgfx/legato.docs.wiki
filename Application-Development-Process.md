@@ -21,8 +21,8 @@ Note: Complete applications are part of each MPLAB® Harmony distribution. Visit
 
 Harmony3 supports the following development environments:
 
-* [MPLAB® X IDE](Development-Using-MPLABX.md) - Supported for Microchip PIC32 and SAM devices. 
-* [IAR X IDE](Development-Using-IAR.md) - Supported only for Microchip SAM MCU and MPU devices.
+* [MPLAB® X IDE](Development-Using-MPLABX) - Supported for Microchip PIC32 and SAM devices. 
+* [IAR X IDE](Development-Using-IAR) - Supported only for Microchip SAM MCU and MPU devices.
 
 ## New Project or Configuration
 
@@ -67,11 +67,11 @@ Not only are components connected to software modules, but connected to hardware
 
 ![Microchip Technology](images/deep-dive_e70_touch_pins.png)
 
-Note: There are two macro based components for Microchip hardware:  Board Support Package (BSP) and Graphics Templates. They are used to auto-set components, its dependencies, options, and pins based on the device selected. Graphics Templates specifically set specific graphics connectivity such as display boards, external memory, touch input, and run-time RTOS support. These packages are not required, but are provided for ease-of-use. See: [Build a New Applicaton](Build-a-New-Application.md) to understand how to manually establish  connectivity using your hardware.
+Note: There are two macro based components for Microchip hardware:  Board Support Package (BSP) and Graphics Templates. They are used to auto-set components, its dependencies, options, and pins based on the device selected. Graphics Templates specifically set specific graphics connectivity such as display boards, external memory, touch input, and run-time RTOS support. These packages are not required, but are provided for ease-of-use. See: [Build a New Applicaton](Build-a-New-Application) to understand how to manually establish  connectivity using your hardware.
 
 ## Display Managing
 
-A UI application cannot be visual until the display component has its correct properties managed. After the configuration process, development continues with [display manager](Display-Manager.md). The MPLAB® Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
+A UI application cannot be visual until the display component has its correct properties managed. After the configuration process, development continues with [display manager](Display-Manager). The MPLAB® Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
 
 ## Code Generation
 
@@ -85,11 +85,11 @@ Visual inspection of LED lights, backlight, pixel rendering is performed at this
 
 # Graphics Tutorials
 
-* [Application-Components](Application-Components.md)
+* [Application-Components](Application-Components)
 
 ### Next Steps
 
-* Learn about our graphics [quickstart guides](Application-QuickStart.md)
+* Learn about our graphics [quickstart guides](Application-QuickStart)
 
 ***
 
