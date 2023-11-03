@@ -1,7 +1,7 @@
 * Download
-   *   [Repositories](Graphics-Repositories.md)
-   *   [Demonstrations](Application-Demonstrations.md)
-   *   [Quickstart](Quickstart-Pre-built-Applications.md)
+   *   [Repositories](Graphics-Repositories)
+   *   [Demonstrations](Application-Demonstrations)
+   *   [Quickstart](Quickstart-Pre-built-Applications)
 * Applications
    *   [Fundamentals](Application-Essentials.md)
    *   [Development Process](Application-Development-Process.md)
