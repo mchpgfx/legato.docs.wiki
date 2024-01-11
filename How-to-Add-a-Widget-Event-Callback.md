@@ -85,6 +85,15 @@ i) Add the Widget Callback Definitions (HINT: Copy the function declarations fro
 
 **NOTE: LEDx_On/Off macros are pre-defined in the SAM E70 XULT board BSP. If these macros are not available for your board, use MHC Pin Configuration to add these LED macros**
 
+### Press Event Cancelling
+
+The release event is a function of the actual release detection on the area of the button. The expected behavior to cancel a press action can be done with the user dragging a finger touch outside of the button area.
+
+**Q:**
+If the user is pressing but wishes to cancel the press, often, the user moves the finger (still pressing on the screen) outside the button. In this scenario, is the OnRelease callback event called?
+
+**A:** 
+Press is an event that is repeatedly sent by the touch driver as long as the finger is pressed. On the other hand, the release is a one-time event. Standard UI behavior is to associate any binary operations (such as ON/OFF) to the release event, not the press event. A press cancel event is actually handled inherently by the Graphics Library + System Input architecture. As the user moves the finger, the touch controller will switch from sending Press events to Move events, even as the finger moves off the button.  When the finger is lifted, the Release event will not be registered as within the button’s screen space, and the release event will not be triggered.  So the press request is essentially cancelled.
 
 ***
 
