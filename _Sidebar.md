@@ -1,14 +1,5 @@
-* Applications
-   *   [Fundamentals](Application-Essentials)
-   *   [Development Process](Application-Development-Process)
-       * [MPLAB® X IDE](Development-Using-MPLABX)
-       * [IAR X IDE](Development-Using-IAR)
-   *   [Build From Scratch](Build-a-New-Application)
-   *   [Migration](Application-Migration)
-* Drivers
-   *   [Fundamentals](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/disp-conf-drv/)
-   *   [External Controllers](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/disp-conf-drv/mgs-ext-ctrlr/)
-   *   [Display Timing Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/disp-conf-drv/mgs-rgb/)
+* Simulator
+   *   [MGS Simulator](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/)
 * User Guides
    *   [MGS Harmony Composer](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/)
        *   [Create a New Design](https://mu.microchip.com/getting-started-with-a-new-harmony-graphics-application)
@@ -20,18 +11,10 @@
 * Best Practices
    *   [Check For Draw Completion](Check-For-Draw-Completion)
 * Advanced Topics
+   *   [Fundamentals](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/disp-conf-drv/)
+   *   [External Controllers](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/disp-conf-drv/mgs-ext-ctrlr/)
+   *   [Display Timing Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/disp-conf-drv/mgs-rgb/)
    *   [How-To: Create Dialog Boxes](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/how-to/guide/)
    *   [How-To Create a Numeric Keypad](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/how-to/numeric-keypad/)
    *   [How-To: Create Run-time Strings](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/how-to/runtime-strings/)
-   *   [Double Buffering](Double-Buffering)
-   *   [Memory Management](How-to-Manage-Memory)
-       *   [Scratch Buffer](Adjusting-Scratch-Buffer-Size)
-       *   [Fixed Pool & Variable Heap](Allocating-For-Fixed-Pool-and-Variable-Heap)
-       *   [JPEG Decoding](Managing-Memory-For-JPEG-Decoding)
-       *   [PNG Decoding](Managing-Memory-For-PNG-Decoding)
-   *   [Dynamic Strings](How-to-Show-Dynamic-Labels)
-   *   [Display Orientation](Changing-UI-Orientation)
-   *   [Accelerate Anti-aliased Text Draw](Draw-Acceleration-for-Anti-Aliased-Text)
-   *   [Image Palette](How-to-Add-Image-with-Image-Palette)
-* Troubleshooting
-   *   [FAQ](Troubleshooting-FAQ)
+   *   [Image and Font Assets Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/gfx-assets/)
