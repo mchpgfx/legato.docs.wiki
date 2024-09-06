@@ -1,6 +1,6 @@
 # ![Microchip Graphics Suite](images/MGS_Logo.png) **Microchip Graphics Suite Wiki**
 
-[Microchip Graphics Suite Harmony](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/), formerly known as Microchip Graphics Suite Harmony, is a free fast-to-market graphics software development environment for [MPLAB® Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of Microprocessors and Microcontrollers
+[Microchip Graphics Suite Harmony](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/), formerly known as MPLAB Harmony Graphics Suite, is a free fast-to-market graphics software development environment for [MPLAB® Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of Microprocessors and Microcontrollers
 
 The Microchip Graphics Suite (MGS) is a comprehensive toolkit that simplifies the process of incorporating Graphical User Interfaces (GUIs), animations, and images into a graphical display. Its embedded GUI development system operates on a What You See Is What You Get (WYSIWYG) basis, offering unique features that minimize the time spent on bug fixing and reintegrating code from external tools and libraries. This results in reduced development time, cost, and risk, facilitating the creation of appealing new products for your customers. Additionally, it aids in the migration of the GUI design of existing products between Microchip product families, as well as between MPLAB® Harmony and Linux® environments.
 
