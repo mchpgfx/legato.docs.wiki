@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to add a Background
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to add a Background
 
 It’s time to add a background. You’ll start by working on the user interface created from [How to Add a New Screen](./How-to-Add-a-New-Screen).
 

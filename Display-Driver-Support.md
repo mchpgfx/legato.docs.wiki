@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Display Driver Support
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Display Driver Support
 
 MPLAB® Harmony Graphics Suite contains display driver support for the following
 display controllers:

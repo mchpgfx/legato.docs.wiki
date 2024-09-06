@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) GFX Issues and Errata - Post-Release
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) GFX Issues and Errata - Post-Release
 
 When communicating about issues and errata after a feature release is published we use GFX Issues and Errata post-release communication page. Here is where the software team communicates post-release issue discoveries to users as an extension of the current release notes.
 

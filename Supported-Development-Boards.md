@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Supported Development Boards
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Supported Development Boards
 
 Working applications on productized development boards are a key enabler for customers. MPLAB® Harmony Graphics Suite contains two sets of working examples:  **quickstart applications** and **feature applications**. 
 

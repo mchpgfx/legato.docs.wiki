@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a Transition Between Two Screens
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add a Transition Between Two Screens
 
 It’s time to add Widget event behavior. You’ll start by working on the user interface created from [How to apply Scheme](./How-to-Apply-Scheme).
 

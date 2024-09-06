@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a String
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add a String
 
 It’s time to add a String. You’ll start by working on the user interface created from [How to add Font](./How-to-Add-Font).
 

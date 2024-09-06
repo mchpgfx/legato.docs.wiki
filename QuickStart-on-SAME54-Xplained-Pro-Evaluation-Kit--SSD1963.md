@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) QuickStart on SAME54 Xplained Pro Evaluation Kit with WQVGA and SSD1963
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) QuickStart on SAME54 Xplained Pro Evaluation Kit with WQVGA and SSD1963
 
 This guide describes the basic steps to create a graphics-enabled application using the
 [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) connected to a  [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) display through an [SSD1963](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320214) display controller. You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.

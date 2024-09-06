@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Application Migration
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Application Migration
 
 A collection of application migration tutorials are provided with MPLAB® Harmony Graphics Suite to help users move applications created in earlier versions of MPLAB® Harmony Graphics Suite to MPLAB® Harmony Graphics Suite 3. 
 

@@ -1,7 +1,7 @@
-# ![Microchip Technology](images/mhgs.png) How to Show Dynamic Labels
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Show Dynamic Labels
 
 A graphics application may need to show text on the screen that changes at run-time. This can be a running clock, an event counter or real-time value from a sensor. 
-This tutorial will demonstrate how to use a label widget and the Legato graphics library APIs to show a counter on the screen that updates every time a button is touched. 
+This tutorial will demonstrate how to use a label widget and the MGS Harmony library APIs to show a counter on the screen that updates every time a button is touched. 
 This tutorial requires basic knowledge of the MPLAB® Harmony Configurator and the MPLAB® Harmony Graphics Composer.
 
 1.	Create or open an existing MPLAB® Harmony Graphics application that will run on your hardware.
@@ -15,7 +15,7 @@ For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo loc
 ![Microchip Technology](images/sdl_launch_mhc.png)
 
 
-3.	In MHC, launch Legato Graphics Composer.
+3.	In MHC, launch MGS Harmony Composer.
 
 ![Microchip Technology](images/sdl_launch_composer.png)
 
@@ -67,7 +67,7 @@ a.	Set **Size** to *60* and check **Antialias**
 
 ![Microchip Technology](images/sdl_generate.png)
 
-16.	After regeneration, let’s add the Legato graphics library API calls to change the text in CounterLabel widget.
+16.	After regeneration, let’s add the MGS Harmony library API calls to change the text in CounterLabel widget.
 
 17.	In MPLABX open the file app.c.
 

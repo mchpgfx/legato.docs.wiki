@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Setting Orientation for External Display Controller Driver
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Setting Orientation for External Display Controller Driver
 
 Set orientation for UI design on LCC Display Driver. Start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 

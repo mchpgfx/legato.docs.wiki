@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Apply a Scheme
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Apply a Scheme
 
 It’s time to apply a Scheme. You’ll start by working on the user interface created from [How to add a Scheme](./How-to-Add-Scheme).
 

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a Font
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add a Font
 
 It’s time to add a Font. You’ll start by working on the user interface created from [How to add Text](./How-to-Add-Text).
 

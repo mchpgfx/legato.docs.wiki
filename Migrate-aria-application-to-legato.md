@@ -1,7 +1,7 @@
-# ![Microchip Technology](images/mhgs.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
 
 This guide describes the basic steps necessary to migrate a Aria graphics library based application to
-use the Legato graphics libary.
+use the MGS Harmony libary.
 
 This guide uses the SAM E70 Xplained Ultra Evaluation Kit connected to a WVGA display. You will
 build a simple application that displays an image and touch button. It starts with the creation
@@ -18,7 +18,7 @@ The demonstration will render the following image on the display:
 This guide is intended for developers who want to migrate an Aria-based application to Legato.
 
 This guide will remove an existing Aria Graphics Libary Component and replace
-it with the Legato Graphics Library component. It will also make appropriate connections
+it with the MGS Harmony Library component. It will also make appropriate connections
 to associated display driver dependencies.
 
 
@@ -158,14 +158,14 @@ Select the **LCC Display Driver** component, click **X** to remove.
 ![Microchip Technology](images/aria_legato_remove_lcc.png)
 
 
-Add **Legato Graphics Library** component to the project graph view. Under **Available Components**
+Add **MGS Harmony Library** component to the project graph view. Under **Available Components**
 expand **Graphics/Middleware** and select **Legato**.
 
 ![Microchip Technology](images/aria_legato_add_legato.png)
 
 
-Connect **Legato Graphics Library** component to **LE LCC Display Driver** component. Right click
-Display Driver on the **Legato Graphics Library** component. Under **Satisfiers**, select
+Connect **MGS Harmony Library** component to **LE LCC Display Driver** component. Right click
+Display Driver on the **MGS Harmony Library** component. Under **Satisfiers**, select
 **LE LCC**.
 
 ![Microchip Technology](images/aria_legato_connect_lcc.png)
@@ -176,8 +176,8 @@ Select **Yes** when prompted "Are you sure you want to activate these components
 ![Microchip Technology](images/aria_legato_add_gfxcore.png)
 
 
-Connect **Legato Graphics Library** component to **PDA TM4301B** component. Right click
-**Graphics Display** on the **Legato Graphics Library** component. Under **Satisfiers**, select
+Connect **MGS Harmony Library** component to **PDA TM4301B** component. Right click
+**Graphics Display** on the **MGS Harmony Library** component. Under **Satisfiers**, select
 **PDA TM4301B**.
 
 ![Microchip Technology](images/aria_legato_connect_wqvga.png)

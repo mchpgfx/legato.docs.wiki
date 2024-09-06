@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Application Fundamentals
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Application Fundamentals
 
 MPLAB® Harmony Graphics Suite is a embedded graphics library development tool for Microchip devices. It contains programmable elements found in most embedded graphics libraries.
 
@@ -131,7 +131,7 @@ MPLAB® Harmony Graphics Suite provides a full set of graphical design elements 
 MPLAB® Harmony Graphics Suite minimizes development time and produces very fast graphics on processors.
 ### Description
 The MPLAB® Harmony Graphics Suite produces fast graphics on PIC32 or SAM microcontrollers (MCUs), minimizing the processor resources and processing bandwidth that is dedicated to graphics. Our lineup of application examples and quick-start guides further enables this increase in graphics speed. These resources walk you step by step through the methods to get basic elements of graphics—image, text and widgets—up on an embedded display in a minimal amount of time.
-Unlike third-party graphics tools, MHGS is deeply integrated and tightly coupled with the existing MPLAB® development ecosystem. With third-party tools, each step in the graphics development process happens outside of the development environment and the code must be assembled manually, as illustrated in the graphic below:
+Unlike third-party graphics tools, MGS Harmony is deeply integrated and tightly coupled with the existing MPLAB® development ecosystem. With third-party tools, each step in the graphics development process happens outside of the development environment and the code must be assembled manually, as illustrated in the graphic below:
 
 ![Microchip Technology](images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
 
@@ -160,13 +160,13 @@ Here is a brief description of how MPLAB® Harmony Graphics Suite works.
 
 ### Description
 
-MPLAB® Harmony Graphics Suite (MHGS) can be broken down into two parts: the GUI development architecture and the application code architecture.
+MPLAB® Harmony Graphics Suite (MGS Harmony) can be broken down into two parts: the GUI development architecture and the application code architecture.
 
 ![Microchip Technology](images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development, Legato Composer is launched from MPLAB® Harmony Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers and display setup. Composer supports the design of the application’s graphics, including font, string, and image management. The setup of color schemes and widgets is also supported by Composer.
 
-Learn more about [Legato Graphics Composer](UserGuide-LegatoComposer).
+Learn more about [MGS Harmony Composer](UserGuide-LegatoComposer).
 
 **Graphics Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
 

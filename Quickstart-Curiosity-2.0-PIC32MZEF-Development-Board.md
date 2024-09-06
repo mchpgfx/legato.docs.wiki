@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Quickstart Curiosity 2.0 PIC32MZEF Development Board
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Quickstart Curiosity 2.0 PIC32MZEF Development Board
 
 This guide describes the basic steps to create a graphics-enabled application.
 

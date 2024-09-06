@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add A Widget Event Filter
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add A Widget Event Filter
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 

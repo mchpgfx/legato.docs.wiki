@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Draw Acceleration for Anti-Aliased Text
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Draw Acceleration for Anti-Aliased Text
 
 ## Introduction - Scheme Acceleration
 

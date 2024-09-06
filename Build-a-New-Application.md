@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Build a New Application
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Build a New Application
 
 A collection of guides are provided with MPLAB® Harmony Graphics Suite to help users create new applications. These guides were created using Microchip [supported development boards](Supported-Development-Boards). Although these guides run on Microchip boards, customers are free to reference any board and application for their custom designs.
 

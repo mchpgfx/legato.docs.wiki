@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a Button Widget
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add a Button Widget
 
 It’s time to add a new Button widget. You’ll start by working on the user interface created from [How to Add Image Widget](./How-to-Add-Image-Widget).
 

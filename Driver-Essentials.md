@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Driver Fundamentals
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Driver Fundamentals
 
 MPLAB® Harmony Graphics Suite contains driver support for PIC32 and SAM peripheral on-chip hardware graphics controllers, direct-drive software graphics controllers and 3rd-party off-chip hardware graphics controllers. This article discusses the essentials of the graphics display driver framework and the pre-built graphics drivers used in applications on Microchip [supported development boards](Supported-Development-Boards).
 
@@ -12,12 +12,12 @@ The figure above shows the layers of the driver library stack. APIs are provided
 
 <details><summary>Essentials</summary>
 <p>
-When using the Legato graphics library, the sole access mechanism to the driver is the gfx_driver function pointer.
+When using the MGS Harmony library, the sole access mechanism to the driver is the gfx_driver function pointer.
 
 The Graphics Driver Interface defines a common abstraction API to the graphics library. Definitions for a display driver and gpu processor controllers are provided as function pointers. The graphics library does not need to reference the driver directly, but only need to reference the common abstraction API.
 
 
-When rendering to the display module, the default behavior for the graphics driver is to read Legato graphics library is to render its widgets into scratch buffer memory, while the driver is responsible for putting the contents of the scratch buffer onto the screen. The library typically uses the `blitBuffer `API for this operation.
+When rendering to the display module, the default behavior for the graphics driver is to read MGS Harmony library is to render its widgets into scratch buffer memory, while the driver is responsible for putting the contents of the scratch buffer onto the screen. The library typically uses the `blitBuffer `API for this operation.
 
 
 

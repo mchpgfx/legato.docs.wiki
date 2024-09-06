@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Aria Infotainment Demo: Regenerate code leads to build error with MHC v3.5.0 or newer
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Aria Infotainment Demo: Regenerate code leads to build error with MHC v3.5.0 or newer
 
 ## Issue
 

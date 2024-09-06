@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Graphics Library
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Graphics Library
 
 The MPLAB® Harmony Graphics Suite graphics library provides the API for rendering optimized graphics on Microchip 32-bit PIC and SAM devices. It provides facilities for the creation, management, behaviors, and event handling of graphical elements. The library provides what is needed to create embedded GUI with interactive elements, smooth visual effects and with low memory footprint. 
 
@@ -8,7 +8,7 @@ The MPLAB® Harmony Graphics Suite contains the following graphics libraries:
 ### The graphics library options:
 
 * Microchip's Aria Graphics Library
-* Microchip's Legato Graphics Library
+* Microchip's MGS Harmony Library
 
 To enable a graphics library:
 

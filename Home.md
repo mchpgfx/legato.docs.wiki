@@ -1,6 +1,8 @@
-# ![Microchip Technology](images/mhgs.png) **MPLAB® Harmony Graphics Suite Wiki**
+# ![Microchip Graphics Suite](images/MGS_Logo.png) **Microchip Graphics Suite Wiki**
 
-[MPLAB® Harmony Graphics Suite](https://microchip-mplab-harmony.github.io/gfx/) is a free fast-to-market graphics software development environment for [MPLAB® Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices
+[Microchip Graphics Suite Harmony](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/), formerly known as Microchip Graphics Suite Harmony, is a free fast-to-market graphics software development environment for [MPLAB® Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of Microprocessors and Microcontrollers
+
+The Microchip Graphics Suite (MGS) is a comprehensive toolkit that simplifies the process of incorporating Graphical User Interfaces (GUIs), animations, and images into a graphical display. Its embedded GUI development system operates on a What You See Is What You Get (WYSIWYG) basis, offering unique features that minimize the time spent on bug fixing and reintegrating code from external tools and libraries. This results in reduced development time, cost, and risk, facilitating the creation of appealing new products for your customers. Additionally, it aids in the migration of the GUI design of existing products between Microchip product families, as well as between MPLAB® Harmony and Linux® environments.
 
 <details><summary>Graphics Basics</summary>
 <p>
@@ -10,7 +12,7 @@
 ![Microchip Technology](images/gfx_ovr%20Pixels%20Per%20Inch.png)
 
 * **Primitive**: A primitive is a basic building block for drawing to the screen: e.g. point, line, arc, circle, bar. 
-* **Widget**: A widget is a graphical object that is used to convey information or provide user input to the system. Widgets are created by assembling multiple primitives. Examples of widgets in MPLAB® Harmony Graphics Suite are: 
+* **Widget**: A widget is a graphical object that is used to convey information or provide user input to the system. Widgets are created by assembling multiple primitives. Examples of widgets in Microchip Graphics Suite Harmony are: 
 
 ![Microchip Technology](images/gfx_ovr%20example%20widgets.png)
 
@@ -20,7 +22,7 @@
 
 * **Glyph**: A pixel representation of an individual character in a given typeface.
 * **Bit Block Transfer (BLIT)**: A data operation that combines two or more bitmaps using Boolean functions. An example of a BLIT would be adding an animated object (sprite) on top of a background image while ignoring the background (black) pixels in the sprite’s bitmap.
-* **Layer**: The objects of a graphics design can be organized into a hierarchy with child objects which inherit properties from a parent object, which can be a child of another parent object higher in the hierarchy. Every design in MPLAB® Harmony Graphics Suite has a Layer0. Additional layers can be added in the tree view panel to provide overlapping layers of objects which are all children of parent layers.
+* **Layer**: The objects of a graphics design can be organized into a hierarchy with child objects which inherit properties from a parent object, which can be a child of another parent object higher in the hierarchy. Every design in Microchip Graphics Suite Harmony has a Layer0. Additional layers can be added in the tree view panel to provide overlapping layers of objects which are all children of parent layers.
 * **Sprite**: A small two-dimensional bit map that is added to a larger scene. Typically, sprites are used to simulate movement by quickly erasing a prior drawing and redrawing the sprite in a slightly different position.
 * **Display Resolution**: The number of distinct pixels in each dimension that can be displayed. It is usually quoted in width x height in units of pixels.
 * **Alpha Blending**: A graphical technique which blends pixels of overlapping widgets together instead of overwriting one with another. Alpha blending ranges from fully transparent to fully visible (blocking all beneath).
@@ -66,31 +68,31 @@ Several trends in today’s user interface designs can help keep a GUI design mo
 </p>
 </details>
 
-## Lower-Cost, Fast Time-to-Market, Higher-Quality Embedded Graphics Development
+## Higher-Quality, Lower-Cost, Fast Time-to-Market, Embedded Graphics Development
 To make embedded graphics development more affordable and efficient, it's crucial to:
 
 * **Right-Size Graphics Performance Needs to MCU/MPU Devices:** Adjusting graphics performance to match the capabilities of your Microcontroller Unit (MCU) or Microprocessor Unit (MPU) is a key factor in successful embedded graphics development.
-* **High-Volume Quick Development Iterations:** MHGS facilitates rapid development cycles, enabling the production of high-volume iterations.
+* **High-Volume Quick Development Iterations:** MGS Harmony facilitates rapid development cycles, enabling the production of high-volume iterations.
 
-## Why MHGS Delivers
-MHGS comes equipped with several features that make it the ideal solution for embedded graphics development:
+## Why MGS Harmony Delivers
+MGS Harmony comes equipped with several features that make it the ideal solution for embedded graphics development:
 
-* **Out-of-the-Box Demonstration Applications:** MHGS includes several demonstration applications that help users immediately understand the device's capabilities.
+* **Out-of-the-Box Demonstration Applications:** MGS Harmony includes several demonstration applications that help users immediately understand the device's capabilities.
 * **What You See Is What You Get (WYSIWYG) Graphics Development Environment:** This feature allows developers to visually design their graphics, making the development process more intuitive and efficient.
 * **Short Iteration Cycle Time from Design to Code to Board:** The suite streamlines the transition from design to code to the board, facilitating quick iteration cycles.
 
 
-<details><summary>Why use MPLAB® Harmony Graphics?</summary>
+<details><summary>Why use MGS Harmony?</summary>
 <p>
 
-This section discusses the benefits of using the MPLAB® Harmony Graphics Suite for embedded graphics development.
+This section discusses the benefits of using the Microchip Graphics Suite Harmony for embedded graphics development.
 ### Description
-Here are the key reasons to use MPLAB® Harmony Graphics Suite:
+Here are the key reasons to use Microchip Graphics Suite Harmony:
 * It’s Good
 * It’s Fast
 * It’s Free
 ### It's Good
-MPLAB® Harmony Graphics Suite is tightly integrated with MPLAB® X Integrated Development Environment to provide an enhanced, interactive development environment.
+Microchip Graphics Suite Harmony is tightly integrated with MPLAB® X Integrated Development Environment to provide an enhanced, interactive development environment.
 ### Description
 The GUI Editor provides an exact representation of the graphical design, eliminating the Tweak/Generate/Build/Load/Run iterative cycle needed when the physical display was the only way to see the design. It has the best multi-language font and string support of any available graphics suite.  In today’s worldwide market, it is essential that adding localization features be straightforward and quick. Strings are stored as an array of pointers to a glyph lookup table rather than an array of glyphs. This greatly reduces the cost of multi-language support using non-ASCII encoded fonts, such as Chinese and other languages with non-Roman alphabets.
 
@@ -104,7 +106,7 @@ The Display Manager supports color encoding schemes from 8 bits per pixel using 
 Multiple widget color schemes are supported, allowing easy and low-overhead customization of the interface’s look.
 Managing application events, such as touches or swipes, is critical to building an effective GUI. The Event Manager tool supports events within the graphics stack and between the graphics stack and the application layer. In many cases, especially for events from one graphics widget to another, the Event Manager tool eliminates the need to write any code. In most other cases, an event code template is built by the Event Manager that can be customized to fully implement the required GUI behavior.
 
-MPLAB® Harmony Graphics Suite provides a full set of graphical design elements or widgets:
+Microchip Graphics Suite Harmony provides a full set of graphical design elements or widgets:
 
 
 | Widget  | Description | Application Example |
@@ -140,45 +142,45 @@ MPLAB® Harmony Graphics Suite provides a full set of graphical design elements 
 |Window |Container like the Panel but has a customizable title bar||
 
 ### It's Fast
-MPLAB® Harmony Graphics Suite minimizes development time and produces very fast graphics on processors.
+Microchip Graphics Suite Harmony minimizes development time and produces very fast graphics on processors.
 ### Description
-The MPLAB® Harmony Graphics Suite produces fast graphics on PIC32 or SAM microcontrollers (MCUs), minimizing the processor resources and processing bandwidth that is dedicated to graphics. Our lineup of application examples and quick-start guides further enables this increase in graphics speed. These resources walk you step by step through the methods to get basic elements of graphics—image, text and widgets—up on an embedded display in a minimal amount of time.
-Unlike third-party graphics tools, MHGS is deeply integrated and tightly coupled with the existing MPLAB® development ecosystem. With third-party tools, each step in the graphics development process happens outside of the development environment and the code must be assembled manually, as illustrated in the graphic below:
+The Microchip Graphics Suite Harmony produces fast graphics on PIC32 or SAM microcontrollers (MCUs), minimizing the processor resources and processing bandwidth that is dedicated to graphics. Our lineup of application examples and quick-start guides further enables this increase in graphics speed. These resources walk you step by step through the methods to get basic elements of graphics—image, text and widgets—up on an embedded display in a minimal amount of time.
+Unlike third-party graphics tools, MGS Harmony is deeply integrated and tightly coupled with the existing MPLAB® development ecosystem. With third-party tools, each step in the graphics development process happens outside of the development environment and the code must be assembled manually, as illustrated in the graphic below:
 
 ![Microchip Technology](images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
 
 The development of a GUI is a highly iterative process, requiring many loops through the process, as shown above, before converging into the final GUI design. This process takes more time and is more prone to user errors because of the manual assembly of all the code developed by the tools outside of the main toolset. The faster the loop time of each iteration is, the faster the final design will be.
-Because all MPLAB® Harmony Graphics Suite tools are tightly integrated into the MPLAB® development ecosystem, the only place that manual software changes happen is in the application code of the project. Everything else is automated, thus reducing the risk of user error.
+Because all Microchip Graphics Suite Harmony tools are tightly integrated into the MPLAB® development ecosystem, the only place that manual software changes happen is in the application code of the project. Everything else is automated, thus reducing the risk of user error.
 
 ![Microchip Technology](images/GFX_OVR%20Harmony%20Design%20Flow.png)
 
-The graphics library is optimized to utilize MPLAB® Harmony Graphics Suite’s capabilities. It’s not a one-design-fits-all-processors library; it is focused solely on PIC32 or SAM devices. This library can take full advantage of PIC32 or SAM device features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller, when these features are available in the target processor.
+The graphics library is optimized to utilize Microchip Graphics Suite Harmony’s capabilities. It’s not a one-design-fits-all-processors library; it is focused solely on PIC32 or SAM devices. This library can take full advantage of PIC32 or SAM device features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller, when these features are available in the target processor.
 
 The available graphics application examples provide optimized graphic designs that wring the maximum graphics performance out of each target processor. The Advanced Topics section in the documentation discusses additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons.”
 
 ### It's Free
-MPLAB® Harmony Graphics Suite is free to design with and use with our 32-bit microcontrollers.
+Microchip Graphics Suite Harmony is free to design with and use with our 32-bit microcontrollers.
 
 ### Description
-There are no upfront costs and MPLAB® Harmony Graphics Suite is royalty-free for use with all PIC32 and SAM MCUs. Full source code is available in each release of MPLAB® Harmony and there are no restrictions on user customization of this source code. Finally, it works with the free version of the MPLAB® XC32 Compiler so no additional investment in compiler upgrades is needed.
+There are no upfront costs and Microchip Graphics Suite Harmony is royalty-free for use with all PIC32 and SAM MCUs. Full source code is available in each release of MPLAB® Harmony and there are no restrictions on user customization of this source code. Finally, it works with the free version of the MPLAB® XC32 Compiler so no additional investment in compiler upgrades is needed.
 
 </p>
 </details>
 
-<details><summary>How Does MPLAB® Harmony Graphics Work?</summary>
+<details><summary>How Does Microchip Graphics Suite Harmony Work?</summary>
 <p>
 
-Here is a brief description of how MPLAB® Harmony Graphics Suite works.
+Here is a brief description of how Microchip Graphics Suite Harmony works.
 
 ### Description
 
-MPLAB® Harmony Graphics Suite (MHGS) can be broken down into two parts: the GUI development architecture and the application code architecture.
+Microchip Graphics Suite Harmony (MGS Harmony) can be broken down into two parts: the GUI development architecture and the application code architecture.
 
 ![Microchip Technology](images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development, Legato Composer is launched from MPLAB® Harmony Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers and display setup. Composer supports the design of the application’s graphics, including font, string, and image management. The setup of color schemes and widgets is also supported by Composer.
 
-Learn more about [Legato Graphics Composer](UserGuide-LegatoComposer).
+Learn more about [Microchip Graphics Composer](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/).
 
 **Graphics Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of widgets or user interface elements. These consist of things like buttons, checkboxes, images, etc. This library also handles user interaction events for things like touch actions.
 
@@ -191,17 +193,17 @@ Learn more about [Legato Graphics Composer](UserGuide-LegatoComposer).
 
 
 ## License
-MPLAB® Harmony Graphics Suite is available for free. Read the MPLAB® Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://microchip-mplab-harmony.github.io/gfx/mplab_harmony_license.html).
+Microchip Graphics Suite Harmony is available for free. Read the MPLAB® Harmony v3 Integrated Software Framework non-exclusive [software agreement](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/mplab_harmony_license.md).
 
 ## Download
-[Downloading](https://microchipdeveloper.com/harmony3:mhc-overview#install) MPLAB® Harmony v3 Framework is a prerequisite. 
+[Downloading](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/start/) MPLAB® Harmony v3 Framework is a prerequisite. 
 
-Follow this [guide](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Repositories) for instructions to download [MPLAB® Harmony Graphics Suite](https://github.com/mchpgfx/legato.docs/wiki/Graphics-Repositories).
+Follow this [guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/start/) for instructions to download [Microchip Graphics Suite Harmony](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/start/).
 
-For information on what is included in an MPLAB® Harmony Graphics Suite [release version](https://microchip-mplab-harmony.github.io/gfx/), please read MPLAB® Harmony Graphics Suite [release notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html).
+For information on what is included in an Microchip Graphics Suite Harmony [release version](https://microchip-mplab-harmony.github.io/gfx/), please read Microchip Graphics Suite Harmony [release notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html).
 
-## Advanced Graphics Applications
-To sample the features and performance of MPLAB® Harmony Graphics Suite, we recommend looking at the [application demonstrations guide](https://github.com/mchpgfx/legato.docs/wiki/Application-Demonstrations) or browsing for Legato applications at [MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=legato).
+## Professional Graphics Applications
+To sample the features and performance of Microchip Graphics Suite Harmony, we recommend looking at the [application demonstrations guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/dev-kits/) or browsing for Legato applications at [MPLAB® Discover](https://mplab-discover.microchip.com/v2?dsl=Microchip+AND+Graphics+AND+Suite).
 
 ## Getting started
 To get started quickly, we recommend learning about our [quickstart pre-built](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato_quickstart) applications.
@@ -211,10 +213,9 @@ To get started quickly, we recommend learning about our [quickstart pre-built](h
 
 If you are new to MPLAB® Harmony, you should probably start with these tutorials:
 
-* [MPLAB® Harmony v3 Graphics Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v1/itemtype/com.microchip.ide.project?s0=Legato)
-* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start)
-* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
-* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+* [Professional Graphics Demos Applications](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/dev-kits/)
+* [Microchip Graphics Suite Harmony Example Applications at MPLAB® Discover](https://mplab-discover.microchip.com/v2?dsl=Microchip+AND+Graphics+AND+Suite)
+* [MPLAB® Harmony v3 software framework](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/harmony/)
 
 ***
 

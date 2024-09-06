@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to add a Image Asset
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to add a Image Asset
 
 It’s time to add a new image asset. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background).
 

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Feature Applications
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Feature Applications
 
 Feature applications lets you get started with MPLAB® Harmony Graphics Suite features in about 30 seconds. These applications should give you a ready-made starting point for writing your own UI application with MPLAB® Harmony Graphics Suite.
 

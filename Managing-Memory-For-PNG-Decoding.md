@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Managing Memory for PNG Decoding
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Managing Memory for PNG Decoding
 
 PNG should only be used in applications that fits the following criteria:
 
@@ -9,7 +9,7 @@ Runtime PNG decoding is memory intensive.  It is recommended for MCUs/MPUs with 
 
 This memory is larger than the largest micro buffer in the Fixed Pool.  The Legato memory allocator will draw from the Variable Heap during runtime.  
 
-During runtime, if the Legato Graphics Library fails to allocate memory for the PNG decoder, the PNG decoding operation would be halt.  It will proceed to render the remainder of the UI design without the PNG image.
+During runtime, if the MGS Harmony Library fails to allocate memory for the PNG decoder, the PNG decoding operation would be halt.  It will proceed to render the remainder of the UI design without the PNG image.
 
 The memory requirement can vary depending on resolution of the image.  For example, to decode a 40x40 32-bit RGBA PNG image, requires upwards of 26 kilobytes set in Variable Heap.  A 480x320 32-bit RGBA PNG image requires 1 megabyte of Variable Heap memory.
 

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to add an Image
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to add an Image
 
 It’s time to add a new image. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background).
 

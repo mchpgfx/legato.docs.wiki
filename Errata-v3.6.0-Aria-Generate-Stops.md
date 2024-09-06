@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Aria application does not generate. Stops at 99%
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Aria application does not generate. Stops at 99%
 
 ## Issue
 

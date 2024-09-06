@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png)  Application Quickstarts
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png)  Application Quickstarts
 
 A collection of driver quickstart tutorials are provided with MPLAB® Harmony Graphics Suite to help users understand and create drivers quickly. Some of these guides were created using Microchip [supported development boards](Supported-Development-Boards)  while others were created using a mixture of 3rd-Party development board solutions.
 

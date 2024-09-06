@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) IAR Build Quickstart Project
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) IAR Build Quickstart Project
 
 Build an existing Quickstart Project. You’ll start by loading launching IAR Workbench, open the quickstart workspace, compile the project.
 

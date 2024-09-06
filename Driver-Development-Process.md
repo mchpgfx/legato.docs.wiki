@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Driver Development Process
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Driver Development Process
 
 A collection of driver development tutorials are provided with MPLAB® Harmony Graphics
 Suite to help users develop graphics drivers using the MPLAB® Harmony Graphics Suite

@@ -1,10 +1,10 @@
-# ![Microchip Technology](images/mhgs.png) Adjusting Scratch Buffer Size
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Adjusting Scratch Buffer Size
 
 
 ## Scratch Buffer Basics
 
 
-To update the display frame buffer, the Legato Graphics Library utilizes a scratch buffer.  Pixels updates are first drawn into the scratch buffer.  The scratch buffer is then copied into the frame buffer memory.
+To update the display frame buffer, the MGS Harmony Library utilizes a scratch buffer.  Pixels updates are first drawn into the scratch buffer.  The scratch buffer is then copied into the frame buffer memory.
 
 ![Microchip Technology](images/lcug_scratch_buffer_arch.png)
 
@@ -38,9 +38,9 @@ And another image widget for the MPLAB® Harmony Graphics Suite logo (180x169)
 
 ![Microchip Technology](images/lcug_scratch_buffer_image.png)
 
-The MHGS logo image widget is the largest feature.  For a design with color format RGB565 (16 bits per pixel, a recommended scratch buffer size would be 180 x 169 x 2 = 60840 bytes.
+The MGS Harmony logo image widget is the largest feature.  For a design with color format RGB565 (16 bits per pixel, a recommended scratch buffer size would be 180 x 169 x 2 = 60840 bytes.
 
-However, depending on how frequent the feature is updated, the scratch buffer may not have to be sized to the largest feature.  In the case of the Legato Quickstart design, the button image is the one that is updated most often and gets the most visual attention, while the MHGS logo is only updated on screen draw.  Therefore, a scratch buffer size of 160 x 74 x 2 = 23680 bytes may be enough.
+However, depending on how frequent the feature is updated, the scratch buffer may not have to be sized to the largest feature.  In the case of the Legato Quickstart design, the button image is the one that is updated most often and gets the most visual attention, while the MGS Harmony logo is only updated on screen draw.  Therefore, a scratch buffer size of 160 x 74 x 2 = 23680 bytes may be enough.
 
 On the other hand, if there are free memory available in the system, for the best draw performance, it is ideal to allocate the remainder available memory for the scratch buffer.
 
@@ -58,7 +58,7 @@ If "Use GPU for Blits" is enabled for the LE GLCD component:
 
 ![Microchip Technology](images/glcd_use_GPU_for_blits.png)
 
-The scratch buffer padding should be enabled in Legato Graphics Composer under **Project Settings -> Renderer**.
+The scratch buffer padding should be enabled in MGS Harmony Composer under **Project Settings -> Renderer**.
 
 **PRO-TIP:** Set various widths in the design (widget width and image viewable area etc.) to multiples of four.  This may eliminate the need for Scratch Buffer Padding.
 

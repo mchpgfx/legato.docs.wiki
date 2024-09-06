@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to add a New Screen
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to add a New Screen
 
 It’s time to add a new screen. You’ll start by working on the user interface created from [How to create a New Project](./How-to-Use-New-Project-Wizard).
 

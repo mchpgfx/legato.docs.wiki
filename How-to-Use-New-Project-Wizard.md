@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Create a Simple Design Using the Project Wizard
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Create a Simple Design Using the Project Wizard
 
 ## New Project Wizard
 
@@ -42,7 +42,7 @@ The wizard supports a **Color Mode** setting. For this tutorial we will use colo
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. For more information see: [How to Manage Memory](./How-to-Manage-Memory).
+The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively in the MGS Harmony Library.  It is separate from the heap specified in MPLABX and are not connected. For more information see: [How to Manage Memory](./How-to-Manage-Memory).
 
 The table below lists the memory settings for each profile.
 
@@ -84,9 +84,9 @@ You will notice that this project has:
 ![Microchip Technology](images/lcug_quickstart_saveproject.png)
 
 
-## Legato Graphics File guidelines
+## MGS Harmony File guidelines
 
-Legato graphics project files are generated via MHC generate button. These are stored in the project space. There is no need for modification. 
+MGS Harmony project files are generated via MHC generate button. These are stored in the project space. There is no need for modification. 
 
 Applicaton project files are not generated. We recommend to store customer (application) specific files outside the generated project space.
 

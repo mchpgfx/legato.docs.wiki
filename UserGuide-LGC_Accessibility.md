@@ -1,10 +1,10 @@
-# ![Microchip Technology](images/mhgs.png) Accessility Features of LGC
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Accessility Features of LGC
 
 ### Overview
 
-Legato Graphics Composer on Microsoft Windows and Linux has been tested against the ISO/IEC 25010 quality model also known as SQuaRE (System and Software Quality Requirements and Evaluation) for the evaluation of software product quality.
+MGS Harmony Composer on Microsoft Windows and Linux has been tested against the ISO/IEC 25010 quality model also known as SQuaRE (System and Software Quality Requirements and Evaluation) for the evaluation of software product quality.
 
-Legato Graphics Composer on OS X has not been tested against the previously mentioned quality model.
+MGS Harmony Composer on OS X has not been tested against the previously mentioned quality model.
 
 ### Documentation Format
 
@@ -12,7 +12,7 @@ This document does not have an alternative digital format.
 
 ### User Interface Layout
 
-Legato Graphics Composer main window contains the following sections:
+MGS Harmony Composer main window contains the following sections:
 
     * The top of the window contains the application design compressed named, the menu bar, and application toolbar button
     icons.

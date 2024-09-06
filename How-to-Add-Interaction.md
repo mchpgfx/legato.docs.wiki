@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add Interactions
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add Interactions
 
 It’s time to add interactions. You’ll start by working on the user interface created from [How to add a Scheme](./How-to-Add-Scheme).
 

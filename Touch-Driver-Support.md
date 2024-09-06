@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Touch Driver Support
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Touch Driver Support
 
 MPLAB® Harmony Graphics Suite contains the following touch screen driver support:
 * Micrchip maXTouch® touch screen controllers

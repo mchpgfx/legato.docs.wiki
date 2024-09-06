@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Migrate aria_quickstart v2.06 to 3.04 pic32mz_ef_sk_meb2
 
 This guide is to help migrate the graphics application configuration pic32mz_ef_sk_meb2 from MPLAB® Harmony v2.06 to MPLAB® Harmony v3.04. MPLAB® Harmony v3 introduces new features and APIs of which aria_quickstart pic32mz_ef_sk_meb2 application and configuration can take advantage. This document gives you an overview of the steps to migrate your apps to MPLAB® Harmony v3.
 

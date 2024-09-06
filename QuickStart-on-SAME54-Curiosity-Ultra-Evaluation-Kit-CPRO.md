@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) QuickStart on SAM E54 Curiosity Ultra Evaluation Kit with Curiosity Pro Board
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) QuickStart on SAM E54 Curiosity Ultra Evaluation Kit with Curiosity Pro Board
 
 This guide describes the basic steps to create a graphics-enabled application.
 
@@ -180,7 +180,7 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Legato**.
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the Legato graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the MGS Harmony library to the project graph.
 
 4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE External Controller**.
 
@@ -297,7 +297,7 @@ The pin mapping table below is made available for convenience.
 
 ##  Create UI Design with Legato Composer
 
-Launch **Legato Graphics Composer** from the **MHC->Tools->Legato Graphics Composer** Menu:
+Launch **MGS Harmony Composer** from the **MHC->Tools->MGS Harmony Composer** Menu:
 
 ![Microchip Technology](images/same54_launch_le_composer.png)
 
@@ -319,7 +319,7 @@ Reposition the widgets to match the screen orientation.
 
 ![Microchip Technology](images/same54_composer_generate_code.png)
 
-2. When done, Generate Legato composer project files. Click **File -> Generate Code** as shown below.  This will generate the UI design and the necessary Legato Graphics files.  Harmony files such as peripheral libaries, system services, and drivers are generated via the MHC code generate in the steps to follow.
+2. When done, Generate Legato composer project files. Click **File -> Generate Code** as shown below.  This will generate the UI design and the necessary MGS Harmony files.  Harmony files such as peripheral libaries, system services, and drivers are generated via the MHC code generate in the steps to follow.
 
 ![Microchip Technology](images/same54_composer_save.png)
 

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) QuickStart PIC32MZ DA Curiosity Development Kit
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) QuickStart PIC32MZ DA Curiosity Development Kit
 
 This guide describes the basic steps to create a graphics-enabled application using the
 [PIC32MZ DA Curiosity Development Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/EV87D54A) connected to a [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) display. 
@@ -183,7 +183,7 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 This is a GFX enabled application. You will need to select a graphics library. For this tutorial, we will use **Legato**.
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the Legato graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the MGS Harmony library to the project graph.
 
 4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE GLCD**.
 
@@ -256,11 +256,11 @@ If you are using the PIC32MZ DA Curiosity Development Kit, you may refer to the 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
 
-##  Create UI Design with Legato Graphics Composer
+##  Create UI Design with MGS Harmony Composer
 
-Next you will need to create a basic design using the Legato Graphics Composer
+Next you will need to create a basic design using the MGS Harmony Composer
 
-Launch **Legato Graphics Composer** from the **MHC->Tools->Legato Graphics Composer** Menu:
+Launch **MGS Harmony Composer** from the **MHC->Tools->MGS Harmony Composer** Menu:
 
 ![Microchip Technology](images/same54_launch_le_composer.png)
 
@@ -280,7 +280,7 @@ Click **Start with a basic quickstart project template** to automatically create
 
 ![Microchip Technology](images/same54_composer_generate_code.png)
 
-2. When done, Generate Legato composer project files. Click **File -> Generate Code** as shown below.  This will generate the UI design and the necessary Legato Graphics files.  Harmony files such as peripheral libaries, system services, and drivers are generated via the MHC code generate in the steps to follow.
+2. When done, Generate Legato composer project files. Click **File -> Generate Code** as shown below.  This will generate the UI design and the necessary MGS Harmony files.  Harmony files such as peripheral libaries, system services, and drivers are generated via the MHC code generate in the steps to follow.
 
 ![Microchip Technology](images/same54_composer_save.png)
 

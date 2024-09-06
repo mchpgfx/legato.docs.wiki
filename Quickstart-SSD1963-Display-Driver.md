@@ -1,6 +1,6 @@
-# ![Microchip Technology](images/mhgs.png) Quickstart generate an SSD1963 Display Controller Driver
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Quickstart generate an SSD1963 Display Controller Driver
 
-This guide describes the basic steps necessary to produce a display driver for the SSD1963 display controller. The driver can be used with or without the Legato graphics library.
+This guide describes the basic steps necessary to produce a display driver for the SSD1963 display controller. The driver can be used with or without the MGS Harmony library.
 
 This guide uses the SAM E70 Xplained Ultra Evaluation Kit connected to a SSD1963 display controller. You will
 build a simple application that displays an image and touch button. It starts with the creation
@@ -223,7 +223,7 @@ Use the following images to set your `Blit Buffer Function Settings` options
 
 ##  Add application UI design to project
 
-1. Launch **Legato Graphics Composer** from the MHC/Tools Menu:
+1. Launch **MGS Harmony Composer** from the MHC/Tools Menu:
 
 ![Microchip Technology](images/same54_launch_le_composer.png)
 

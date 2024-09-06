@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Manage Colors
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Manage Colors
 
 It’s time to add colors. You’ll start by working on the user interface created from [How to add a Label Widget](./How-to-Add-Label-Widget).
 

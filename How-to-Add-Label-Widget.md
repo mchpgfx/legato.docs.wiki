@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a Label Widget
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add a Label Widget
 
 It’s time to add a Label widget. You’ll start by working on the user interface created from [How to add a String](./How-to-Add-String).
 

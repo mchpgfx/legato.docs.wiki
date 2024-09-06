@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Trigger An Event At Screen Show
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Trigger An Event At Screen Show
 
 It’s time to add a screen event behavior. You’ll start by working on the user interface created from [How to Add a Transition Between Two Screens](./How-to-Add-a-Screen-Transition).
 
@@ -6,7 +6,7 @@ Graphics does not exist in a vaccum.  The whole point of Graphics **User Interfa
 
 Event callbacks can:
 
-* Call Legato graphics library functions to update the user interface
+* Call MGS Harmony library functions to update the user interface
 * Call a driver or peripheral library (PLIB) function to control hardware
 * Call application functions for business logic operations
 

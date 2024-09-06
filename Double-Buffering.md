@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Double Buffering: [Legato](https://microchip-mplab-harmony.github.io/gfx/) vs [Aria](https://github.com/Microchip-MPLAB-Harmony/gfx_aria)
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Double Buffering: [Legato](https://microchip-mplab-harmony.github.io/gfx/) vs [Aria](https://github.com/Microchip-MPLAB-Harmony/gfx_aria)
 
 
 ## Aria: Single Buffer
@@ -35,7 +35,7 @@ In the SYNC phase, the draw algorithm applies the same updates to the former fro
 ## Legato: Virtual Double Buffer
 
 
-To help minimize screen tearing, Legato's draw algorithms paint to a tiny scratch/back buffer. The scratch/back buffer is then copied into the frame buffer using fast bulk transfer techniques. The size of the scratch/back buffer is [configurable in the Legato Graphics Composer](Adjusting-Scratch-Buffer-Size). Depending on the performance of the graphics hardware technology and the GUI design requirement, this adjustment may be enough to eliminate screen tearing. This 'virtual double buffering' scheme can use less memory than double buffering.
+To help minimize screen tearing, Legato's draw algorithms paint to a tiny scratch/back buffer. The scratch/back buffer is then copied into the frame buffer using fast bulk transfer techniques. The size of the scratch/back buffer is [configurable in the MGS Harmony Composer](Adjusting-Scratch-Buffer-Size). Depending on the performance of the graphics hardware technology and the GUI design requirement, this adjustment may be enough to eliminate screen tearing. This 'virtual double buffering' scheme can use less memory than double buffering.
 
 
 ![Legato Virtual Double Buffer Draw](images/legato_virtual_double_buffer_draw.png)

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Deducing Image Storage Space with Image Palette
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Deducing Image Storage Space with Image Palette
 
 ## Introduction - Image Palette
 

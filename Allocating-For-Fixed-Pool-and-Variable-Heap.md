@@ -1,10 +1,10 @@
-# ![Microchip Technology](images/mhgs.png) Allocating for the Fixed Pool and Variable Heap
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Allocating for the Fixed Pool and Variable Heap
 
 ## Allocating for the Fixed Pool and Variable Heap
 
-The Legato Graphics Library owns and manages its own memory pool.  The memory pool is split into the Fixed Pools and Variable Heap.
+The MGS Harmony Library owns and manages its own memory pool.  The memory pool is split into the Fixed Pools and Variable Heap.
 
-Note:  This memory management system is used by the Legato Graphics Library only.  It is not related to the general allocator and all of its memory is statically allocated.  The general heap is still managed from within the MHC or in the MPLABX project.
+Note:  This memory management system is used by the MGS Harmony Library only.  It is not related to the general allocator and all of its memory is statically allocated.  The general heap is still managed from within the MHC or in the MPLABX project.
 
 The Fixed Pool heap offers fast, fragment-free dynamic allocation.  One of its drawbacks is that it can sometimes lack efficiency and can consume more memory than is necessary for a given allocation.  The total size of the Fixed Pool is shown in the Memory section of the Project Settings window of Legato Composer.  The defaults shown were derived based on testing of various Legato demo graphics applications.
 

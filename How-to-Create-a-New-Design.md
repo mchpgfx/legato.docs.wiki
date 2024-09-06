@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How-To Create a New Design
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How-To Create a New Design
 
 *How to create a new design* is the starting point for learning to create Legato composer applications that run on Microchip PIC32 and SAM devices. Follow this set of incremental guides as introduction to learning how to build your first design.
 

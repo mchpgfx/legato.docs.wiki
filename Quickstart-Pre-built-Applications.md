@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Quickstart Prebuilt Applications
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Quickstart Prebuilt Applications
 
 Quickstart prebuilt applications let you start with MPLAB® Harmony Graphics Suite in about 30 seconds. These applications should give you a ready-made starting point for writing your graphics apps with MPLAB® Harmony Graphics Suite.
 

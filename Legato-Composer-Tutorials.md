@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Legato Composer Tutorials
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Legato Composer Tutorials
 
 ## Introduction
 

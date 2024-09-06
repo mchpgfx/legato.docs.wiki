@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Multi-Layer User Guide
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Multi-Layer User Guide
 
 ## What is the Multi-layering in graphics?
 

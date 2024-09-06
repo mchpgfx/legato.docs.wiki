@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to add an Image Widget
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to add an Image Widget
 
 It’s time to add a new Image widget. You’ll start by working on the user interface created from [How to Add Image Asset](./How-to-Add-Image-Asset).
 

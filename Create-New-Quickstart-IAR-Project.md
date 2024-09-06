@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Create New Quickstart IAR Project
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Create New Quickstart IAR Project
 
 Create a new Quickstart IAR Project. You’ll start by launching the standalone version of MHC, create a new Harmony3 project, set IAR as the IDE, launch Composer, build and program your project.
 
@@ -32,7 +32,7 @@ MHC can be configured to use one of three compiler options. For this project, we
 
 Load SAM E70 BSP into the workspace. Under **Available Components**, expand Board Support Packages (BSPs).  Double-click **SAM E70 Explained Ultra BSP**.
 
-Load SAM E70 Graphics Template for 4.3 display into workspace. Under **Available Components**, expand **Graphics/Templates** double-click **Legato Graphics w/ PDA TM4301b Display**.
+Load SAM E70 Graphics Template for 4.3 display into workspace. Under **Available Components**, expand **Graphics/Templates** double-click **MGS Harmony w/ PDA TM4301b Display**.
 
 When **Confirm Component Auto-Activation?** dialog is displayed, select **Yes**.
 

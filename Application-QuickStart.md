@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png)  Application Quickstarts
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png)  Application Quickstarts
 
 A collection of application quickstart tutorials are provided with MPLAB® Harmony Graphics Suite to help users understand and create applications quickly. These guides were created using Microchip [supported development boards](Supported-Development-Boards). 
 

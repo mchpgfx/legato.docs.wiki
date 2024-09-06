@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Understanding Legato Composer
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Understanding Legato Composer
 
 
 ## <b>Overview of the User Interface</b>

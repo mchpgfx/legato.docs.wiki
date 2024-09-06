@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) **Quickstart Board Support Application**
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) **Quickstart Board Support Application**
 
 A MPLAB® Harmony Graphics Suite board support application is a application or project that contains software that is configured to run on a specific hardware graphics platform. Every graphics hardware platform has a display. The software established using MPLAB® Harmony Configurator.
 

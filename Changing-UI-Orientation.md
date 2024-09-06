@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Changing UI Orientation
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Changing UI Orientation
 
 Changing UI Orientation is the starting point for learning to produce a Microchip Harmony Graphics Suite UI design at 0, 90, 180 or 270 degrees. The default orientation for many designs is the physical hardware orientation of the display as manufactored.
 
@@ -34,7 +34,7 @@ The following image illustrates a physical display of size 480x272 with default 
 
 ## Graphics Composer (Software Method)
 
-Legato Graphics Composer provides software orientation support for UI designs using display drivers that have no orientation support. For example, the LCC, GLCD and LCDC integrated controllers have no orientation support. Therefore, orientation changes are accomplished using Graphics Composer.
+MGS Harmony Composer provides software orientation support for UI designs using display drivers that have no orientation support. For example, the LCC, GLCD and LCDC integrated controllers have no orientation support. Therefore, orientation changes are accomplished using Graphics Composer.
 
 Graphics Composer also supports changing the touch input orientation. As the UI changes, the touch would also need to be aligned to respond to touch events.
 

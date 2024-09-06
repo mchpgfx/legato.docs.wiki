@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Configurator (MHC)
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) MPLAB® Harmony Configurator (MHC)
 
 [MHC](https://microchipdeveloper.com/harmony3:mhc-overview#overview) is a graphical user interface for MPLAB® Harmony Framework. Specific to graphics, it generates code specific to user input for all graphics software drivers (e.g.: touch, display, and gpu) and images, fonts, and strings that you may need for your project.
 

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Use **leIsDrawing()** to Check For Draw Completion
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Use **leIsDrawing()** to Check For Draw Completion
 
 Whether your application is running in single-loop Harmony or in multiple threaded RTOS configuration, initiating changes to the GUI while the previous changes are still being rendered can lead to undesirable to catastrophic outcome.  
 

@@ -1,4 +1,4 @@
-﻿# ![Microchip Technology](images/mhgs.png) [](images/iar.png) Graphics Development using IAR Embedded Workbench 
+﻿# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) [](images/iar.png) Graphics Development using IAR Embedded Workbench 
 
 ## Introduction
 

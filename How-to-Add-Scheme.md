@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a New Scheme
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add a New Scheme
 
 It’s time to add a Scheme. You’ll start by working on the user interface created from [How to add Label Widget](./How-to-Add-Label-Widget).
 

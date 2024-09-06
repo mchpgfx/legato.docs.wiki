@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add A Widget Event Callback
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add A Widget Event Callback
 
 Graphics does not exist in a vaccum.  The whole point of Graphics **User Interface** is to provide human-machine interaction.
 
@@ -8,7 +8,7 @@ The previous guide [How to Add a Screen Event](./How-to-Add-a-Screen-Event) intr
 
 Event callbacks can:
 
-* Call Legato graphics library functions to update the user interface
+* Call MGS Harmony library functions to update the user interface
 * Call a driver or peripheral library (PLIB) function to control hardware
 * Call application functions for business logic operations
 

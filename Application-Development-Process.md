@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Application Development Process
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Application Development Process
 
 A collection of application development tutorials are provided with MPLAB® Harmony Graphics Suite to help users develop graphics applications using the MPLAB® Harmony Graphics Suite development process.
 

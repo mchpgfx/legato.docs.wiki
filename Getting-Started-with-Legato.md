@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Getting Started With Legato
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Getting Started With Legato
 
 With Legato Composer, you can develop on Microchip PIC32 and SAM devices – MCU & MPU – with one UI technology and one library, minimizing your time-to-market and maximizing you cost savings.
 

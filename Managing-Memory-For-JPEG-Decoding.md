@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Managing Memory for JPEG Decoding
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Managing Memory for JPEG Decoding
 
 ## Managing Memory for JPEG Decoding
 
@@ -6,7 +6,7 @@ The runtime JPEG decoder utilizes a single 16 x 16, 24-bit RGB888 (768 bytes) sa
 
 If JPEG decoding is required, make sure the Variable Heap has at least this amount of memory configured.
 
-During runtime, if the Legato Graphics Library fails to allocate memory for the JPEG decoder, the JPEG decoding operation would be halt.  It will proceed to render the remainder of the UI design without the JPEG image.
+During runtime, if the MGS Harmony Library fails to allocate memory for the JPEG decoder, the JPEG decoding operation would be halt.  It will proceed to render the remainder of the UI design without the JPEG image.
 
 ***
 

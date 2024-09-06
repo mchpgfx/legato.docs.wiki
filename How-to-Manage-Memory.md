@@ -1,6 +1,6 @@
-# ![Microchip Technology](images/mhgs.png) How-To Manage Memory
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How-To Manage Memory
 
-This section contains guides and tips on managing memory with the Legato Graphics Library
+This section contains guides and tips on managing memory with the MGS Harmony Library
 * [Adjusting Scratch Buffer Size](./Adjusting-Scratch-Buffer-Size)
 * [Allocating for the Fixed Pool and Variable Heap](./Allocating-For-Fixed-Pool-and-Variable-Heap)
 * [Managing Memory for JPEG Decoding](./Managing-Memory-For-JPEG-Decoding)

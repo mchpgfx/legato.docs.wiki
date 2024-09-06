@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add Text
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) How to Add Text
 
 It’s time to add text. You’ll start by working on the user interface created from [How to add a Button Widget](./How-to-Add-Button-Widget).
 

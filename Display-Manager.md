@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Display Manager
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Display Manager
 
 The MPLAB® Harmony Graphics Composer (MHGC) display manager is a graphical user interface design tool for creating and managing dynamic display drivers. The display manager is integrated as part of the MPLAB® Harmony Configurator (MHC). This tool enables you to easily create and display drivers for any hardware to be used with MPLAB® Harmony Graphics Suite applications.
 

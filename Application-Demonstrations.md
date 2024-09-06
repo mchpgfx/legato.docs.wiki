@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Application Demonstrations
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Application Demonstrations
 
 Complete applications are part of each MPLAB® Harmony Graphics Suite distribution.
 
@@ -14,7 +14,7 @@ Click on ► for each application type to see the description and download avail
 
 <details><summary>Legato Quickstart</summary>
 <p>
-The legato_quickstart Demonstration provides a touch-enabled starting point for Legato graphics development. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
+The legato_quickstart Demonstration provides a touch-enabled starting point for MGS Harmony development. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
 
 The table below shows that legato_quickstart can be downloaded from application repositories grouped by Microchip product family.
 | Repository | Product family |
@@ -36,7 +36,7 @@ The table below shows that legato_quickstart can be downloaded from application 
 
 <details><summary>Legato Showcase</summary>
 <p>
-The legato_showcase demonstrates various features and widgets of the Legato graphics library in a practical application environment. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
+The legato_showcase demonstrates various features and widgets of the MGS Harmony library in a practical application environment. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
 
 The table below shows that legato_showcase can be downloaded from application repositories grouped by Microchip product family.
 | Repository | Product family |
@@ -53,7 +53,7 @@ The table below shows that legato_showcase can be downloaded from application re
 
 <details><summary>Legato Benchmark</summary>
 <p>
-The legato_benchmark is an engineer demonstration to compare a standard set of Legato graphics draw features across various platforms and display configurations. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
+The legato_benchmark is an engineer demonstration to compare a standard set of MGS Harmony draw features across various platforms and display configurations. This application comes in various display/touch configurations for various Microchip 32-bit MCU/MPU products.
 
 The table below shows that legato_benchmark can be downloaded from application repositories grouped by Microchip product family.
 | Repository | Product family |
@@ -71,7 +71,7 @@ The table below shows that legato_benchmark can be downloaded from application r
 
 <details><summary>Legato Dashboard</summary>
 <p>
-The legato_dashboard emulates an interactive, touch-enabled automotive dashboard GUI. It leverages Graphcis Canvas, a new technology exclusive to Legato Graphics Library to present smooth motion needle movement.
+The legato_dashboard emulates an interactive, touch-enabled automotive dashboard GUI. It leverages Graphcis Canvas, a new technology exclusive to MGS Harmony Library to present smooth motion needle movement.
 
 The table below shows that legato_dashboard can be downloaded from application repositories grouped by Microchip product family.
 | Repository | Product family |

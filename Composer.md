@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Composer (MHGC)
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) MPLAB® Harmony Graphics Composer (MHGC)
 
 The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool that is integrated as part of the MPLAB® Harmony Configurator (MHC). This tool enables you to easily configure and visually design user interfaces for MPLAB® Harmony Graphics Suite applications.
 

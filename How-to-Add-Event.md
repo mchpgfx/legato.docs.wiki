@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Add a Behavior
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Add a Behavior
 
 It’s time to business logic behavior. You’ll start by working on the user interface created from Add Screen guide.
 

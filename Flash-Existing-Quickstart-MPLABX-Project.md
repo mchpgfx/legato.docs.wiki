@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) MPLABX Build Quickstart Project
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) MPLABX Build Quickstart Project
 
 Build an existing Quickstart Project. You’ll start by loading launching MPLABX IDE, open the quickstart project, compile and program he project.
 

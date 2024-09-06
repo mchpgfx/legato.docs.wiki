@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) QuickStart on Multimedia Expansion Board II with PIC32MZ DA WQVGA
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) QuickStart on Multimedia Expansion Board II with PIC32MZ DA WQVGA
 
 This guide describes the basic steps to create a graphics-enabled application using the [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5) with [PIC32MZ Embedded Graphics with Stacked DRAM (DA) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/DM320010). You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 

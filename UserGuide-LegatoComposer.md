@@ -1,15 +1,15 @@
-# ![Microchip Technology](images/mhgs.png) Legato Graphics Composer User Guide
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) MGS Harmony Composer User Guide
 
 ## Introduction
 
-Legato Graphics Composer is a graphical user interface design tool in MPLAB® Harmony Graphics Suite that is integrated as part of MPLAB® Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB® Harmony Graphics Suite applications.
+MGS Harmony Composer is a graphical user interface design tool in MPLAB® Harmony Graphics Suite that is integrated as part of MPLAB® Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB® Harmony Graphics Suite applications.
 
 <!---
 ## What's New
 
 ## Accessibility Notice
 
-For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
+For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of MGS Harmony composer.
 -->
 
 ## Topics

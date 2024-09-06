@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Setting Orientation for GLCD Display Driver
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) Setting Orientation for GLCD Display Driver
 
 Set orientation for an GLCD Display Driver based UI design. The guide steps through the changing of a 0 degree orientation reference demo to a 90 degree orientation. You’ll start by launching MPLABX IDE, launch a quickstart Harmony v3 project, launch MHC, launch composer, configure orientation properties, generate, and build and program.
 
@@ -22,7 +22,7 @@ In the file dialog, select project *.X* file. In our example, we will use: **leg
 
 ## Launch MHC
 
-Launch MHC from MPLABX. This is an GLCD based design. No configuration is needed in the project graph. MHC is launched to enable the launching of Legato Graphics Composer.
+Launch MHC from MPLABX. This is an GLCD based design. No configuration is needed in the project graph. MHC is launched to enable the launching of MGS Harmony Composer.
 
 ![Microchip Technology](images/lcug_launch_mhc.png)
 

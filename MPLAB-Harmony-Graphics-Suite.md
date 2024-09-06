@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Suite
+# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) MPLAB® Harmony Graphics Suite
 
 
 ![Microchip Technology](images/graphics_suite.png)
@@ -72,7 +72,7 @@ MPLAB® Harmony Graphics Suite supports the configuration and generation of the 
 <details><summary>Example Applications</summary>
 <p>
 
-MPLAB® Harmony Graphics Suite comes with a set of examples that exercises both MHGS software and [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). The apps are meant to be either a quickstart solution, demonstration of features, best practices, or a signature UI illustration. These apps provide functionality that customers can use immediately in their solution.
+MPLAB® Harmony Graphics Suite comes with a set of examples that exercises both MGS Harmony software and [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). The apps are meant to be either a quickstart solution, demonstration of features, best practices, or a signature UI illustration. These apps provide functionality that customers can use immediately in their solution.
 
 Apps included in a release have no special status other than to run on Microchip family of MCUs and MPUs. So a third-party app from other graphics toolkits may also be provided in the suite.
 

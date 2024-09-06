@@ -1,4 +1,4 @@
-﻿# ![Microchip Technology](images/mhgs.png) [](images/mplabx.png) Graphics Development using MPLAB® X IDE 
+﻿# ![Microchip Technology](images/MCHP-MGS-LOGO-H-BLK.png) [](images/mplabx.png) Graphics Development using MPLAB® X IDE 
 
 ## Introduction
 
